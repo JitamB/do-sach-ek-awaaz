@@ -17,7 +17,9 @@ Made for the Beta Testers track of Sarvam's Year-End Hackathon. This repo has:
 
 ## Play the game
 
-It uses recorded clips, so it needs no key.
+**https://jitamb.github.io/do-sach-ek-awaaz/**
+
+To run it on your own computer (it uses recorded clips, so it needs no key):
 
 ```bash
 python3 -m http.server 4173 --directory web
