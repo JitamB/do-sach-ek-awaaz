@@ -89,6 +89,7 @@ The lead over plain rules is small. The other 8 messages were unclear on purpose
 | `src/` | The fix (`repair.js`), the Prism step (`prism.js`) and the Sarvam calls (`sarvam.js`) |
 | `data/` | Every finding, and what was heard in each recording |
 | `eval/` | The comparison: messages, results and scoring |
+| `listening-test/` | A 12-message test for people: `build.mjs` makes the two pages, `score.mjs` counts the answers |
 | `docs/` | The report |
 
 **Sarvam products used:** Sarvam's latest TTS model, Bulbul v4 Flash, Saaras v4, Sarvam Prism, Sarvam 105B.

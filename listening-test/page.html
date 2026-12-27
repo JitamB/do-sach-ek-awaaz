@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Listening test</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@500;700;800&display=swap">
+<style>/*STYLE*/
+.ring { width: min(62vw, 34vh, 300px); }
+.opts { display: grid; gap: 10px; width: min(100%, 420px); }
+.opts button { min-height: 60px; border-radius: 18px; padding: 14px 18px 8px; font-weight: 700; font-size: 23px; background: var(--two); color: #fff; }
+.opts button:hover { background: #20247f; } .opts .cant { background: none; color: var(--ink); box-shadow: inset 0 0 0 3px var(--ink); } .opts .cant:hover { background: #ecedf8; }
+#count { font-weight: 700; }
+textarea { width: min(100%, 420px); height: 130px; font: 500 16px/1.4 ui-monospace, monospace; border: 3px solid var(--ink); border-radius: 14px; padding: 12px; color: var(--ink); background: #fff; }
+.opts[hidden] { display: none; } .mid { gap: 20px; }
+</style>
+</head>
+<body>
+<header><span></span><span id="count"></span></header>
+<main id="stage" tabindex="-1"></main>
+<script>
+const VERSION = '/*VERSION*/', ITEMS = /*ITEMS*/[];
+const $ = s => document.querySelector(s), stage = $('#stage'), answers = [];
+const order = ITEMS.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+const show = html => { stage.innerHTML = `<div class="mid">${html}</div>`; scrollTo(0, 0); stage.focus({ preventScroll: true }); };
+const lines = peaks => peaks.map((p, i) => { const t = i / peaks.length * 2 * Math.PI, r = 112 + Math.max(3, p * 74), s = Math.sin(t), c = -Math.cos(t);
+  return `<line x1="${200 + 104 * s}" y1="${200 + 104 * c}" x2="${200 + r * s}" y2="${200 + r * c}"/>`; }).join('');
+
+function start() {
+  show(`<h1>What did you understand?</h1><p>12 short messages, in English and Hindi. Listen, then tap your answer.</p><p>If you’re not sure, tap “Can’t tell”.</p>
+    <button class="go" id="go">Start</button><p class="fine">About 5 minutes. Turn your sound on. The messages are made up.</p>`);
+  $('#go').onclick = () => ask(0);
+}
+function ask(n) {
+  const x = order[n]; let plays = 0, audio; $('#count').textContent = `${n + 1} of ${order.length}`;
+  show(`<button class="ring" id="ring" aria-label="Play the message"><svg viewBox="0 0 400 400" aria-hidden="true">${lines(x.peaks)}</svg></button>
+    <p id="note" role="status">Tap to listen.</p><h2 id="q" hidden>${x.ask}</h2><div class="opts" hidden>${x.options.map(o => `<button>${o}</button>`).join('')}<button class="cant">Can’t tell</button></div>`);
+  const ring = $('#ring'), bars = [...ring.querySelectorAll('line')];
+  ring.onclick = () => {
+    if (audio && !audio.paused) return;
+    audio = new Audio(x.clip); ring.classList.add('on');
+    const paint = () => { bars.forEach((b, i) => b.classList.toggle('p', i / bars.length < audio.currentTime / (audio.duration || 1))); if (!audio.paused) requestAnimationFrame(paint); };
+    audio.onended = () => { plays++; ring.classList.remove('on'); $('#note').textContent = 'Tap to hear it again.'; $('#q').hidden = $('.opts').hidden = false; };
+    audio.onerror = () => { ring.classList.remove('on'); $('#note').textContent = 'The sound did not play. Tap to try again.'; };
+    audio.play().then(paint, () => ring.classList.remove('on'));
+  };
+  document.querySelectorAll('.opts button').forEach(b => b.onclick = () => { audio.pause(); answers.push([x.id, b.textContent, plays]); n + 1 < order.length ? ask(n + 1) : end(); });
+}
+function end() {
+  $('#count').textContent = '';
+  const text = `Listening test ${VERSION}\n` + answers.map(([id, a, p]) => `${id}: ${a} (${p})`).join('\n');
+  show(`<h1>Thank you!</h1><p>Send your answers back to the person who gave you this test. Please don’t discuss it with other listeners yet.</p><textarea readonly aria-label="Your answers">${text}</textarea><button class="go" id="go">${navigator.share ? 'Send answers' : 'Copy answers'}</button><p id="note" role="status"></p>`);
+  $('#go').onclick = async () => {
+    if (navigator.share) try { await navigator.share({ text }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text); } catch { $('textarea').select(); document.execCommand('copy'); }
+    $('#note').textContent = 'Copied. Now paste it in a message.';
+  };
+}
+start();
+</script>
+</body>
+</html>

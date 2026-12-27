@@ -1,0 +1,205 @@
+[
+ {
+  "id": "pay",
+  "lang": "en",
+  "skipped": "𝗗𝗼 𝗻𝗼𝘁 pay online.",
+  "words": "Do not pay online.",
+  "ask": "Should you pay online?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "right": "No",
+  "brokenIn": "A",
+  "heard": {
+   "skipped": "Pay online",
+   "words": "Do not pay online."
+  }
+ },
+ {
+  "id": "turn",
+  "lang": "hi",
+  "skipped": "मंदिर से ⬅️ मुड़ना।",
+  "words": "मंदिर से बाएँ मुड़ना।",
+  "ask": "Which way do you turn?",
+  "options": [
+   "Left",
+   "Right"
+  ],
+  "right": "Left",
+  "brokenIn": "B",
+  "heard": {
+   "skipped": "मंदिर से मुड़ना",
+   "words": "मंदिर से बाएँ मुड़ना"
+  }
+ },
+ {
+  "id": "baby",
+  "lang": "en",
+  "skipped": "Sharma family had a baby 👦",
+  "words": "Sharma family had a baby boy.",
+  "ask": "Boy or girl?",
+  "options": [
+   "Boy",
+   "Girl"
+  ],
+  "right": "Boy",
+  "brokenIn": "A",
+  "heard": {
+   "skipped": "Sharma Family Had a Baby",
+   "words": "Sharma family had a baby boy."
+  }
+ },
+ {
+  "id": "meet",
+  "lang": "en",
+  "skipped": "Meet at 7.05 pm.",
+  "words": "Meet at five past seven p.m.",
+  "ask": "When do you meet?",
+  "options": [
+   "7:05",
+   "7:50",
+   "5:07"
+  ],
+  "right": "7:05",
+  "brokenIn": "B",
+  "heard": {
+   "skipped": "Meet at seven five P.M.",
+   "words": "Meet at five past seven p m"
+  }
+ },
+ {
+  "id": "bus",
+  "lang": "en",
+  "skipped": "Bus at 0010 hrs.",
+  "words": "Bus at ten past midnight.",
+  "ask": "When is the bus?",
+  "options": [
+   "10 in the morning",
+   "10 at night",
+   "10 past midnight"
+  ],
+  "right": "10 past midnight",
+  "brokenIn": "A",
+  "heard": {
+   "skipped": "Bus at ten hours.",
+   "words": "Bus at ten past midnight."
+  }
+ },
+ {
+  "id": "pipe",
+  "lang": "en",
+  "skipped": "The pipe is 5\" wide.",
+  "words": "The pipe is five inches wide.",
+  "ask": "How wide is the pipe?",
+  "options": [
+   "5 inches",
+   "5 feet"
+  ],
+  "right": "5 inches",
+  "brokenIn": "B",
+  "heard": {
+   "skipped": "The pipe is five wide.",
+   "words": "The pipe is five inches wide."
+  }
+ },
+ {
+  "id": "meeting",
+  "lang": "hi",
+  "skipped": "मीटिंग ~5~ 6 बजे है।",
+  "words": "मीटिंग 5 नहीं, 6 बजे है।",
+  "ask": "When is the meeting?",
+  "options": [
+   "At 5",
+   "Between 5 and 6",
+   "At 6"
+  ],
+  "right": "At 6",
+  "brokenIn": "A",
+  "heard": {
+   "skipped": "मीटिंग पाँच छ बजे है।",
+   "words": "मीटिंग पाँच नहीं छः बजे है।"
+  }
+ },
+ {
+  "id": "stomach",
+  "lang": "en",
+  "skipped": "TAKE ON EMPTY STOMACH",
+  "words": "Take on empty stomach.",
+  "ask": "When do you take it?",
+  "options": [
+   "Before eating",
+   "After eating"
+  ],
+  "right": "Before eating",
+  "brokenIn": "B",
+  "heard": {
+   "skipped": "Take on, amti, so much.",
+   "words": "Take on empty stomach."
+  }
+ },
+ {
+  "id": "chilli",
+  "lang": "en",
+  "skipped": "Add 1 tsp chilli.",
+  "words": "Add one teaspoon chilli.",
+  "ask": "How much chilli?",
+  "options": [
+   "1 teaspoon",
+   "1 tablespoon",
+   "1 cup"
+  ],
+  "right": "1 teaspoon",
+  "brokenIn": "A",
+  "heard": {
+   "skipped": "Add one H M P chili",
+   "words": "Add one teaspoon chili"
+  }
+ },
+ {
+  "id": "pill",
+  "lang": "hi",
+  "skipped": "🔵 गोली लेना, 🔴 नहीं।",
+  "words": "नीली गोली लेना, लाल नहीं।",
+  "ask": "Which pill do you take?",
+  "options": [
+   "The blue one",
+   "The red one",
+   "No pill"
+  ],
+  "right": "The blue one",
+  "brokenIn": "B",
+  "heard": {
+   "skipped": "गोली लेना नहीं",
+   "words": "नीली गोली लेना, लाल नहीं।"
+  }
+ },
+ {
+  "id": "shop",
+  "lang": "en",
+  "words": "The shop opens at ten.",
+  "ask": "When does the shop open?",
+  "options": [
+   "At 9",
+   "At 10"
+  ],
+  "right": "At 10",
+  "heard": {
+   "words": "The shop opens at ten"
+  }
+ },
+ {
+  "id": "bananas",
+  "lang": "hi",
+  "words": "चार केले लाना।",
+  "ask": "How many bananas?",
+  "options": [
+   "4",
+   "7"
+  ],
+  "right": "4",
+  "heard": {
+   "words": "चार केले लाना"
+  }
+ }
+]

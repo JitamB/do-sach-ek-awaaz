@@ -53,13 +53,61 @@ Every row was recorded three times or more with Sarvam's latest TTS model and wr
 
 Every sentence and every transcript is in [`data/findings.json`](../data/findings.json). Other hackathon entrants have also reported skipped fractions and emoji.
 
+### More ways to lose the meaning
+
+We then looked beyond dashes and fractions, at about 350 other messages. These are the finds that held up, each recorded at least three times. They come from everyday typing: styled text, emoji, capital letters and short forms. The fix in this repo does not handle them yet.
+
+| Written | Spoken | What is lost |
+|---|---|---|
+| 𝗗𝗼 𝗻𝗼𝘁 pay online. | Pay online | "Do not" |
+| The exam is 𝗻𝗼𝘁 cancelled. | The exam is cancelled | "not" |
+| Turn ⬅️ at the temple. | Turn at the temple | the direction (➡️ sounds the same) |
+| Sharma family had a baby 👦 | Sharma family had a baby | boy or girl |
+| 🔵 गोली लेना, 🔴 नहीं। | गोली लेना नहीं | which pill; it now sounds like "don't take the pill" |
+| Meet at 7.05 pm. | Meet at seven five p m | the zero (7.5 pm sounds the same) |
+| Bus at 0010 hrs. | Bus at ten hours | ten past midnight |
+| मीटिंग ~5~ 6 बजे है। | मीटिंग पाँच छह बजे है | that 5 was crossed out, as in WhatsApp |
+| The pipe is 5" wide. | The pipe is five wide | inches (5', in feet, sounds the same) |
+| The flat costs ₹10L. | The flat costs ten rupees L | lakh |
+
+**Styled letters.** Some people paste 𝗯𝗼𝗹𝗱 letters from a text generator to make a word stand out. The voice skips the whole word, so the word that mattered most is the one that disappears. We tried nine letter styles, once each. Eight lost the words "Do not" and the ninth was garbled.
+
+**Capital letters: the new voice does worse than the public one.** We recorded ten notices, such as "PAYMENT FAILED" and "YOUR ACCOUNT IS BLOCKED", three times on each voice, with the same speaker.
+
+| Voice | Transcripts with every word right |
+|---|---|
+| Sarvam's latest TTS model | 5 of 30 |
+| Bulbul v4 Flash | 25 of 30 |
+
+The new voice often spells part of a word or says a different one: "PAYMENT FAILED" came out as "Payment was", "Payment U F allies" and "Payment for". Two of these notices written in ordinary letters came through correctly every time.
+
+The other finds above went wrong on the public voice too, once each. All transcripts are in [`data/findings-2.json`](../data/findings-2.json).
+
 ## 2. Did a person hear it too?
 
 One member of our team took a blind quiz: random order, no text shown. They heard the same words in all five risky pairs we played, and heard the difference in all three repaired pairs and in both control pairs that really were different. They were unsure about a control pair that was the same sentence recorded twice.
 
 They also caught something the software missed. "Take .5 ml" and "Take 5 ml" give the same words, but the first has a longer pause before the number. We measured it (420 to 580 ms against 60 to 380 ms, eight recordings each) and left that pair out of the game.
 
-One listener is a check, not proof.
+That quiz only helped us choose messages for the game.
+
+**A second test, with two friends.** Each heard 12 messages with no text shown, and picked a meaning or "Can't tell". Ten messages came in two forms: as written, and with the lost part written in words. If one friend heard the broken form, the other heard the repaired form. Two plain messages were there as a check.
+
+| | Right | Wrong | Can't tell |
+|---|---|---|---|
+| As written (10 answers) | 1 | 3 | 6 |
+| Written in words (10 answers) | 10 | 0 | 0 |
+| Plain check messages (4 answers) | 4 | 0 | 0 |
+
+In the three wrong answers, the listener chose a meaning and did not notice a problem:
+
+- "𝗗𝗼 𝗻𝗼𝘁 pay online": they answered that you should pay online.
+- "🔵 गोली लेना, 🔴 नहीं।": they answered "no pill". The message says to take the blue one.
+- "मीटिंग ~5~ 6 बजे है।": they answered between 5 and 6. The meeting is at 6.
+
+The one right answer was "Meet at 7.05 pm": "seven five p m" was still understood.
+
+This is a very small test: two people, and each form of each message was heard once. We wrote the repaired messages by hand, so it shows that writing things in words helps, not that our code can do it for these messages. The messages and the test are in [`listening-test/`](../listening-test/).
 
 ## 3. What we compared
 
@@ -102,7 +150,7 @@ When Prism was needed, its answer took about 0.14 seconds (middle value of 43 me
 ## 5. What we cannot claim
 
 - **How often this happens in real life.** The messages were invented and chosen because they contain risky symbols.
-- **That people understand the repaired messages better.** Software judged the comparison. A listening test with more people comes next.
+- **That people in general understand the repaired messages better.** Only two friends have taken the listening test so far. Software alone judged the comparison in section 4.
 - **That it is safe for medical or bank messages.** It is not tested for that.
 - **That it reliably spots unclear messages.** It caught 3 of 8.
 - **That each transcript is perfect.** Saaras makes mistakes too. For example, it once wrote "Micramed" for "micrograms". This matters most in section 4, where each version was recorded only once.
@@ -114,7 +162,9 @@ We did not test Sarvam's pronunciation dictionary. It gives each word one fixed 
 1. **Never skip a symbol silently.** If the voice drops a character that carries meaning, say so in the API response. This is the smallest change, and developers could act on it straight away.
 2. **Fix the certain ones first.** A minus before ₹, ½, ¼, ¾, 10⁶, m², µg and "Tue." have one clear reading in nearly every message.
 3. **Use Prism for the unclear ones.** A dash can mean negative, minus, "to", or nothing. Picking from a short list is quick and keeps the rest of the message untouched.
-4. **Ask when unsure.** Return the unclear symbol to the developer instead of guessing.
+4. **Check capital letters before release.** The public voice reads most of these notices correctly, so this looks like a step back.
+5. **Read styled letters as ordinary letters**, and give arrows and coloured circles a spoken name.
+6. **Ask when unsure.** Return the unclear symbol to the developer instead of guessing.
 
 ## 7. Check it yourself
 
