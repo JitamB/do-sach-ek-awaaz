@@ -52,9 +52,9 @@ body:has(.dark) { --bg: #06071a; transition: none; } .act.dark { animation: cut 
 @keyframes slipper { 0% { opacity: 1; transform: translate(60%, -20%) scale(.12) rotate(-200deg); } 48% { opacity: 1; transform: translate(-50%, -50%) scale(1.5) rotate(20deg); } 80% { opacity: 1; transform: translate(-50%, -46%) scale(1.45) rotate(16deg); } 100% { opacity: 1; transform: translate(-50%, 130%) scale(1.4) rotate(30deg); } }
 @keyframes thump { 20% { transform: translate(-12px, 8px); } 45% { transform: translate(10px, -8px); } 70% { transform: translate(-6px, 4px); } }
 
-/* Listening: the sender peeks over the edge. End: everyone is happy. */
+/* Listening: the sender peeks over the edge */
 .listening main { overflow: hidden; } .listening .mid { padding-bottom: 17vh; } .peek { position: fixed; left: 50%; bottom: 0; height: 36vh; transform: translate(-50%, 57%); animation: peek .6s cubic-bezier(.3, 1.4, .5, 1); pointer-events: none; } @keyframes peek { from { transform: translate(-50%, 110%); } }
 .listening .ring { width: min(72vw, 40vh, 380px); }
-.mid:has(.crowd) { gap: 16px; padding-bottom: 8px; } .mid:has(.crowd) h1 { font-size: clamp(33px, 5vw, 48px); } .mid:has(.crowd) .fine { max-width: 40em; } .crowd { display: flex; justify-content: center; gap: 6px; height: 76px; margin-top: 8px; } .crowd .person { width: 62px; } .crowd .person:nth-child(even) .head { animation-delay: .3s; }
+.crowd { display: flex; justify-content: center; } .crowd .person:nth-child(even) .head { animation-delay: .3s; }
 @media (min-aspect-ratio: 1/1) { .act[data-phase=explain] .who { height: 25vh; } .story { padding-bottom: 25vh; gap: 12px; } }
-@media (max-height: 640px) { .act[data-phase=explain] .who { height: 21vh; } .story { padding-bottom: 21vh; gap: 10px; } .crowd { display: none; } .listening .ring { width: 36vh; } }
+@media (max-height: 640px) { .act[data-phase=explain] .who { height: 21vh; } .story { padding-bottom: 21vh; gap: 10px; } .listening .ring { width: 36vh; } }

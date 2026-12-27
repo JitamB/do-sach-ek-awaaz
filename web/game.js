@@ -2,6 +2,8 @@ import clips from './rounds.js';
 import lines from './lines.js';
 import people from './people.js';
 import { sound, wake } from './sounds.js';
+import wall from './wall.js';
+import { results } from './results.js';
 
 const art = (w, inner) => `<svg class="art" viewBox="-3 -3 ${w + 6} 86" aria-hidden="true">${inner}</svg>`;
 const coins = cls => art(154, [0, 54, 108].map((x, i) => Array.from({ length: i + 2 }, (_, k) => `<rect class="${cls}" x="${x}" y="${64 - k * 19}" width="46" height="13" rx="6"/>`).join('')).join(''));
@@ -31,6 +33,7 @@ const $ = s => stage.querySelector(s), $$ = s => [...stage.querySelectorAll(s)];
 const say = t => { const n = $('#note'); if (n) n.textContent = t; };
 
 const player = new Audio();   // one element, unlocked by the first tap, so the automatic part also plays on phones
+const log = [];   // right, wrong or cant, for the last page
 let stop = () => {}, timers = [];
 const later = (f, ms) => timers.push(setTimeout(f, ms));
 function play(clip, el, onTime = () => {}) {
@@ -87,6 +90,7 @@ const SCENE = {
 const confetti = () => Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;--c:${['#ffb31a', '#dc1268', '#fff', '#6c72d6'][i % 4]};--d:${(i * 13 % 20) / 20}s;--r:${i * 47 % 360}deg"></i>`).join('');
 
 function react(n, kind) {
+  log[n] = kind;
   const r = ROUNDS[n], line = lines[r.id][kind], good = kind === 'right', words = line.text.split(' ');
   show(`<div class="act ${r.id}" id="act" data-phase="talk"><div class="scene" aria-hidden="true">${SCENE[r.id]?.(kind) || ''}${good ? confetti() : ''}</div>
     <div class="bubble" role="status" aria-label="${line.text}"><p aria-hidden="true">${words.map(w => `<span>${w}</span>`).join(' ')}</p>${line.english ? `<p class="fine">${line.english}</p>` : ''}</div>
@@ -127,9 +131,8 @@ function explain(n, good) {
 }
 
 function end() {
-  show(`<div class="mid"><h1>One tiny symbol. A different truth.</h1>
-    <ul class="recap">${ROUNDS.map((r, i) => `<li><button class="${side(r.at)}" data-i="${i}" aria-label="Play: ${r.text.join("")}"><span>${message(r.text, chip)}</span></button></li>`).join('')}</ul>
-    <p class="fine" id="note" role="status">Every voice is Sarvam’s latest TTS model. The messages and people are made up.</p><button class="go" id="go">Play again</button><div class="crowd">${ROUNDS.map(r => people[r.id]()).join('')}</div></div>`, '', null);
-  $$('.person').forEach(x => x.classList.add('happy')); $$('.recap button').forEach(b => b.onclick = () => play(clips[ROUNDS[b.dataset.i].id].a, b)); $('#go').onclick = () => listen(0);
+  show(results(ROUNDS.map(r => r.id), ROUNDS.map((_, i) => log[i] || 'cant')), 'done', null); $('#go').onclick = () => { log.length = 0; listen(0); };
+  $$('.bubbles button').forEach(b => b.onclick = () => play(wall[b.dataset.i], b));
+  const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('seen')), { threshold: .35 }); $$('.test').forEach(t => seen.observe(t));
 }
 listen(0);
