@@ -1,0 +1,8 @@
+/* Try your own message */
+.try form { width: min(100%, 620px); display: grid; gap: 16px; justify-items: center; }
+.try textarea { width: 100%; resize: none; font: 800 clamp(24px, 5.4vw, 36px)/1.25 "Anek Devanagari", "Noto Sans Devanagari", system-ui, sans-serif; color: var(--ink); background: #fff; border: 4px solid var(--ink); border-radius: 26px; padding: 22px 24px 12px; text-align: center; } .try textarea::placeholder { color: #7d80a8; } .try textarea:focus { outline: none; border-color: var(--lost); }
+.ideas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 640px; } .ideas button { background: #e6e7f5; color: var(--ink); border-radius: 99px; padding: 11px 18px 6px; min-height: 44px; font-weight: 700; font-size: 18px; } .ideas button:hover { background: var(--one); }
+.own .msg.long { font-size: clamp(27px, min(6.4vw, 5.6vh), 50px); } .own .msg.longer { font-size: clamp(21px, min(5vw, 4vh), 36px); } .own .msg { overflow-wrap: anywhere; } .own .means { max-width: 22em; }
+.own .new { width: auto; } .many .pair { margin: 0 .06em; } .new.small { font-size: .55em; }
+.after { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; } .after[hidden] { display: none; } .hear { min-height: 58px; padding: 16px 22px 9px; border-radius: 99px; font-weight: 700; font-size: 20px; box-shadow: inset 0 0 0 3px currentColor; } .hear::before { content: ""; display: inline-block; margin-right: 9px; border-left: 12px solid; border-block: 8px solid transparent; }
+.next { display: flex; flex-direction: column; align-items: center; gap: 8px; } .todo .own-link { margin-top: 28px; }

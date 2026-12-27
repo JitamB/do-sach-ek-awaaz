@@ -19,7 +19,7 @@ test('every game message matches its recording', () => {
 });
 test('every round has a person with three recorded reactions, and a narrator', () => {
   const ids = [...fs.readFileSync(new URL('../web/game.js', import.meta.url), 'utf8').matchAll(/\{ id: '(\w+)'/g)].map(m => m[1]);
-  for (const k of ['wrong', 'right', ...ids.flatMap(id => [`${id}-why`, `${id}-fix`])]) assert.ok(fs.existsSync(new URL(`../web/${lines.narrator[k].clip}`, import.meta.url)));
+  for (const k of ['wrong', 'right', ...ids.flatMap(id => [`${id}-why`, `${id}-fix`]), ...['typed', 'good', 'fix', 'mood', 'unsure', 'missed'].map(k => `try-${k}`)]) assert.ok(fs.existsSync(new URL(`../web/${lines.narrator[k].clip}`, import.meta.url)));
   for (const id of ids) { assert.match(people[id](), /class="head"/); for (const k of ['wrong', 'cant', 'right']) { assert.ok(lines[id][k].text); assert.ok(lines[id][k].loud.length > 20); assert.ok(fs.existsSync(new URL(`../web/${lines[id][k].clip}`, import.meta.url))); } }
 });
 test('the last page shows the measured numbers', () => {

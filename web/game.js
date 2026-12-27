@@ -4,6 +4,7 @@ import people from './people.js';
 import { sound, wake } from './sounds.js';
 import wall from './wall.js';
 import { results } from './results.js';
+import { trying, API } from './try.js';
 
 const art = (w, inner) => `<svg class="art" viewBox="-3 -3 ${w + 6} 86" aria-hidden="true">${inner}</svg>`;
 const coins = cls => art(154, [0, 54, 108].map((x, i) => Array.from({ length: i + 2 }, (_, k) => `<rect class="${cls}" x="${x}" y="${64 - k * 19}" width="46" height="13" rx="6"/>`).join('')).join(''));
@@ -131,8 +132,10 @@ function explain(n, good) {
 }
 
 function end() {
-  show(results(ROUNDS.map(r => r.id), ROUNDS.map((_, i) => log[i] || 'cant')), 'done', null); $('#go').onclick = () => { log.length = 0; listen(0); };
+  show(results(ROUNDS.map(r => r.id), ROUNDS.map((_, i) => log[i] || 'cant')), 'done', null); $('#go').onclick = () => { log.length = 0; listen(0); }; $$('.own-link').forEach(b => { b.hidden = !API; b.onclick = () => tryOwn(); });
   $$('.bubbles button').forEach(b => b.onclick = () => play(wall[b.dataset.i], b));
   const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('seen')), { threshold: .35 }); $$('.test').forEach(t => seen.observe(t));
 }
-listen(0);
+const tryOwn = trying({ show, play, rays, cross: CROSS, confetti });
+const start = () => API && location.hash === '#try' ? tryOwn() : listen(0);
+addEventListener('hashchange', start); start();
