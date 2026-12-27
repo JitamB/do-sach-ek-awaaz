@@ -11,7 +11,7 @@ The voice skips the small minus sign without any warning. Someone reading sees a
 
 Made for the Beta Testers track of Sarvam's Year-End Hackathon. This repo has:
 
-1. **A game.** Three short messages. You listen, you decide, then you see what the voice left out.
+1. **A game.** Five short messages. You listen, you decide, and the sender reacts out loud. Then you see what the voice left out, and hear it fixed.
 2. **A fix.** It writes the risky symbols as words before the voice reads them.
 3. **The evidence.** What breaks, which fix works best, and what we could not prove: [docs/REPORT.md](docs/REPORT.md).
 
