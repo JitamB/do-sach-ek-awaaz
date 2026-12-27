@@ -5,6 +5,7 @@ import clips from '../web/rounds.js';
 // The words on screen must be the words that were recorded.
 test('every game message matches its recording', () => {
   const src = fs.readFileSync(new URL('../web/game.js', import.meta.url), 'utf8');
+  assert.equal([...src.matchAll(/\{ id: '(\w+)'/g)].length, 5);
   for (const [, id] of src.matchAll(/\{ id: '(\w+)'/g)) {
     const c = clips[id], line = src.slice(src.indexOf(`{ id: '${id}'`)).split(/\n  \{ id|\n\];/)[0].replaceAll('\\u00a0', ' ');
     const part = k => eval(line.match(new RegExp(`${k}: (\\[.*?'\\])`))[1]);
