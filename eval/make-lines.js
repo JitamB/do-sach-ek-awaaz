@@ -8,12 +8,20 @@ const LINES = {
   milk: { voice: 'roopa_hi_conversational', wrong: '<angry>सिर्फ़ एक लीटर? मैंने डेढ़ लीटर बोला था! कान कहाँ हैं तुम्हारे?', cant: '<angry>दूध कहाँ है? इतना भी समझ नहीं आया?', right: '<happy>पूरा डेढ़ लीटर! शाबाश, मेरे बच्चे!' },
   mood: { voice: 'shubh_hi_stories_mixed', wrong: '<angry>Hello? I am angry! Very, very angry!', cant: "<angry>You can't even tell? I am furious!", right: '<happy>Yes! You know me so well.' },
 };
+// The narrator, simran_en_narration
+const NARRATOR = { wrong: "It's not your fault.", right: 'Lucky guess!',
+  'blood-why': 'The message said O negative. The voice skipped the minus sign.', 'blood-fix': 'So we write it as a word. Negative. Now listen.',
+  'bank-why': 'There was a minus sign before the money. The voice skipped it.', 'bank-fix': 'So we write it as a word. Minus. Now listen.',
+  'pay-why': "Do not was typed in fancy letters. The voice can't read them.", 'pay-fix': 'So we write it in plain letters. Now listen.',
+  'milk-why': 'Mom wrote one and a half. The voice skipped the half.', 'milk-fix': 'So we write it as a word. Now listen.',
+  'mood-why': 'There was an angry emoji. The voice skipped it.', 'mood-fix': 'So we let the voice act angry. Now listen.' };
 const ENGLISH = { wrong: 'Only one litre? I said one and a half! Where are your ears?', cant: 'Where is the milk? You didn’t get even this much?', right: 'The full one and a half litres! Well done, my child!' };
 // 20 loudness values a second, for the mouth
 function loud(wav) { const s = new Int16Array(wav.buffer.slice(wav.byteOffset + 44, wav.byteOffset + 44 + ((wav.length - 44) & ~1))), k = Math.round(wav.readUInt32LE(24) / 20), v = [];
   for (let i = 0; i < s.length; i += k) { let m = 0; for (const x of s.subarray(i, i + k)) m = Math.max(m, Math.abs(x)); v.push(m); } const top = Math.max(...v); return v.map(x => +(x / top).toFixed(2)); }
-const out = {};
-for (const [id, { voice, ...say }] of Object.entries(LINES)) for (const [k, t] of Object.entries(say)) { const f = `${process.argv[2]}/say-${id}-${k}.wav`, clip = `clips/say-${id}-${k}.mp3`;
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', f, '-map_metadata', '-1', '-ac', '1', '-b:a', '80k', `web/${clip}`]);
+const mp3 = (f, clip) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', `${process.argv[2]}/${f}.wav`, '-map_metadata', '-1', '-ac', '1', '-b:a', '80k', `web/${clip}`]);
+const out = { narrator: {} };
+for (const [k, text] of Object.entries(NARRATOR)) { out.narrator[k] = { text, clip: `clips/tell-${k}.mp3` }; mp3(`tell-${k}`, `clips/tell-${k}.mp3`); }
+for (const [id, { voice, ...say }] of Object.entries(LINES)) for (const [k, t] of Object.entries(say)) { const f = `${process.argv[2]}/say-${id}-${k}.wav`, clip = `clips/say-${id}-${k}.mp3`; mp3(`say-${id}-${k}`, clip);
   (out[id] ??= {})[k] = { text: t.replace(/<\w+>/, '').replaceAll("'", '’'), ...(id === 'milk' && { english: ENGLISH[k] }), clip, loud: loud(fs.readFileSync(f)) }; }
 fs.writeFileSync('web/lines.js', '// Written by eval/make-lines.js\nexport default ' + JSON.stringify(out) + ';\n');
