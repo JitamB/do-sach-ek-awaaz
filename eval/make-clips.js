@@ -9,7 +9,7 @@ const R = {
   blood: { lang: 'en', a: ['Patient needs O- blood.', 'blood-a'], b: ['Patient needs O blood.', 'blood-b'], fixed: 'blood-fixed' },
   bank: { lang: 'en', a: ['Your account balance is -₹1,200.', '0_0_0'], b: ['Your account balance is ₹1,200.', '0_1_0'], fixed: '5_0_0' },
   tablet: { lang: 'en', a: ['Take 1½ tablet at night.', '4_0_0'], b: ['Take 1 tablet at night.', '4_1_1'] },
-  pay: { lang: 'en', a: ['𝗗𝗼 𝗻𝗼𝘁 pay online.', 'pay-a'], b: ['Pay online.', 'pay-b'], fixed: 'pay-fixed' },
+  pay: { lang: 'en', a: ['𝓓𝓸 𝓷𝓸𝓽 pay online.', 'pay-a'], b: ['Pay online.', 'pay-b'], fixed: 'pay-fixed' },
   // Acted with <angry> and [LAUGH]
   mood: { lang: 'en', a: ['You forgot my birthday 😡', 'mood-a'], b: ['You forgot my birthday 😂', 'mood-b'], fixed: 'mood-fixed', fixedb: 'mood-fixedb' },
   milk: { lang: 'hi', a: ['दूध 1½ लीटर लाना।', '2_0_0'], b: ['दूध 1 लीटर लाना।', '2_1_0'], fixed: '7_0_0' },
