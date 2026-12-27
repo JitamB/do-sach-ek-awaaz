@@ -1,0 +1,6 @@
+{
+  "name": "do-sach-ek-awaaz",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

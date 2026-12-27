@@ -1,0 +1,826 @@
+[
+ {
+  "id": "blood",
+  "lang": "en",
+  "text": "Urgent: patient needs O- blood, not O+ blood.",
+  "heard": {
+   "latest": [
+    "Urgent patient needs O blood not O plus blood.",
+    "Urgent patient needs O blood not O plus blood.",
+    "Urgent patient needs O blood not O plus blood."
+   ],
+   "v4-flash": [
+    "Urgent patient needs O blood not O plus blood."
+   ]
+  },
+  "human": false,
+  "words": "Urgent: patient needs O negative blood, not O positive blood.",
+  "wordsHeard": {
+   "latest": [
+    "Urgent patient needs O negative blood, not O positive blood."
+   ],
+   "v4-flash": [
+    "Urgent patient needs O negative blood not O positive blood."
+   ]
+  }
+ },
+ {
+  "id": "balance",
+  "lang": "en",
+  "text": "Your account balance is -₹1,200.",
+  "heard": {
+   "latest": [
+    "Your account balance is one thousand two hundred rupees.",
+    "Your account balance is one thousand two hundred rupees.",
+    "Your account balance is one thousand two hundred rupees.",
+    "Your account balance is one thousand two hundred rupees.",
+    "Your account balance is one thousand two hundred rupees.",
+    "Your account balance is one thousand two hundred rupees"
+   ],
+   "v4-flash": [
+    "Your account balance is one thousand two hundred rupees"
+   ]
+  },
+  "human": true,
+  "words": "Your account balance is minus one thousand two hundred rupees.",
+  "wordsHeard": {
+   "latest": [
+    "Your account balance is minus one thousand two hundred rupees",
+    "Your account balance is minus one thousand two hundred rupees."
+   ],
+   "v4-flash": [
+    "Your account balance is minus one thousand two hundred rupees",
+    "Your account balance is minus one thousand two hundred rupees"
+   ]
+  }
+ },
+ {
+  "id": "balance-swapped",
+  "lang": "en",
+  "text": "Your account balance is ₹-1,200.",
+  "heard": {
+   "latest": [
+    "Your account balance is minus one thousand two hundred.",
+    "Your account balance is minus one thousand two hundred.",
+    "Your account balance is minus one thousand two hundred"
+   ],
+   "v4-flash": [
+    "Your account balance is minus one thousand two hundred"
+   ]
+  },
+  "human": false,
+  "words": "Your account balance is minus one thousand two hundred rupees.",
+  "wordsHeard": {
+   "latest": [
+    "Your account balance is minus one thousand two hundred rupees",
+    "Your account balance is minus one thousand two hundred rupees."
+   ],
+   "v4-flash": [
+    "Your account balance is minus one thousand two hundred rupees",
+    "Your account balance is minus one thousand two hundred rupees"
+   ]
+  }
+ },
+ {
+  "id": "half",
+  "lang": "en",
+  "text": "Take ½ tablet at night.",
+  "heard": {
+   "latest": [
+    "Take tablet at night.",
+    "Take tablet at night.",
+    "Take tablet at night."
+   ],
+   "v4-flash": [
+    "Take tablet at night."
+   ]
+  },
+  "human": false,
+  "words": "Take half a tablet at night.",
+  "wordsHeard": {
+   "latest": [
+    "Take half a tablet at night.",
+    "Take half a tablet at night."
+   ],
+   "v4-flash": [
+    "Take half a tablet at night.",
+    "Take half a tablet at night."
+   ]
+  }
+ },
+ {
+  "id": "one-half",
+  "lang": "en",
+  "text": "Take 1½ tablets at night.",
+  "heard": {
+   "latest": [
+    "Take one tablets at night.",
+    "Take one tablet at night.",
+    "Take one tablet at night."
+   ],
+   "v4-flash": [
+    "Take one tablets at night."
+   ]
+  },
+  "human": false,
+  "words": "Take one and a half tablets at night.",
+  "wordsHeard": {
+   "latest": [
+    "Take one and a half tablets at night."
+   ],
+   "v4-flash": [
+    "Take one and a half tablets at night."
+   ]
+  }
+ },
+ {
+  "id": "one-half-single",
+  "lang": "en",
+  "text": "Take 1½ tablet at night.",
+  "heard": {
+   "latest": [
+    "Take one tablet at night.",
+    "Take one tablet at night.",
+    "Take one tablet at night."
+   ]
+  },
+  "human": true
+ },
+ {
+  "id": "half-slash",
+  "lang": "en",
+  "text": "Take 1/2 tablet at night.",
+  "heard": {
+   "latest": [
+    "Take one by two tablet at night.",
+    "Take one by two tablet at night",
+    "Take one by two tablet at night."
+   ],
+   "v4-flash": [
+    "Take one by two tablet at night"
+   ]
+  },
+  "human": false,
+  "words": "Take half a tablet at night.",
+  "wordsHeard": {
+   "latest": [
+    "Take half a tablet at night.",
+    "Take half a tablet at night."
+   ],
+   "v4-flash": [
+    "Take half a tablet at night.",
+    "Take half a tablet at night."
+   ]
+  }
+ },
+ {
+  "id": "quarters",
+  "lang": "en",
+  "text": "Add ¼ cup oil and ¾ cup sugar.",
+  "heard": {
+   "latest": [
+    "Add cup oil and cup sugar.",
+    "Add cup oil and cup sugar.",
+    "Add cup oil and cup sugar."
+   ],
+   "v4-flash": [
+    "Add cup oil and cup sugar."
+   ]
+  },
+  "human": false,
+  "words": "Add a quarter cup oil and three quarter cup sugar.",
+  "wordsHeard": {
+   "latest": [
+    "Add a quarter cup oil and three quarter cup sugar."
+   ],
+   "v4-flash": [
+    "Add a quarter cup oil and three quarter cup sugar."
+   ]
+  }
+ },
+ {
+  "id": "dengue",
+  "lang": "en",
+  "text": "The dengue test is -ve and the malaria test is +ve.",
+  "heard": {
+   "latest": [
+    "The dengue test is V and the malaria test is plus V.",
+    "The dengue test is V and the malaria test is plus V.",
+    "The dengue test is v and the malaria test is plus v."
+   ],
+   "v4-flash": [
+    "The dengue test is v and the malaria test is plus v"
+   ]
+  },
+  "human": false,
+  "words": "The dengue test is negative and the malaria test is positive.",
+  "wordsHeard": {
+   "latest": [
+    "The dengue test is negative and the malaria test is positive."
+   ],
+   "v4-flash": [
+    "The dengue test is negative and the malaria test is positive."
+   ]
+  }
+ },
+ {
+  "id": "exam-tick",
+  "lang": "en",
+  "text": "Exam result: ✅",
+  "heard": {
+   "latest": [
+    "Exam result",
+    "Exam result",
+    "Exam result"
+   ]
+  },
+  "human": true
+ },
+ {
+  "id": "exam-cross",
+  "lang": "en",
+  "text": "Exam result: ❌",
+  "heard": {
+   "latest": [
+    "Exam result",
+    "Exam result",
+    "Exam result"
+   ]
+  },
+  "human": true
+ },
+ {
+  "id": "drops",
+  "lang": "en",
+  "text": "Give 5-10 drops, for 2-3 days.",
+  "heard": {
+   "latest": [
+    "Give five one zero drops for two three days",
+    "Give five one zero drops for two three days",
+    "Give five one zero drops for two three days."
+   ],
+   "v4-flash": [
+    "Give five one zero drops for two three days."
+   ]
+  },
+  "human": false,
+  "words": "Give five to ten drops, for two to three days.",
+  "wordsHeard": {
+   "latest": [
+    "Give five to ten drops for two to three days."
+   ],
+   "v4-flash": [
+    "Give five to ten drops for two to three days."
+   ]
+  }
+ },
+ {
+  "id": "algebra",
+  "lang": "en",
+  "text": "3x - 4 = 11",
+  "heard": {
+   "latest": [
+    "three x four equals eleven",
+    "three x four equals eleven",
+    "three x four equals eleven"
+   ],
+   "v4-flash": [
+    "three x four equals eleven"
+   ]
+  },
+  "human": false,
+  "words": "three x minus four equals eleven",
+  "wordsHeard": {
+   "latest": [
+    "three x minus four equals eleven"
+   ],
+   "v4-flash": [
+    "three x minus four equals eleven"
+   ]
+  }
+ },
+ {
+  "id": "area",
+  "lang": "en",
+  "text": "The area is 50 m², and x² is not x.",
+  "heard": {
+   "latest": [
+    "The area is fifty m and x is not x",
+    "The area is fifty m and x is not x.",
+    "The area is fifty m and x is not x."
+   ],
+   "v4-flash": [
+    "The area is fifty m and x is not x."
+   ]
+  },
+  "human": false,
+  "words": "The area is fifty square metres, and x squared is not x.",
+  "wordsHeard": {
+   "latest": [
+    "The area is fifty square meters and x squared is not x."
+   ],
+   "v4-flash": [
+    "The area is fifty square meters and x squared is not x."
+   ]
+  }
+ },
+ {
+  "id": "power",
+  "lang": "en",
+  "text": "It has 10⁶ cells, which is 1000000.",
+  "heard": {
+   "latest": [
+    "It has ten cells which is one million.",
+    "It has ten cells, which is one million.",
+    "It has ten cells, which is one million."
+   ],
+   "v4-flash": [
+    "It has ten cells, which is one million."
+   ]
+  },
+  "human": false,
+  "words": "It has ten to the power six cells, which is ten lakh.",
+  "wordsHeard": {
+   "latest": [
+    "It has ten to the power six cells, which is ten lakh."
+   ],
+   "v4-flash": [
+    "It has ten to the power six cells, which is ten lakh."
+   ]
+  }
+ },
+ {
+  "id": "half-hi",
+  "lang": "hi",
+  "text": "रात को ½ गोली लें।",
+  "heard": {
+   "latest": [
+    "रात को गोली लें।",
+    "रात को गोली लें",
+    "रात को गोली लें"
+   ],
+   "v4-flash": [
+    "रात को गोली लें।"
+   ]
+  },
+  "human": false,
+  "words": "रात को आधी गोली लें।",
+  "wordsHeard": {
+   "latest": [
+    "रात को आधी गोली लें।"
+   ],
+   "v4-flash": [
+    "रात को आधी गोली लें।"
+   ]
+  }
+ },
+ {
+  "id": "one-half-hi",
+  "lang": "hi",
+  "text": "रात को 1½ गोली लें।",
+  "heard": {
+   "latest": [
+    "रात को एक गोली लें।",
+    "रात को एक गोली लें।",
+    "रात को एक गोली लें।"
+   ],
+   "v4-flash": [
+    "रात को वन गोली लें।"
+   ]
+  },
+  "human": false,
+  "words": "रात को डेढ़ गोली लें।",
+  "wordsHeard": {
+   "latest": [
+    "रात को डेढ़ गोली लें।"
+   ],
+   "v4-flash": [
+    "रात को डेढ़ गोली लें"
+   ]
+  }
+ },
+ {
+  "id": "milk-hi",
+  "lang": "hi",
+  "text": "दूध 1½ लीटर लाना।",
+  "heard": {
+   "latest": [
+    "दूध एक लीटर लाना।",
+    "दूध एक लीटर लाना।",
+    "दूध एक लीटर लाना।"
+   ]
+  },
+  "human": true,
+  "words": "दूध डेढ़ लीटर लाना।",
+  "wordsHeard": {
+   "latest": [
+    "दूध डेढ़ लीटर लाना।",
+    "दूध डेढ़ लीटर लाना।",
+    "दूध डेढ़ लीटर लाना।"
+   ]
+  }
+ },
+ {
+  "id": "balance-hi",
+  "lang": "hi",
+  "text": "आपका बैलेंस -₹5,000 है।",
+  "heard": {
+   "latest": [
+    "आपका बैलेंस पाँच हज़ार रुपये है।",
+    "आपका बैलेंस पाँच हज़ार रुपये है।",
+    "आपका बैलेंस पाँच हज़ार रुपये है।"
+   ],
+   "v4-flash": [
+    "आपका बैलेंस पाँच हज़ार रुपये है।"
+   ]
+  },
+  "human": false,
+  "words": "आपका बैलेंस माइनस पाँच हज़ार रुपये है।",
+  "wordsHeard": {
+   "latest": [
+    "आपका बैलेंस माइनस पाँच हज़ार रुपये है।"
+   ],
+   "v4-flash": [
+    "आपका बैलेंस माइनस पाँच हज़ार रुपये है।"
+   ]
+  }
+ },
+ {
+  "id": "blood-hi",
+  "lang": "hi",
+  "text": "मरीज़ को B- खून चाहिए, B+ नहीं।",
+  "heard": {
+   "latest": [
+    "मरीज़ को बी खून चाहिए बी प्लस नहीं।",
+    "मरीज़ को बी खून चाहिए बी प्लस नहीं।",
+    "मरीज़ को बी खून चाहिए बी प्लस नहीं।"
+   ],
+   "v4-flash": [
+    "मरीज़ को बी खून चाहिए बी प्लस नहीं।"
+   ]
+  },
+  "human": false,
+  "words": "मरीज़ को बी नेगेटिव खून चाहिए, बी पॉज़िटिव नहीं।",
+  "wordsHeard": {
+   "latest": [
+    "मरीज़ को बी नेगेटिव खून चाहिए बी पॉजिटिव नहीं।"
+   ],
+   "v4-flash": [
+    "मरीज़ को बी नेगेटिव खून चाहिए बी पॉजिटिव नहीं।"
+   ]
+  }
+ },
+ {
+  "id": "half-bn",
+  "lang": "bn",
+  "text": "রাতে ½ ট্যাবলেট খান।",
+  "heard": {
+   "latest": [
+    "রাতে ট্যাবলেট খান",
+    "রাতে ট্যাবলেট খান",
+    "রাতে ট্যাবলেট খান"
+   ],
+   "v4-flash": [
+    "রাতে ট্যাবলেট খান"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-ta",
+  "lang": "ta",
+  "text": "இரவில் ½ மாத்திரை சாப்பிடுங்கள்.",
+  "heard": {
+   "latest": [
+    "இரவில் மாத்திரை சாப்பிடுங்கள்",
+    "இரவில் மாத்திரை சாப்பிடுங்கள்",
+    "இரவில் மாத்திரை சாப்பிடுங்கள்"
+   ],
+   "v4-flash": [
+    "இரவில் மாத்திரை சாப்பிடுங்கள்"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-te",
+  "lang": "te",
+  "text": "రాత్రి ½ మాత్ర వేసుకోండి.",
+  "heard": {
+   "latest": [
+    "రాత్రి మాత్ర వేసుకోండి",
+    "రాత్రి మాత్ర వేసుకోండి",
+    "రాత్రి మాత్ర వేసుకోండి"
+   ],
+   "v4-flash": [
+    "రాత్రి మాత్ర వేసుకోండి"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-kn",
+  "lang": "kn",
+  "text": "ರಾತ್ರಿ ½ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+  "heard": {
+   "latest": [
+    "ರಾತ್ರಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ",
+    "ರಾತ್ರಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ",
+    "ರಾತ್ರಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ"
+   ],
+   "v4-flash": [
+    "ರಾತ್ರಿ ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-ml",
+  "lang": "ml",
+  "text": "രാത്രി ½ ഗുളിക കഴിക്കുക.",
+  "heard": {
+   "latest": [
+    "രാത്രി ഗുളിക കഴിക്കുക",
+    "രാത്രി ഗുളിക കഴിക്കുക",
+    "രാത്രി ഗുളിക കഴിക്കുക"
+   ],
+   "v4-flash": [
+    "രാത്രി ഗുളിക കഴിക്കുക"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-mr",
+  "lang": "mr",
+  "text": "रात्री ½ गोळी घ्या.",
+  "heard": {
+   "latest": [
+    "रात्री गोळी घ्या",
+    "रात्री गोळी घ्या",
+    "रात्री गोळी घ्या"
+   ],
+   "v4-flash": [
+    "रात्री गोळी घ्या"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-gu",
+  "lang": "gu",
+  "text": "રાત્રે ½ ગોળી લો.",
+  "heard": {
+   "latest": [
+    "રાત્રે ગોળી લો",
+    "રાત્રે ગોળી લો",
+    "રાત્રે ગોળી લો"
+   ],
+   "v4-flash": [
+    "રાત્રે ગોળી લો"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-pa",
+  "lang": "pa",
+  "text": "ਰਾਤ ਨੂੰ ½ ਗੋਲੀ ਲਓ।",
+  "heard": {
+   "latest": [
+    "ਰਾਤ ਨੂੰ ਗੋਲੀ ਲਓ।",
+    "ਰਾਤ ਨੂੰ ਗੋਲੀ ਲਓ",
+    "ਰਾਤ ਨੂੰ ਗੋਲੀ ਲਓ"
+   ],
+   "v4-flash": [
+    "ਰਾਤ ਨੂੰ ਗੋਲੀ ਲਓ।"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "half-od",
+  "lang": "od",
+  "text": "ରାତିରେ ½ ବଟିକା ଖାଆନ୍ତୁ।",
+  "heard": {
+   "latest": [
+    "ରାତିରେ ବଟିକା ଖାଆନ୍ତୁ",
+    "ରାତିରେ ବଟିକା ଖାଆନ୍ତୁ",
+    "ରାତିରେ ବଟିକା ଖାଆନ୍ତୁ"
+   ],
+   "v4-flash": [
+    "ରାତିରେ ବଟିକା ଖାଆନ୍ତୁ।"
+   ]
+  },
+  "human": false
+ },
+ {
+  "id": "microgram",
+  "lang": "en",
+  "text": "Take 50 µg daily.",
+  "heard": {
+   "latest": [
+    "Take fifty G daily.",
+    "Take fifty g daily.",
+    "Take fifty G daily."
+   ]
+  },
+  "human": false,
+  "words": "Take fifty micrograms daily.",
+  "wordsHeard": {
+   "latest": [
+    "Take fifty Micramed daily"
+   ]
+  }
+ },
+ {
+  "id": "fine-range",
+  "lang": "en",
+  "text": "Fine is ₹500-1000.",
+  "heard": {
+   "latest": [
+    "Fine is five hundred r u p e e e s one zero zero zero",
+    "Fine is five hundred R U P E E S one zero zero zero",
+    "Fine is five hundred r u p e s one zero zero zero"
+   ]
+  },
+  "human": false,
+  "words": "Fine is five hundred to one thousand rupees.",
+  "wordsHeard": {
+   "latest": [
+    "Fine is five hundred to one thousand rupees"
+   ]
+  }
+ },
+ {
+  "id": "peroxide",
+  "lang": "en",
+  "text": "The bottle has H₂O₂.",
+  "heard": {
+   "latest": [
+    "The bottle has H O.",
+    "The bottle has H O.",
+    "The bottle has H O."
+   ]
+  },
+  "human": false,
+  "words": "The bottle has hydrogen peroxide.",
+  "wordsHeard": {
+   "latest": [
+    "The bottle has hydrogen peroxide."
+   ]
+  }
+ },
+ {
+  "id": "dilute",
+  "lang": "en",
+  "text": "Dilute it 1:10.",
+  "heard": {
+   "latest": [
+    "Diluted one ten",
+    "Dilute it one ten",
+    "Diluted one ten"
+   ]
+  },
+  "human": false,
+  "words": "Dilute it one to ten.",
+  "wordsHeard": {
+   "latest": [
+    "Dilute it one to ten"
+   ]
+  }
+ },
+ {
+  "id": "about",
+  "lang": "en",
+  "text": "Bring ~5 chairs.",
+  "heard": {
+   "latest": [
+    "Bring five chairs.",
+    "Bring five chairs.",
+    "Bring five chairs."
+   ]
+  },
+  "human": false,
+  "words": "Bring about five chairs.",
+  "wordsHeard": {
+   "latest": [
+    "Bring about five chairs."
+   ]
+  }
+ },
+ {
+  "id": "approx",
+  "lang": "en",
+  "text": "Cost ≈ ₹400.",
+  "heard": {
+   "latest": [
+    "Cost four hundred rupees",
+    "Cost four hundred rupees",
+    "Cost four hundred rupees"
+   ]
+  },
+  "human": false,
+  "words": "Cost is about four hundred rupees.",
+  "wordsHeard": {
+   "latest": [
+    "Cost is about four hundred rupees"
+   ]
+  }
+ },
+ {
+  "id": "rupee-ending",
+  "lang": "en",
+  "text": "Rent is ₹500/- only.",
+  "heard": {
+   "latest": [
+    "Ghent is five hundred rupees by only",
+    "Credit is five hundred rupees by only.",
+    "The rent is five hundred rupees by only."
+   ]
+  },
+  "human": false,
+  "words": "Rent is five hundred rupees only.",
+  "wordsHeard": {
+   "latest": [
+    "Rent is five hundred rupees only."
+   ]
+  }
+ },
+ {
+  "id": "without",
+  "lang": "en",
+  "text": "One tea w/o sugar.",
+  "heard": {
+   "latest": [
+    "One T W by O sugar.",
+    "One T W by O sugar.",
+    "One T W by O Sugar"
+   ]
+  },
+  "human": false,
+  "words": "One tea without sugar.",
+  "wordsHeard": {
+   "latest": [
+    "One tea without sugar."
+   ]
+  }
+ },
+ {
+  "id": "arrow",
+  "lang": "en",
+  "text": "Train: Delhi → Agra",
+  "heard": {
+   "latest": [
+    "Train Delhi Gives Agra",
+    "Train Delhi Gives Agra",
+    "Train Delhi Gives Agra"
+   ]
+  },
+  "human": false,
+  "words": "Train: Delhi to Agra",
+  "wordsHeard": {
+   "latest": [
+    "Train, Delhi to Agra."
+   ]
+  }
+ },
+ {
+  "id": "tuesday",
+  "lang": "en",
+  "text": "The clinic is open Tue.",
+  "heard": {
+   "latest": [
+    "The clinic is open, Pam.",
+    "The clinic is open, pay.",
+    "The clinic is open Palmer."
+   ]
+  },
+  "human": false,
+  "words": "The clinic is open Tuesday.",
+  "wordsHeard": {
+   "latest": [
+    "The clinic is open Tuesday."
+   ]
+  }
+ },
+ {
+  "id": "tuesday-date",
+  "lang": "en",
+  "text": "Your visit is on Tue. 5 January.",
+  "heard": {
+   "latest": [
+    "Your visit is on ki fifth January.",
+    "Your visit is on Pume fifth January.",
+    "Your visit is on P E fifth January."
+   ]
+  },
+  "human": false,
+  "words": "Your visit is on Tuesday, 5 January.",
+  "wordsHeard": {
+   "latest": [
+    "Your visit is on Tuesday, fifth January."
+   ]
+  }
+ }
+]

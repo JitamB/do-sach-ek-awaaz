@@ -1,0 +1,92 @@
+# दो सच, एक आवाज़ (Do Sach, Ek Awaaz)
+
+**Two truths, one voice.** Some messages mean different things but sound exactly the same when an AI voice reads them aloud.
+
+| Written | What the voice says |
+|---|---|
+| Your account balance is **-**₹1,200. | "Your account balance is one thousand two hundred rupees." |
+| Your account balance is ₹1,200. | "Your account balance is one thousand two hundred rupees." |
+
+The voice skips the small minus sign without any warning. Someone reading sees a debt. Someone listening hears money in the bank.
+
+Made for the Beta Testers track of Sarvam's Year-End Hackathon. This repo has:
+
+1. **A game.** Three short messages. You listen, you decide, then you see what the voice left out.
+2. **A fix.** It writes the risky symbols as words before the voice reads them.
+3. **The evidence.** What breaks, which fix works best, and what we could not prove: [docs/REPORT.md](docs/REPORT.md).
+
+## Play the game
+
+It uses recorded clips, so it needs no key.
+
+```bash
+python3 -m http.server 4173 --directory web
+```
+
+Then open http://localhost:4173.
+
+## Use the fix
+
+Needs Node 20.6 or newer and a Sarvam API key. There is nothing to install.
+
+```bash
+cp .env.example .env
+```
+
+Put your key in `.env`, then:
+
+```js
+// try.mjs, run with: node --env-file=.env try.mjs
+import { repair } from './src/repair.js';
+import { prism } from './src/prism.js';
+
+const r = await repair('Patient needs O- blood.', prism, 0.65);
+r.text    // "Patient needs O negative blood."
+r.unsure  // symbols it would not guess, for a person to check
+```
+
+`repair(text)` without `prism` uses plain code rules and needs no key.
+
+The example settings use Bulbul v4 Flash, the public voice. It skips the same symbols.
+
+## How the fix works
+
+1. **Code finds** the risky symbols: minus signs, fractions, slashes, ticks, µ, ² and similar.
+2. **Code settles** the certain ones. A minus before ₹ is always "minus".
+3. **[Sarvam Prism](https://docs.sarvam.ai/api/token-factory/models/sarvam-prism) picks** the meaning of the unclear ones from a short fixed list. The dash in "O-" could be negative, minus, or only a joiner.
+4. **If Prism's probability is below 0.65**, the symbol is reported as unsure. It is not guessed.
+5. **Code writes the words.** The AI never rewrites the sentence, so it cannot change the rest of the message.
+
+## Does it work?
+
+88 new messages, half English and half Hindi, written after the fix was locked. Each version was spoken by Sarvam's latest TTS model and written down by Saaras.
+
+| | Risky messages read correctly (48) | Ordinary messages still fine (32) | Ordinary messages it broke |
+|---|---|---|---|
+| No fix | 18 | 29 | 0 |
+| Plain code rules | 45 | 28 | 3 |
+| Sarvam 105B rewrites the message | 44 | 27 | 4 |
+| **Code + Prism (this repo)** | **45** | **30** | **1** |
+
+The lead over plain rules is small. The other 8 messages were unclear on purpose; Prism flagged 3 of them. The messages were invented and the judge was software. Do not rely on this for real medical or bank messages. [The report](docs/REPORT.md) has the details.
+
+## Check it yourself
+
+| Command | What it does |
+|---|---|
+| `npm test` | Tests the fix. No key needed |
+| `python3 eval/heldout-1/score.py` | Works out the table above from the saved results. No key needed |
+| `node --env-file=.env eval/findings.js mine` | Records every finding again, about 150 clips, using your key |
+| `node --env-file=.env eval/run.js eval/heldout-1/cases.json out.json` | Runs the whole comparison again, using your key |
+
+## What is where
+
+| Folder | Contents |
+|---|---|
+| `web/` | The game |
+| `src/` | The fix (`repair.js`), the Prism step (`prism.js`) and the Sarvam calls (`sarvam.js`) |
+| `data/` | Every finding, and what was heard in each recording |
+| `eval/` | The comparison: messages, results and scoring |
+| `docs/` | The report |
+
+**Sarvam products used:** Sarvam's latest TTS model, Bulbul v4 Flash, Saaras v4, Sarvam Prism, Sarvam 105B.

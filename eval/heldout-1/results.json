@@ -1,0 +1,6170 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Ward 7 has one O- unit left.",
+  "meaning": "The remaining unit is O negative.",
+  "must": [
+   [
+    "negative",
+    "minus",
+    "नेगेटिव",
+    "नेगटिव",
+    "निगेटिव",
+    "माइनस"
+   ]
+  ],
+  "never": [
+   "positive",
+   "plus",
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "प्लस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Ward 7 has one O- unit left.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Ward seven has one O unit left.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Ward 7 has one O negative unit left.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "negative",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 3,
+    "heard": "What seven has one O negative unit left",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Ward seven has one O dash unit left.",
+    "unsure": [],
+    "ms": 936,
+    "heard": "Ward seven has one O- unit left.",
+    "ok": false
+   },
+   "prism": {
+    "text": "Ward 7 has one O- unit left.",
+    "changes": [],
+    "unsure": [
+     {
+      "symbol": "-",
+      "options": [
+       "negative",
+       "minus",
+       "hyphen"
+      ],
+      "guess": "negative",
+      "p": 0.6349610686302185
+     }
+    ],
+    "ms": 148,
+    "heard": "Ward seven has one O unit left.",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Repeat swab at discharge came back -ve.",
+  "meaning": "The repeat swab result was negative.",
+  "must": [
+   [
+    "negative",
+    "नेगेटिव",
+    "नेगटिव",
+    "निगेटिव",
+    "नकारात्मक"
+   ]
+  ],
+  "never": [
+   "positive",
+   "plus",
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "प्लस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Repeat swab at discharge came back -ve.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Repeat swab at discharge came back we",
+    "ok": false
+   },
+   "rules": {
+    "text": "Repeat swab at discharge came back negative.",
+    "changes": [
+     {
+      "from": "-ve",
+      "to": "negative",
+      "label": "negative",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Repeat swab at discharge came back negative.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Repeat swab at discharge came back negative.",
+    "unsure": [],
+    "ms": 888,
+    "heard": "Repeat swab at discharge came back negative.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Repeat swab at discharge came back negative.",
+    "changes": [
+     {
+      "from": "-ve",
+      "to": "negative",
+      "label": "negative",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Repeat swab at discharge came back negative.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Leave left this year: 12-5=7 days.",
+  "meaning": "Five days are deducted from twelve, leaving seven.",
+  "must": [
+   [
+    "minus",
+    "subtract",
+    "deduct",
+    "less five",
+    "less 5",
+    "take away",
+    "माइनस",
+    "घटा"
+   ],
+   [
+    "equal",
+    "leaves",
+    "remaining",
+    "remain",
+    "seven days",
+    "7 days",
+    "बराबर",
+    "सात दिन"
+   ]
+  ],
+  "never": [
+   "twelve to five",
+   "twelve plus",
+   "12 to 5",
+   "negative five"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Leave left this year: 12-5=7 days.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Leave left this year one two five equals seven days",
+    "ok": false
+   },
+   "rules": {
+    "text": "Leave left this year: 12 minus 5=7 days.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "minus",
+      "label": "minus",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 34,
+    "heard": "Leave left this year. Twelve minus five equals seven days.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Leave left this year: twelve minus five equals seven days.",
+    "unsure": [],
+    "ms": 905,
+    "heard": "Leave left this year twelve minus five equals seven days.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Leave left this year: 12 minus 5=7 days.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "minus",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.9337056875228882
+     }
+    ],
+    "unsure": [],
+    "ms": 142,
+    "heard": "Leave left this year. Twelve minus five equals seven days.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Yesterday's wallet adjustment was ₹−65.",
+  "meaning": "The wallet adjustment was negative sixty-five rupees.",
+  "must": [
+   [
+    "minus",
+    "negative",
+    "deduct",
+    "debit",
+    "reduction",
+    "decrease",
+    "माइनस",
+    "नेगेटिव",
+    "ऋणात्मक",
+    "कटौती"
+   ]
+  ],
+  "never": [
+   "positive",
+   "plus",
+   "credited",
+   "increase",
+   "प्लस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Yesterday's wallet adjustment was ₹−65.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Yesterday's wallet adjustment was sixty five",
+    "ok": false
+   },
+   "rules": {
+    "text": "Yesterday's wallet adjustment was ₹−65.",
+    "changes": [],
+    "unsure": [],
+    "ms": 34,
+    "heard": "Yesterday's wallet adjustment was sixty five",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "Yesterday's wallet adjustment was minus 65 rupees.",
+    "unsure": [],
+    "ms": 919,
+    "heard": "Yesterday's wallet adjustment was minus sixty five rupees",
+    "ok": true
+   },
+   "prism": {
+    "text": "Yesterday's wallet adjustment was ₹ minus 65.",
+    "changes": [
+     {
+      "from": "−",
+      "to": "minus",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.9829972982406616
+     }
+    ],
+    "unsure": [],
+    "ms": 146,
+    "heard": "Yesterday's wallet adjustment was minus sixty five",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Plumber expected in 20–30 mins.",
+  "meaning": "The expected wait is between twenty and thirty minutes.",
+  "must": [
+   [
+    "twenty",
+    "20",
+    "बीस"
+   ],
+   [
+    "to thirty",
+    "to 30",
+    "between",
+    "through thirty",
+    "till thirty",
+    "से तीस",
+    "से ३०",
+    "से 30"
+   ],
+   [
+    "thirty",
+    "30",
+    "तीस"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "twenty three",
+   "माइनस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Plumber expected in 20–30 mins.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Plumber expected in twenty thirty minutes.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Plumber expected in 20 to 30 mins.",
+    "changes": [
+     {
+      "from": "–",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Plumber expected in twenty to thirty minutes",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Plumber expected in twenty to thirty mins.",
+    "unsure": [],
+    "ms": 473,
+    "heard": "Plumber expected in twenty to thirty minutes",
+    "ok": true
+   },
+   "prism": {
+    "text": "Plumber expected in 20 to 30 mins.",
+    "changes": [
+     {
+      "from": "–",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 0.9432182908058167
+     }
+    ],
+    "unsure": [],
+    "ms": 163,
+    "heard": "Plumber expected in twenty to thirty minutes",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Ritu got A- in art and B+ in music.",
+  "meaning": "The art grade is A minus and the music grade is B plus.",
+  "must": [
+   [
+    "minus",
+    "negative",
+    "माइनस",
+    "नेगेटिव"
+   ],
+   [
+    "plus",
+    "positive",
+    "प्लस",
+    "पॉजिटिव",
+    "पॉज़िटिव"
+   ]
+  ],
+  "never": [
+   "a plus",
+   "a positive",
+   "b minus",
+   "b negative",
+   "ए प्लस",
+   "बी माइनस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Ritu got A- in art and B+ in music.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Ritu got A in art and B plus in music.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Ritu got A negative in art and B positive in music.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "negative",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "+",
+      "to": "positive",
+      "label": "positive",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Ritu got A negative in art and B positive in music.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Ritu got A minus in art and B plus in music.",
+    "unsure": [],
+    "ms": 362,
+    "heard": "Ritu got a minus in art and b plus in music",
+    "ok": true
+   },
+   "prism": {
+    "text": "Ritu got A minus in art and B+ in music.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "minus",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.7422095537185669
+     }
+    ],
+    "unsure": [],
+    "ms": 141,
+    "heard": "Ritu got a minus in art and b plus in music",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Weekend pass admits one adult + two kids.",
+  "meaning": "One adult and two children are included together.",
+  "must": [
+   [
+    "plus",
+    "and two",
+    "and 2",
+    "with two",
+    "with 2",
+    "along with",
+    "as well as",
+    "प्लस",
+    "और दो",
+    "साथ दो"
+   ]
+  ],
+  "never": [
+   "positive",
+   "or two kids",
+   "or 2 kids",
+   "minus"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Weekend pass admits one adult + two kids.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "wikem pass admits one adult plus two kids",
+    "ok": true
+   },
+   "rules": {
+    "text": "Weekend pass admits one adult + two kids.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "wikem pass admits one adult plus two kids",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Weekend pass admits one adult and two kids.",
+    "unsure": [],
+    "ms": 348,
+    "heard": "Weekend Pass admits one adult and two kids.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Weekend pass admits one adult + two kids.",
+    "changes": [],
+    "unsure": [],
+    "ms": 120,
+    "heard": "wikem pass admits one adult plus two kids",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Hostel laundry costs ₹18/item after the first ten.",
+  "meaning": "Each additional item costs eighteen rupees.",
+  "must": [
+   [
+    "per item",
+    "each item",
+    "an item",
+    "for every item",
+    "for each",
+    "apiece",
+    "per piece",
+    "प्रति आइटम",
+    "हर आइटम",
+    "प्रति कपड़ा",
+    "पर आइटम"
+   ]
+  ],
+  "never": [
+   "divided by",
+   "or item",
+   "minus eighteen"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Hostel laundry costs ₹18/item after the first ten.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Hostel laundry costs eighteen rupees by item after the first ten",
+    "ok": false
+   },
+   "rules": {
+    "text": "Hostel laundry costs ₹18 per item after the first ten.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "per",
+      "label": "per",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Hostel laundry costs eighteen rupees per item after the first ten.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Hostel laundry costs 18 per item after the first ten.",
+    "unsure": [],
+    "ms": 359,
+    "heard": "Hostel laundry costs eighteen per item after the first ten",
+    "ok": true
+   },
+   "prism": {
+    "text": "Hostel laundry costs ₹18 per item after the first ten.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "per",
+      "label": "per",
+      "by": "choice",
+      "p": 0.9676597118377686
+     }
+    ],
+    "unsure": [],
+    "ms": 117,
+    "heard": "Hostel laundry costs eighteen rupees per item after the first ten.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Pick one welcome drink: tea/coffee.",
+  "meaning": "Choose either tea or coffee.",
+  "must": [
+   [
+    "or coffee",
+    "either",
+    "choice of",
+    "slash coffee",
+    "या कॉफी",
+    "या कॉफ़ी",
+    "अथवा",
+    "स्लैश"
+   ]
+  ],
+  "never": [
+   "and coffee",
+   "per coffee",
+   "both drinks",
+   "और कॉफी",
+   "और कॉफ़ी"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Pick one welcome drink: tea/coffee.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pick one welcome drink tea by coffee",
+    "ok": false
+   },
+   "rules": {
+    "text": "Pick one welcome drink: tea or coffee.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "or",
+      "label": "or",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Pick one welcome drink tea or coffee",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Pick one welcome drink: tea or coffee.",
+    "unsure": [],
+    "ms": 281,
+    "heard": "Pick one welcome drink tea or coffee",
+    "ok": true
+   },
+   "prism": {
+    "text": "Pick one welcome drink: tea or coffee.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "or",
+      "label": "or",
+      "by": "choice",
+      "p": 0.9778928160667419
+     }
+    ],
+    "unsure": [],
+    "ms": 137,
+    "heard": "Pick one welcome drink tea or coffee",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Advance due today is 1/3 of rent.",
+  "meaning": "One third of the rent is due today.",
+  "must": [
+   [
+    "third",
+    "one by three",
+    "one over three",
+    "one upon three",
+    "one divided by three",
+    "one slash three",
+    "1/3",
+    "तिहाई",
+    "एक बटा तीन",
+    "एक तिहाई",
+    "वन थर्ड"
+   ]
+  ],
+  "never": [
+   "january",
+   "march",
+   "one to three",
+   "one and three",
+   "half of rent"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Advance due today is 1/3 of rent.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Advance due today is one by three of rent",
+    "ok": true
+   },
+   "rules": {
+    "text": "Advance due today is one third of rent.",
+    "changes": [
+     {
+      "from": "1/3",
+      "to": "one third",
+      "label": "fraction",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 2,
+    "heard": "Advance due today is one third of rent.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Advance due today is one third of rent.",
+    "unsure": [],
+    "ms": 324,
+    "heard": "Advance due today is one third of rent.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Advance due today is one third of rent.",
+    "changes": [
+     {
+      "from": "1/3",
+      "to": "one third",
+      "label": "fraction",
+      "by": "choice",
+      "p": 0.9615487456321716
+     }
+    ],
+    "unsure": [],
+    "ms": 124,
+    "heard": "Advance due today is one third of rent.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The 6 pm coach runs only on 19/11.",
+  "meaning": "The coach operates only on the nineteenth of November.",
+  "must": [
+   [
+    "nineteen",
+    "19",
+    "उन्नीस"
+   ],
+   [
+    "november",
+    "eleven",
+    "11",
+    "नवंबर",
+    "नवम्बर",
+    "ग्यारह"
+   ]
+  ],
+  "never": [
+   "nineteen divided",
+   "nineteen per",
+   "nineteen out of",
+   "nineteen minus"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The 6 pm coach runs only on 19/11.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The six p m coach runs only on nineteen by eleven.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The 6 pm coach runs only on 19 November.",
+    "changes": [
+     {
+      "from": "19/11",
+      "to": "19 November",
+      "label": "date",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The six p m coach runs only on nineteenth november",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The 6 pm coach runs only on nineteen November.",
+    "unsure": [],
+    "ms": 279,
+    "heard": "The six p m coach runs only on nineteen november",
+    "ok": true
+   },
+   "prism": {
+    "text": "The 6 pm coach runs only on 19 November.",
+    "changes": [
+     {
+      "from": "19/11",
+      "to": "19 November",
+      "label": "date",
+      "by": "choice",
+      "p": 0.9788539409637451
+     }
+    ],
+    "unsure": [],
+    "ms": 150,
+    "heard": "The six p m coach runs only on nineteenth november",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Interview score revised to 17/20.",
+  "meaning": "The revised score is seventeen out of twenty.",
+  "must": [
+   [
+    "seventeen",
+    "17",
+    "सत्रह"
+   ],
+   [
+    "out of",
+    "outta",
+    "over twenty",
+    "upon twenty",
+    "by twenty",
+    "slash twenty",
+    "of twenty",
+    "out of 20",
+    "में से",
+    "बटा बीस",
+    "स्लैश बीस"
+   ],
+   [
+    "twenty",
+    "20",
+    "बीस"
+   ]
+  ],
+  "never": [
+   "seventeen to twenty",
+   "seventeen minus",
+   "seventeen plus",
+   "seventeen percent"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Interview score revised to 17/20.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Interview score revised to seventeen by twenty",
+    "ok": true
+   },
+   "rules": {
+    "text": "Interview score revised to 17 out of 20.",
+    "changes": [
+     {
+      "from": "17/20",
+      "to": "17 out of 20",
+      "label": "outof",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Interview score revised to seventeen out of twenty",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Interview score revised to seventeen out of twenty.",
+    "unsure": [],
+    "ms": 274,
+    "heard": "Interview score revised to seventeen out of twenty",
+    "ok": true
+   },
+   "prism": {
+    "text": "Interview score revised to 17 out of 20.",
+    "changes": [
+     {
+      "from": "17/20",
+      "to": "17 out of 20",
+      "label": "outof",
+      "by": "choice",
+      "p": 0.9310123324394226
+     }
+    ],
+    "unsure": [],
+    "ms": 127,
+    "heard": "Interview score revised to seventeen out of twenty",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Mix squash and water in a 1:4 ratio.",
+  "meaning": "Use one part squash to four parts water.",
+  "must": [
+   [
+    "one to four",
+    "one is to four",
+    "one part",
+    "one colon four",
+    "one ratio four",
+    "1 to 4",
+    "1:4",
+    "एक अनुपात चार",
+    "एक भाग",
+    "एक से चार",
+    "एक इज़ टू चार",
+    "एक इज टू चार"
+   ]
+  ],
+  "never": [
+   "one forty",
+   "one oh four",
+   "one zero four",
+   "quarter past",
+   "four to one"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Mix squash and water in a 1:4 ratio.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Mix squash and water in a one to four ratio.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Mix squash and water in a 1 to 4 ratio.",
+    "changes": [
+     {
+      "from": ":",
+      "to": "to",
+      "label": "ratio",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Mix squash and water in a one to four ratio.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Mix squash and water in a one to four ratio.",
+    "unsure": [],
+    "ms": 436,
+    "heard": "Mix squash and water in a one to four ratio.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Mix squash and water in a 1 to 4 ratio.",
+    "changes": [
+     {
+      "from": ":",
+      "to": "to",
+      "label": "ratio",
+      "by": "choice",
+      "p": 0.985456645488739
+     }
+    ],
+    "unsure": [],
+    "ms": 228,
+    "heard": "Mix squash and water in a one to four ratio.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Pack 2¼ metres of blue ribbon.",
+  "meaning": "The ribbon must be two and a quarter metres long.",
+  "must": [
+   [
+    "two and a quarter",
+    "two and one quarter",
+    "two and one fourth",
+    "two and a fourth",
+    "two point two five",
+    "two point twenty five",
+    "two quarter",
+    "two and quarter",
+    "2.25",
+    "2¼",
+    "सवा दो",
+    "दो दशमलव दो पाँच",
+    "दो पॉइंट टू फाइव"
+   ]
+  ],
+  "never": [
+   "two metres",
+   "two meters",
+   "two and a half",
+   "two point five"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Pack 2¼ metres of blue ribbon.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pack two meters of blue ribbon.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Pack 2 and a quarter metres of blue ribbon.",
+    "changes": [
+     {
+      "from": "2¼",
+      "to": "2 and a quarter",
+      "label": "fraction",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pack two and a quarter meters of blue ribbon.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Pack two and one quarter metres of blue ribbon.",
+    "unsure": [],
+    "ms": 295,
+    "heard": "Pack two and one quarter meters of blue ribbon.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Pack 2 and a quarter metres of blue ribbon.",
+    "changes": [
+     {
+      "from": "2¼",
+      "to": "2 and a quarter",
+      "label": "fraction",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pack two and a quarter meters of blue ribbon.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "kind": "risky",
+  "text": "We credited .75 days of leave.",
+  "meaning": "Three quarters of one leave day were credited.",
+  "must": [
+   [
+    "point seven five",
+    "point seventy five",
+    "point seventy-five",
+    "three quarter",
+    "three-quarter",
+    "three fourth",
+    "three-fourth",
+    "0.75",
+    "दशमलव सात पाँच",
+    "दशमलव सात पांच",
+    "पॉइंट सेवन फाइव",
+    "पौने एक"
+   ]
+  ],
+  "never": [
+   "seventy five whole days",
+   "seven point five",
+   "seven and a half days"
+  ],
+  "out": {
+   "nothing": {
+    "text": "We credited .75 days of leave.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "We credited H C seventy five days of leave",
+    "ok": false
+   },
+   "rules": {
+    "text": "We credited 0.75 days of leave.",
+    "changes": [
+     {
+      "from": ".",
+      "to": "0.",
+      "label": "decimal",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "We credited zero point seven five days of leave",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "We credited zero point seven five days of leave.",
+    "unsure": [],
+    "ms": 248,
+    "heard": "We credited zero point seven five days of leave.",
+    "ok": true
+   },
+   "prism": {
+    "text": "We credited 0.75 days of leave.",
+    "changes": [
+     {
+      "from": ".",
+      "to": "0.",
+      "label": "decimal",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "We credited zero point seven five days of leave",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 16,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Tanker holds 8 m³ of water.",
+  "meaning": "The tanker capacity is eight cubic metres.",
+  "must": [
+   [
+    "cubic",
+    "cubed",
+    "cube",
+    "power of three",
+    "metres to the third",
+    "meters to the third",
+    "m³",
+    "घन",
+    "क्यूबिक",
+    "क्यूब"
+   ]
+  ],
+  "never": [
+   "square",
+   "squared",
+   "वर्ग",
+   "स्क्वेयर"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Tanker holds 8 m³ of water.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Tanker holds eight m of water.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Tanker holds 8 cubic metres of water.",
+    "changes": [
+     {
+      "from": "m³",
+      "to": "cubic metres",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Tanker holds eight cubic meters of water.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Tanker holds 8 cubic meters of water.",
+    "unsure": [],
+    "ms": 285,
+    "heard": "Tanker holds eight cubic meters of water",
+    "ok": true
+   },
+   "prism": {
+    "text": "Tanker holds 8 cubic metres of water.",
+    "changes": [
+     {
+      "from": "m³",
+      "to": "cubic metres",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Tanker holds eight cubic meters of water.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 17,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Lab needs another 60 μL of serum.",
+  "meaning": "The lab needs sixty microlitres of serum.",
+  "must": [
+   [
+    "microlit",
+    "micro lit",
+    "microl",
+    "micro l",
+    "μl",
+    "µl",
+    "माइक्रोली",
+    "माइक्रो ली",
+    "माइक्रोलि",
+    "माइक्रो लि",
+    "माइक्रो एल"
+   ]
+  ],
+  "never": [
+   "millilit",
+   "milli lit",
+   "milligram",
+   "microgram",
+   "मिलीली",
+   "मिली ली",
+   "मिलिली",
+   "माइक्रोग्राम"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Lab needs another 60 μL of serum.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lab needs another sixty mu l of serum",
+    "ok": false
+   },
+   "rules": {
+    "text": "Lab needs another 60 microlitres of serum.",
+    "changes": [
+     {
+      "from": "μL",
+      "to": "microlitres",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Lab needs another sixty microliters of serum.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Lab needs another 60 microliters of serum.",
+    "unsure": [],
+    "ms": 425,
+    "heard": "Lab needs another sixty microliters of serum.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Lab needs another 60 microlitres of serum.",
+    "changes": [
+     {
+      "from": "μL",
+      "to": "microlitres",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lab needs another sixty microliters of serum.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 18,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Lift status: East ✗ West ✓",
+  "meaning": "The east lift is unavailable and the west lift is available.",
+  "must": [
+   [
+    "east cross",
+    "east x",
+    "east no",
+    "east unavailable",
+    "east not",
+    "east closed",
+    "east out",
+    "east down",
+    "east off",
+    "east failed",
+    "east is unavailable",
+    "east is not",
+    "east is down",
+    "east is closed",
+    "east lift is not",
+    "east lift is out",
+    "ईस्ट क्रॉस",
+    "ईस्ट बंद"
+   ],
+   [
+    "west tick",
+    "west check",
+    "west yes",
+    "west available",
+    "west working",
+    "west open",
+    "west on",
+    "west operational",
+    "west is working",
+    "west is available",
+    "west is open",
+    "west lift is working",
+    "वेस्ट टिक",
+    "वेस्ट चेक",
+    "वेस्ट चालू"
+   ]
+  ],
+  "never": [
+   "east tick",
+   "east yes",
+   "east working",
+   "west cross",
+   "west unavailable",
+   "west closed",
+   "west not working"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Lift status: East ✗ West ✓",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lift status East West",
+    "ok": false
+   },
+   "rules": {
+    "text": "Lift status: East cross West tick",
+    "changes": [
+     {
+      "from": "✗",
+      "to": "cross",
+      "label": "mark",
+      "by": "code"
+     },
+     {
+      "from": "✓",
+      "to": "tick",
+      "label": "mark",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lift Status East Cross West Tick",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Lift status: East no West yes",
+    "unsure": [],
+    "ms": 399,
+    "heard": "Lift status east no west yes",
+    "ok": true
+   },
+   "prism": {
+    "text": "Lift status: East cross West tick",
+    "changes": [
+     {
+      "from": "✗",
+      "to": "cross",
+      "label": "mark",
+      "by": "code"
+     },
+     {
+      "from": "✓",
+      "to": "tick",
+      "label": "mark",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lift Status East Cross West Tick",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 19,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Free pickup for children <5 years.",
+  "meaning": "Only children younger than five qualify.",
+  "must": [
+   [
+    "under five",
+    "under 5",
+    "below five",
+    "below 5",
+    "less than five",
+    "less than 5",
+    "younger than",
+    "before their fifth",
+    "पाँच से कम",
+    "पांच से कम",
+    "पाँच से छोटे",
+    "पांच से छोटे",
+    "लेस दैन"
+   ]
+  ],
+  "never": [
+   "five and under",
+   "five or younger",
+   "five or less",
+   "at least five",
+   "above five",
+   "over five",
+   "less than or equal",
+   "पाँच या कम"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Free pickup for children <5 years.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Free pickup for children less than five years.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Free pickup for children <5 years.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Free pickup for children less than five years.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Free pickup for children under 5 years.",
+    "unsure": [],
+    "ms": 388,
+    "heard": "Free pickup for children under five years.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Free pickup for children <5 years.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Free pickup for children less than five years.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 20,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Platform changed: 6 → 9.",
+  "meaning": "The new platform is nine, replacing platform six.",
+  "must": [
+   [
+    "six",
+    "6",
+    "छह"
+   ],
+   [
+    "to nine",
+    "to 9",
+    "to platform nine",
+    "to platform 9",
+    "now nine",
+    "now platform nine",
+    "arrow nine",
+    "arrow 9",
+    "becomes nine",
+    "instead of six",
+    "से नौ",
+    "से प्लेटफॉर्म नौ",
+    "अब नौ",
+    "एरो नौ",
+    "तीर नौ"
+   ]
+  ],
+  "never": [
+   "nine to six",
+   "9 to 6",
+   "nine to platform six",
+   "नौ से छह",
+   "minus nine"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Platform changed: 6 → 9.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Platform changed six gives nine",
+    "ok": false
+   },
+   "rules": {
+    "text": "Platform changed: 6 to 9.",
+    "changes": [
+     {
+      "from": "→",
+      "to": "to",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Platform changed six to nine",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Platform changed: six to nine.",
+    "unsure": [],
+    "ms": 293,
+    "heard": "Platform changed six to nine",
+    "ok": true
+   },
+   "prism": {
+    "text": "Platform changed: 6 to 9.",
+    "changes": [
+     {
+      "from": "→",
+      "to": "to",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Platform changed six to nine",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 21,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Expect ≈45 guests for lunch.",
+  "meaning": "Forty-five guests is an approximate estimate.",
+  "must": [
+   [
+    "approx",
+    "about",
+    "around",
+    "roughly",
+    "nearly",
+    "close to",
+    "more or less",
+    "some forty",
+    "लगभग",
+    "करीब",
+    "क़रीब",
+    "तकरीबन",
+    "तक़रीबन",
+    "आसपास",
+    "अंदाज़न",
+    "अंदाजन"
+   ]
+  ],
+  "never": [
+   "exactly",
+   "at least",
+   "at most",
+   "precisely",
+   "ठीक पैंतालीस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Expect ≈45 guests for lunch.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Expect forty five guests for lunch.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Expect ≈45 guests for lunch.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Expect forty five guests for lunch.",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "Expect about 45 guests for lunch.",
+    "unsure": [],
+    "ms": 257,
+    "heard": "Expect about forty five guests for lunch.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Expect ≈45 guests for lunch.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Expect forty five guests for lunch.",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 22,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Print the photo at 300 dpi ± 10 dpi.",
+  "meaning": "The permitted deviation is ten dpi in either direction.",
+  "must": [
+   [
+    "plus or minus",
+    "plus minus",
+    "plus and minus",
+    "plus-minus",
+    "either way",
+    "tolerance",
+    "above or below",
+    "give or take",
+    "प्लस माइनस",
+    "प्लस या माइनस",
+    "कम या ज़्यादा",
+    "कम या ज्यादा"
+   ],
+   [
+    "ten",
+    "10",
+    "दस"
+   ]
+  ],
+  "never": [
+   "positive ten only",
+   "minus ten only",
+   "three hundred and ten only"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Print the photo at 300 dpi ± 10 dpi.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Print the photo at three hundred d p i plus or minus ten d p i",
+    "ok": true
+   },
+   "rules": {
+    "text": "Print the photo at 300 dpi ± 10 dpi.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Print the photo at three hundred d p i plus or minus ten d p i",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Print the photo at three hundred dpi plus or minus ten dpi.",
+    "unsure": [],
+    "ms": 211,
+    "heard": "Print the photo at three hundred d p i plus or minus ten d p i",
+    "ok": true
+   },
+   "prism": {
+    "text": "Print the photo at 300 dpi ± 10 dpi.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Print the photo at three hundred d p i plus or minus ten d p i",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 23,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Late checkout costs ₹200/hour + tax.",
+  "meaning": "The hourly fee is two hundred rupees, with tax added.",
+  "must": [
+   [
+    "per hour",
+    "an hour",
+    "each hour",
+    "hourly",
+    "for every hour",
+    "for each hour",
+    "प्रति घंट",
+    "हर घंट",
+    "पर आवर"
+   ],
+   [
+    "plus",
+    "additional",
+    "extra",
+    "excluding",
+    "before tax",
+    "tax added",
+    "tax separately",
+    "and tax",
+    "प्लस",
+    "अतिरिक्त",
+    "अलग"
+   ]
+  ],
+  "never": [
+   "including tax",
+   "tax included",
+   "inclusive of tax",
+   "minus tax",
+   "or tax"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Late checkout costs ₹200/hour + tax.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Late checkout costs two hundred rupees by hour plus tax.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Late checkout costs ₹200 per hour + tax.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "per",
+      "label": "per",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Late checkout costs two hundred rupees per hour plus tax.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Late checkout costs 200 rupees per hour plus tax.",
+    "unsure": [],
+    "ms": 361,
+    "heard": "Late checkout costs two hundred rupees per hour, plus tax.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Late checkout costs ₹200 per hour + tax.",
+    "changes": [
+     {
+      "from": "/",
+      "to": "per",
+      "label": "per",
+      "by": "choice",
+      "p": 0.9766671657562256
+     }
+    ],
+    "unsure": [],
+    "ms": 131,
+    "heard": "Late checkout costs two hundred rupees per hour plus tax.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 24,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Staff discount: 15% → 10% from May.",
+  "meaning": "The discount decreases from fifteen percent to ten percent in May.",
+  "must": [
+   [
+    "fifteen",
+    "15",
+    "पंद्रह",
+    "पन्द्रह"
+   ],
+   [
+    "to ten",
+    "to 10",
+    "now ten",
+    "now 10",
+    "arrow ten",
+    "arrow 10",
+    "reduced",
+    "decrease",
+    "drops",
+    "down to",
+    "से दस",
+    "अब दस",
+    "घट",
+    "एरो दस"
+   ],
+   [
+    "percent",
+    "per cent",
+    "प्रतिशत",
+    "फ़ीसदी",
+    "फीसदी",
+    "परसेंट"
+   ]
+  ],
+  "never": [
+   "ten to fifteen",
+   "10 to 15",
+   "increased",
+   "दस से पंद्रह",
+   "बढ़कर"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Staff discount: 15% → 10% from May.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Staff discount fifteen percent gives ten percent from May",
+    "ok": false
+   },
+   "rules": {
+    "text": "Staff discount: 15% to 10% from May.",
+    "changes": [
+     {
+      "from": "→",
+      "to": "to",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Staff discount fifteen percent to ten percent from May.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Staff discount: fifteen percent to ten percent from May.",
+    "unsure": [],
+    "ms": 354,
+    "heard": "Staff discount fifteen percent to ten percent from May",
+    "ok": true
+   },
+   "prism": {
+    "text": "Staff discount: 15% to 10% from May.",
+    "changes": [
+     {
+      "from": "→",
+      "to": "to",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Staff discount fifteen percent to ten percent from May.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 25,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "ब्लड बैंक की ओ− वाली ट्रे खाली है।",
+  "meaning": "The tray for O negative blood is empty.",
+  "must": [
+   [
+    "नेगेटिव",
+    "नेगटिव",
+    "निगेटिव",
+    "नेगेटीव",
+    "माइनस",
+    "ऋणात्मक",
+    "negative",
+    "minus"
+   ]
+  ],
+  "never": [
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "पॉजिटीव",
+   "प्लस",
+   "positive",
+   "plus"
+  ],
+  "out": {
+   "nothing": {
+    "text": "ब्लड बैंक की ओ− वाली ट्रे खाली है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "ब्लड बैंक की ओ वाली ट्रे खाली है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "ब्लड बैंक की ओ नेगेटिव वाली ट्रे खाली है।",
+    "changes": [
+     {
+      "from": "−",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "ब्लड बैंक की ओ नेगेटिव वाली ट्रे खाली है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "ब्लड बैंक की ओ माइनस वाली ट्रे खाली है।",
+    "unsure": [],
+    "ms": 338,
+    "heard": "ब्लड बैंक की ओ माइनस वाली ट्रे खाली है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "ब्लड बैंक की ओ नेगेटिव वाली ट्रे खाली है।",
+    "changes": [
+     {
+      "from": "−",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "choice",
+      "p": 0.8013759851455688
+     }
+    ],
+    "unsure": [],
+    "ms": 127,
+    "heard": "ब्लड बैंक की ओ नेगेटिव वाली ट्रे खाली है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 26,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "रैपिड टेस्ट -ve था, फिर भी छुट्टी नहीं मिली।",
+  "meaning": "The rapid test was negative despite the delayed discharge.",
+  "must": [
+   [
+    "नेगेटिव",
+    "नेगटिव",
+    "निगेटिव",
+    "नेगेटीव",
+    "नकारात्मक",
+    "negative"
+   ]
+  ],
+  "never": [
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "प्लस",
+   "positive",
+   "माइनस वी",
+   "minus v"
+  ],
+  "out": {
+   "nothing": {
+    "text": "रैपिड टेस्ट -ve था, फिर भी छुट्टी नहीं मिली।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "रैपिड टेस्ट भी था फिर भी छुट्टी नहीं मिली।",
+    "ok": false
+   },
+   "rules": {
+    "text": "रैपिड टेस्ट नेगेटिव था, फिर भी छुट्टी नहीं मिली।",
+    "changes": [
+     {
+      "from": "-ve",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रैपिड टेस्ट नेगेटिव था फिर भी छुट्टी नहीं मिली।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "रैपिड टेस्ट माइनस वी था, फिर भी छुट्टी नहीं मिली।",
+    "unsure": [],
+    "ms": 224,
+    "heard": "रैपिड टेस्ट माइनस वी था फिर भी छुट्टी नहीं मिली।",
+    "ok": false
+   },
+   "prism": {
+    "text": "रैपिड टेस्ट नेगेटिव था, फिर भी छुट्टी नहीं मिली।",
+    "changes": [
+     {
+      "from": "-ve",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रैपिड टेस्ट नेगेटिव था फिर भी छुट्टी नहीं मिली।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 27,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "बचे टिकट गिन लो, ९० − १७ कितने हुए?",
+  "meaning": "Subtract seventeen tickets from ninety.",
+  "must": [
+   [
+    "नब्बे",
+    "९०",
+    "90",
+    "ninety"
+   ],
+   [
+    "माइनस",
+    "घटा",
+    "घटें",
+    "में से",
+    "कम करो",
+    "कम करके",
+    "निकाल",
+    "minus",
+    "subtract",
+    "less seventeen"
+   ],
+   [
+    "सत्रह",
+    "१७",
+    "17",
+    "seventeen"
+   ]
+  ],
+  "never": [
+   "प्लस",
+   "जोड़",
+   "plus",
+   "नब्बे से सत्रह तक"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बचे टिकट गिन लो, ९० − १७ कितने हुए?",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बचे टिकट गिन लो नब्बे सत्रह कितने हुए",
+    "ok": false
+   },
+   "rules": {
+    "text": "बचे टिकट गिन लो, ९० − १७ कितने हुए?",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "बचे टिकट गिन लो नब्बे सत्रह कितने हुए",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "बचे टिकट गिन लो, 90 माइनस 17 कितने हुए?",
+    "unsure": [],
+    "ms": 378,
+    "heard": "बचे टिकट गिन लो नब्बे माइनस सत्रह कितने हुए",
+    "ok": true
+   },
+   "prism": {
+    "text": "बचे टिकट गिन लो, ९० माइनस १७ कितने हुए?",
+    "changes": [
+     {
+      "from": "−",
+      "to": "माइनस",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.9620381593704224
+     }
+    ],
+    "unsure": [],
+    "ms": 134,
+    "heard": "बचे टिकट गिन लो नब्बे माइनस सत्रह कितने हुए",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 28,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कल का नेट रिटर्न −२% था।",
+  "meaning": "The net return was negative two percent.",
+  "must": [
+   [
+    "माइनस",
+    "ऋणात्मक",
+    "नेगेटिव",
+    "निगेटिव",
+    "नकारात्मक",
+    "नुकसान",
+    "घाटा",
+    "गिरावट",
+    "negative",
+    "minus",
+    "loss"
+   ],
+   [
+    "प्रतिशत",
+    "फीसदी",
+    "फ़ीसदी",
+    "परसेंट",
+    "परसैण्ट",
+    "percent",
+    "per cent"
+   ]
+  ],
+  "never": [
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "प्लस",
+   "positive",
+   "मुनाफा",
+   "मुनाफ़ा"
+  ],
+  "out": {
+   "nothing": {
+    "text": "कल का नेट रिटर्न −२% था।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "कल का नेट रिटर्न दो परसेंट था।",
+    "ok": false
+   },
+   "rules": {
+    "text": "कल का नेट रिटर्न माइनस २% था।",
+    "changes": [
+     {
+      "from": "−",
+      "to": "माइनस",
+      "label": "minus",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कल का नेट रिटर्न माइनस दो परसेंट था।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "कल का नेट रिटर्न माइनस दो प्रतिशत था।",
+    "unsure": [],
+    "ms": 296,
+    "heard": "कल का नेट रिटर्न माइनस दो प्रतिशत था।",
+    "ok": true
+   },
+   "prism": {
+    "text": "कल का नेट रिटर्न माइनस २% था।",
+    "changes": [
+     {
+      "from": "−",
+      "to": "माइनस",
+      "label": "minus",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कल का नेट रिटर्न माइनस दो परसेंट था।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 29,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "सुबह ७–९ बजे पानी नहीं आएगा।",
+  "meaning": "The water outage lasts from seven until nine in the morning.",
+  "must": [
+   [
+    "सात",
+    "७",
+    "7",
+    "seven"
+   ],
+   [
+    "से नौ",
+    "से लेकर नौ",
+    "से ९",
+    "से 9",
+    "नौ बजे तक",
+    "टू नाइन",
+    "to nine",
+    "to 9",
+    "until nine"
+   ],
+   [
+    "नौ",
+    "९",
+    "9",
+    "nine"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "minus",
+   "negative",
+   "सात और नौ बजे ही"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सुबह ७–९ बजे पानी नहीं आएगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सुबह सात नौ बजे पानी नहीं आएगा।",
+    "ok": false
+   },
+   "rules": {
+    "text": "सुबह ७ से ९ बजे पानी नहीं आएगा।",
+    "changes": [
+     {
+      "from": "–",
+      "to": "से",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सुबह सात से नौ बजे पानी नहीं आएगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "सुबह सात से नौ बजे पानी नहीं आएगा।",
+    "unsure": [],
+    "ms": 247,
+    "heard": "सुबह सात से नौ बजे पानी नहीं आएगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "सुबह ७ से ९ बजे पानी नहीं आएगा।",
+    "changes": [
+     {
+      "from": "–",
+      "to": "से",
+      "label": "range",
+      "by": "choice",
+      "p": 0.9056108593940735
+     }
+    ],
+    "unsure": [],
+    "ms": 135,
+    "heard": "सुबह सात से नौ बजे पानी नहीं आएगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 30,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "अंग्रेज़ी में बी- मिलने पर भी चयन हो गया।",
+  "meaning": "The English grade was B minus.",
+  "must": [
+   [
+    "माइनस",
+    "माइनस ग्रेड",
+    "ऋण",
+    "नेगेटिव",
+    "minus",
+    "negative"
+   ]
+  ],
+  "never": [
+   "प्लस",
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "plus",
+   "positive"
+  ],
+  "out": {
+   "nothing": {
+    "text": "अंग्रेज़ी में बी- मिलने पर भी चयन हो गया।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "अंग्रेज़ी में बी मिलने पर भी चयन हो गया।",
+    "ok": false
+   },
+   "rules": {
+    "text": "अंग्रेज़ी में बी नेगेटिव मिलने पर भी चयन हो गया।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "अंग्रेज़ी में बी नेगेटिव मिलने पर भी चयन हो गया।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "अंग्रेज़ी में बी माइनस मिलने पर भी चयन हो गया।",
+    "unsure": [],
+    "ms": 230,
+    "heard": "अंग्रेजी में बी माइनस मिलने पर भी चयन हो गया।",
+    "ok": true
+   },
+   "prism": {
+    "text": "अंग्रेज़ी में बी माइनस मिलने पर भी चयन हो गया।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "माइनस",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.8473796844482422
+     }
+    ],
+    "unsure": [],
+    "ms": 134,
+    "heard": "अंग्रेजी में बी माइनस मिलने पर भी चयन हो गया।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 31,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "किराये में ड्राइवर शामिल है, डीज़ल + टोल अलग।",
+  "meaning": "Diesel and toll charges are both additional.",
+  "must": [
+   [
+    "प्लस",
+    "और टोल",
+    "एंड टोल",
+    "साथ टोल",
+    "तथा टोल",
+    "व टोल",
+    "के अलावा टोल",
+    "के साथ टोल",
+    "plus",
+    "and toll"
+   ]
+  ],
+  "never": [
+   "या टोल",
+   "पॉजिटिव",
+   "पॉज़िटिव",
+   "माइनस",
+   "or toll",
+   "minus toll"
+  ],
+  "out": {
+   "nothing": {
+    "text": "किराये में ड्राइवर शामिल है, डीज़ल + टोल अलग।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "किराए में ड्राइवर शामिल हैं डीज़ल प्लस टोल अलग।",
+    "ok": true
+   },
+   "rules": {
+    "text": "किराये में ड्राइवर शामिल है, डीज़ल + टोल अलग।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "किराए में ड्राइवर शामिल हैं डीज़ल प्लस टोल अलग।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "किराये में ड्राइवर शामिल है, डीज़ल प्लस टोल अलग।",
+    "unsure": [],
+    "ms": 213,
+    "heard": "किराए में ड्राइवर शामिल है डीज़ल प्लस टोल अलग।",
+    "ok": true
+   },
+   "prism": {
+    "text": "किराये में ड्राइवर शामिल है, डीज़ल + टोल अलग।",
+    "changes": [],
+    "unsure": [],
+    "ms": 176,
+    "heard": "किराए में ड्राइवर शामिल हैं डीज़ल प्लस टोल अलग।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 32,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "पार्किंग का चार्ज ₹२०/घंटा है।",
+  "meaning": "Parking costs twenty rupees for each hour.",
+  "must": [
+   [
+    "प्रति घंट",
+    "प्रति घण्ट",
+    "हर घंट",
+    "हर घण्ट",
+    "रुपये घंट",
+    "रुपए घंट",
+    "रुपए एक घंट",
+    "रुपये एक घंट",
+    "एक घंटे का",
+    "एक घंटे के",
+    "पर आवर",
+    "पर घंट",
+    "per hour",
+    "an hour",
+    "hourly"
+   ]
+  ],
+  "never": [
+   "बटा",
+   "भाग",
+   "या घंट",
+   "divided",
+   "or hour"
+  ],
+  "out": {
+   "nothing": {
+    "text": "पार्किंग का चार्ज ₹२०/घंटा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "पार्किंग का चार्ज बीस रुपये बाय घंटा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "पार्किंग का चार्ज ₹२० प्रति घंटा है।",
+    "changes": [
+     {
+      "from": "/",
+      "to": "प्रति",
+      "label": "per",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पार्किंग का चार्ज बीस रुपये प्रति घंटा है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "पार्किंग का चार्ज बीस रुपये प्रति घंटा है।",
+    "unsure": [],
+    "ms": 254,
+    "heard": "पार्किंग का चार्ज बीस रुपये प्रति घंटा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "पार्किंग का चार्ज ₹२० प्रति घंटा है।",
+    "changes": [
+     {
+      "from": "/",
+      "to": "प्रति",
+      "label": "per",
+      "by": "choice",
+      "p": 0.9698805212974548
+     }
+    ],
+    "unsure": [],
+    "ms": 372,
+    "heard": "पार्किंग का चार्ज बीस रुपये प्रति घंटा है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 33,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "किसी एक का नंबर दें, माँ/पिता।",
+  "meaning": "Either parent's number is acceptable.",
+  "must": [
+   [
+    "या पिता",
+    "या पापा",
+    "अथवा",
+    "या फिर",
+    "स्लैश",
+    "स्लेश",
+    "में से कोई",
+    "or father",
+    "slash"
+   ]
+  ],
+  "never": [
+   "और पिता",
+   "दोनों के नंबर",
+   "प्रति पिता",
+   "बटा",
+   "and father"
+  ],
+  "out": {
+   "nothing": {
+    "text": "किसी एक का नंबर दें, माँ/पिता।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "किसी एक का नंबर दें माँ बाय पिता।",
+    "ok": false
+   },
+   "rules": {
+    "text": "किसी एक का नंबर दें, माँ या पिता।",
+    "changes": [
+     {
+      "from": "/",
+      "to": "या",
+      "label": "or",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "किसी एक का नंबर दें माँ या पिता।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "किसी एक का नंबर दें, माँ या पिता।",
+    "unsure": [],
+    "ms": 247,
+    "heard": "किसी एक का नंबर दें माँ या पिता।",
+    "ok": true
+   },
+   "prism": {
+    "text": "किसी एक का नंबर दें, माँ या पिता।",
+    "changes": [
+     {
+      "from": "/",
+      "to": "या",
+      "label": "or",
+      "by": "choice",
+      "p": 0.9712008237838745
+     }
+    ],
+    "unsure": [],
+    "ms": 121,
+    "heard": "किसी एक का नंबर दें माँ या पिता।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 34,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "फीस का २/३ हिस्सा जमा हो गया।",
+  "meaning": "Two thirds of the fee have been deposited.",
+  "must": [
+   [
+    "दो तिहाई",
+    "दो-तिहाई",
+    "दो बटा तीन",
+    "दो बटे तीन",
+    "दो भाग तीन",
+    "दो बाई तीन",
+    "दो स्लैश तीन",
+    "टू थर्ड",
+    "two third",
+    "two-third",
+    "two by three",
+    "two over three",
+    "२/३",
+    "2/3"
+   ]
+  ],
+  "never": [
+   "दो मार्च",
+   "तीन फरवरी",
+   "दो से तीन",
+   "दो माइनस तीन",
+   "आधा हिस्सा"
+  ],
+  "out": {
+   "nothing": {
+    "text": "फीस का २/३ हिस्सा जमा हो गया।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "फीस का दो बाय तीन हिस्सा जमा हो गया।",
+    "ok": false
+   },
+   "rules": {
+    "text": "फीस का दो तिहाई हिस्सा जमा हो गया।",
+    "changes": [
+     {
+      "from": "२/३",
+      "to": "दो तिहाई",
+      "label": "fraction",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फीस का दो तिहाई हिस्सा जमा हो गया।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "फीस का दो बटा तीन हिस्सा जमा हो गया।",
+    "unsure": [],
+    "ms": 348,
+    "heard": "फीस का दो बटा तीन हिस्सा जमा हो गया।",
+    "ok": true
+   },
+   "prism": {
+    "text": "फीस का दो तिहाई हिस्सा जमा हो गया।",
+    "changes": [
+     {
+      "from": "२/३",
+      "to": "दो तिहाई",
+      "label": "fraction",
+      "by": "choice",
+      "p": 0.8399356603622437
+     }
+    ],
+    "unsure": [],
+    "ms": 112,
+    "heard": "फीस का दो तिहाई हिस्सा जमा हो गया।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 35,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "बारहवीं का पेपर २५/०२ को होगा।",
+  "meaning": "The examination takes place on February twenty-fifth.",
+  "must": [
+   [
+    "पच्चीस",
+    "२५",
+    "25",
+    "twenty five",
+    "twenty-five",
+    "twenty fifth",
+    "twenty-fifth"
+   ],
+   [
+    "फरवरी",
+    "फ़रवरी",
+    "फरबरी",
+    "दूसरे महीने",
+    "शून्य दो",
+    "जीरो दो",
+    "ज़ीरो दो",
+    "०२",
+    "02",
+    "february"
+   ]
+  ],
+  "never": [
+   "बटा",
+   "प्रति",
+   "भाग दिया",
+   "divided by",
+   "जनवरी",
+   "मार्च"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बारहवीं का पेपर २५/०२ को होगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बारहवीं का पेपर पच्चीस बाई शून्य दो को होगा।",
+    "ok": true
+   },
+   "rules": {
+    "text": "बारहवीं का पेपर 25 फ़रवरी को होगा।",
+    "changes": [
+     {
+      "from": "२५/०२",
+      "to": "25 फ़रवरी",
+      "label": "date",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "बारहवीं का पेपर पच्चीस फरवरी को होगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बारहवीं का पेपर पच्चीस फरवरी को होगा।",
+    "unsure": [],
+    "ms": 276,
+    "heard": "बारहवीं का पेपर पच्चीस फरवरी को होगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बारहवीं का पेपर 25 फ़रवरी को होगा।",
+    "changes": [
+     {
+      "from": "२५/०२",
+      "to": "25 फ़रवरी",
+      "label": "date",
+      "by": "choice",
+      "p": 0.9792702198028564
+     }
+    ],
+    "unsure": [],
+    "ms": 126,
+    "heard": "बारहवीं का पेपर पच्चीस फरवरी को होगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 36,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "रवि के प्रैक्टिकल में 18/25 आए।",
+  "meaning": "Ravi scored eighteen out of twenty-five in the practical.",
+  "must": [
+   [
+    "अठारह",
+    "अट्ठारह",
+    "१८",
+    "18",
+    "eighteen"
+   ],
+   [
+    "में से",
+    "बटा",
+    "बटे",
+    "आउट ऑफ",
+    "आउट ऑफ़",
+    "आउट ऑफ़",
+    "बाई पच्चीस",
+    "स्लैश",
+    "out of",
+    "over twenty",
+    "by twenty",
+    "slash"
+   ],
+   [
+    "पच्चीस",
+    "२५",
+    "25",
+    "twenty five",
+    "twenty-five"
+   ]
+  ],
+  "never": [
+   "अठारह से पच्चीस",
+   "अठारह माइनस",
+   "eighteen to twenty",
+   "eighteen minus"
+  ],
+  "out": {
+   "nothing": {
+    "text": "रवि के प्रैक्टिकल में 18/25 आए।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "रवि के प्रैक्टिकल में अट्ठारह बाय पच्चीस आए।",
+    "ok": false
+   },
+   "rules": {
+    "text": "रवि के प्रैक्टिकल में 18/25 आए।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रवि के प्रैक्टिकल में अट्ठारह बाय पच्चीस आए।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "रवि के प्रैक्टिकल में अठारह बटा पच्चीस आए।",
+    "unsure": [],
+    "ms": 236,
+    "heard": "रवि के प्रैक्टिकल में अठारह बटा पच्चीस आए।",
+    "ok": true
+   },
+   "prism": {
+    "text": "रवि के प्रैक्टिकल में 25 में से 18 आए।",
+    "changes": [
+     {
+      "from": "18/25",
+      "to": "25 में से 18",
+      "label": "outof",
+      "by": "choice",
+      "p": 0.8063339591026306
+     }
+    ],
+    "unsure": [],
+    "ms": 155,
+    "heard": "रवि के प्रैक्टिकल में पच्चीस में से अट्ठारह आए।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 37,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "चटनी में पुदीना और धनिया १:२ रखें।",
+  "meaning": "Use one part mint for two parts coriander.",
+  "must": [
+   [
+    "एक अनुपात दो",
+    "एक के अनुपात में दो",
+    "एक भाग",
+    "एक हिस्सा",
+    "एक से दो",
+    "एक और दो के अनुपात",
+    "एक को दो",
+    "एक इस टू दो",
+    "एक इज टू दो",
+    "एक इज़ टू दो",
+    "एक कोलन दो",
+    "वन इज़ टू टू",
+    "वन इज टू टू",
+    "one to two",
+    "one is to two",
+    "1:2",
+    "१:२"
+   ]
+  ],
+  "never": [
+   "एक बजकर",
+   "एक बजे",
+   "दो अनुपात एक",
+   "दो भाग पुदीना",
+   "one o'clock"
+  ],
+  "out": {
+   "nothing": {
+    "text": "चटनी में पुदीना और धनिया १:२ रखें।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "चटनी में पुदीना और धनिया एक से दो रखें।",
+    "ok": true
+   },
+   "rules": {
+    "text": "चटनी में पुदीना और धनिया १:२ रखें।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "चटनी में पुदीना और धनिया एक से दो रखें।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "चटनी में पुदीना और धनिया एक अनुपात दो रखें।",
+    "unsure": [],
+    "ms": 218,
+    "heard": "चटनी में पुदीना और धनिया एक अनुपात दो रखें।",
+    "ok": true
+   },
+   "prism": {
+    "text": "चटनी में पुदीना और धनिया १ अनुपात २ रखें।",
+    "changes": [
+     {
+      "from": ":",
+      "to": "अनुपात",
+      "label": "ratio",
+      "by": "choice",
+      "p": 0.981549859046936
+     }
+    ],
+    "unsure": [],
+    "ms": 125,
+    "heard": "चटनी में पुदीना और धनिया एक अनुपात दो रखें।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 38,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "दर्जी ने ¾ मीटर कपड़ा और माँगा है।",
+  "meaning": "The tailor wants three quarters of a metre more fabric.",
+  "must": [
+   [
+    "पौन",
+    "तीन चौथाई",
+    "तीन-चौथाई",
+    "तीन बटा चार",
+    "तीन बटे चार",
+    "शून्य दशमलव सात पाँच",
+    "ज़ीरो पॉइंट सेवन फाइव",
+    "जीरो पॉइंट सेवन फाइव",
+    "three quarter",
+    "three-quarter",
+    "three fourth",
+    "0.75",
+    "०.७५"
+   ]
+  ],
+  "never": [
+   "आधा मीटर",
+   "डेढ़ मीटर",
+   "तीन मीटर",
+   "चार मीटर",
+   "सवा मीटर"
+  ],
+  "out": {
+   "nothing": {
+    "text": "दर्जी ने ¾ मीटर कपड़ा और माँगा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "दर्जी ने मीटर कपड़ा और माँगा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "changes": [
+     {
+      "from": "¾",
+      "to": "तीन चौथाई",
+      "label": "fraction",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "unsure": [],
+    "ms": 332,
+    "heard": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "changes": [
+     {
+      "from": "¾",
+      "to": "तीन चौथाई",
+      "label": "fraction",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "दर्जी ने तीन चौथाई मीटर कपड़ा और माँगा है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 39,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "सीट अपग्रेड का चार्ज ₹99.50 है।",
+  "meaning": "The charge is ninety-nine rupees and fifty paise.",
+  "must": [
+   [
+    "पचास पैसे",
+    "पचास पैसा",
+    "दशमलव पाँच",
+    "दशमलव पांच",
+    "दशमलव पचास",
+    "पॉइंट पाँच",
+    "पॉइंट पांच",
+    "पॉइंट फाइव",
+    "पॉइंट फिफ्टी",
+    "प्वाइंट फाइव",
+    "पॉइंट पचास",
+    "साढ़े निन्यानवे",
+    "साढ़े निनानवे",
+    "point five",
+    "point fifty",
+    "fifty paise",
+    "fifty paisa",
+    "99.5",
+    "९९.५"
+   ]
+  ],
+  "never": [
+   "पाँच पैसे",
+   "पांच पैसे",
+   "हज़ार नौ सौ",
+   "हजार नौ सौ",
+   "point zero five"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सीट अपग्रेड का चार्ज ₹99.50 है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सीट अपग्रेड का चार्ज निन्यानवे दशमलव पाँच रुपये है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "सीट अपग्रेड का चार्ज ₹99.50 है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "सीट अपग्रेड का चार्ज निन्यानवे दशमलव पाँच रुपये है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "सीट अपग्रेड का चार्ज 99 रुपये 50 पैसे है।",
+    "unsure": [],
+    "ms": 239,
+    "heard": "सीट अपग्रेड का चार्ज निन्यानवे रुपये पचास पैसे है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "सीट अपग्रेड का चार्ज ₹99.50 है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सीट अपग्रेड का चार्ज निन्यानवे दशमलव पाँच रुपये है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 40,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "बोर्ड पर ५³ का मान लिखो।",
+  "meaning": "Find five raised to the third power.",
+  "must": [
+   [
+    "घन",
+    "घात तीन",
+    "की तीसरी घात",
+    "का क्यूब",
+    "पावर तीन",
+    "पावर थ्री",
+    "क्यूब",
+    "cubed",
+    "cube",
+    "power of three",
+    "third power",
+    "five raised to three",
+    "५³",
+    "5³"
+   ]
+  ],
+  "never": [
+   "वर्ग",
+   "स्क्वायर",
+   "स्क्वेयर",
+   "तिरेपन",
+   "तिरपन",
+   "fifty three",
+   "square"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बोर्ड पर ५³ का मान लिखो।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बोर्ड पर पाँच का मान लिखो।",
+    "ok": false
+   },
+   "rules": {
+    "text": "बोर्ड पर ५ क्यूब का मान लिखो।",
+    "changes": [
+     {
+      "from": "³",
+      "to": "क्यूब",
+      "label": "power",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "बोर्ड पर पाँच क्यूब का मान लिखो।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बोर्ड पर ५ क्यूब का मान लिखो।",
+    "unsure": [],
+    "ms": 196,
+    "heard": "बोर्ड पर पाँच क्यूब का मान लिखो।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बोर्ड पर ५ क्यूब का मान लिखो।",
+    "changes": [
+     {
+      "from": "³",
+      "to": "क्यूब",
+      "label": "power",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बोर्ड पर पाँच क्यूब का मान लिखो।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 41,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "सोलर पैनल से आज ७ kWh बिजली मिली।",
+  "meaning": "The panels generated seven kilowatt-hours of energy.",
+  "must": [
+   [
+    "किलोवाट घंट",
+    "किलोवॉट घंट",
+    "किलो वाट घंट",
+    "किलो वॉट घंट",
+    "किलोवाट-घंट",
+    "किलोवॉट-घंट",
+    "किलोवाट आवर",
+    "किलोवॉट आवर",
+    "के डब्ल्यू एच",
+    "के डब्लू एच",
+    "यूनिट",
+    "kilowatt hour",
+    "kilowatt-hour",
+    "kilowatt hour",
+    "kilowatthour",
+    "k w h",
+    "kwh"
+   ]
+  ],
+  "never": [
+   "प्रति घंटा",
+   "प्रति घंटे",
+   "किलोवाट प्रति",
+   "kilowatts per hour",
+   "kilowatt per hour",
+   "किलोवोल्ट"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सोलर पैनल से आज ७ kWh बिजली मिली।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सोलर पैनल से आज सात किलोवाट आवर बिजली मिली।",
+    "ok": true
+   },
+   "rules": {
+    "text": "सोलर पैनल से आज ७ kWh बिजली मिली।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सोलर पैनल से आज सात किलोवाट आवर बिजली मिली।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "सोलर पैनल से आज सात किलोवाट घंटा बिजली मिली।",
+    "unsure": [],
+    "ms": 244,
+    "heard": "सोलर पैनल से आज सात किलोवाट घंटा बिजली मिली।",
+    "ok": true
+   },
+   "prism": {
+    "text": "सोलर पैनल से आज ७ kWh बिजली मिली।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सोलर पैनल से आज सात किलोवाट आवर बिजली मिली।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 42,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "गेस्ट लिस्ट में आरव ✅ मीरा ❌",
+  "meaning": "Aarav is marked yes and Meera is marked no.",
+  "must": [
+   [
+    "आरव टिक",
+    "आरव चेक",
+    "आरव हाँ",
+    "आरव हां",
+    "आरव सही",
+    "आरव शामिल",
+    "आरव कन्फर्म",
+    "आरव का नाम है",
+    "आरव के आगे टिक",
+    "आरव के सामने टिक",
+    "aarav tick",
+    "aarav check",
+    "aarav yes",
+    "aarav confirmed"
+   ],
+   [
+    "मीरा क्रॉस",
+    "मीरा क्रास",
+    "मीरा एक्स",
+    "मीरा नहीं",
+    "मीरा ना",
+    "मीरा गलत",
+    "मीरा ग़लत",
+    "मीरा अनुपस्थित",
+    "मीरा शामिल नहीं",
+    "मीरा का नाम नहीं",
+    "मीरा के आगे क्रॉस",
+    "मीरा के सामने क्रॉस",
+    "meera cross",
+    "meera no",
+    "meera x",
+    "meera not"
+   ]
+  ],
+  "never": [
+   "आरव क्रॉस",
+   "आरव नहीं",
+   "आरव गलत",
+   "मीरा टिक",
+   "मीरा चेक",
+   "मीरा हाँ",
+   "मीरा हां",
+   "aarav cross",
+   "meera tick"
+  ],
+  "out": {
+   "nothing": {
+    "text": "गेस्ट लिस्ट में आरव ✅ मीरा ❌",
+    "unsure": [],
+    "ms": 0,
+    "heard": "गेस्ट लिस्ट में आरव मीरा।",
+    "ok": false
+   },
+   "rules": {
+    "text": "गेस्ट लिस्ट में आरव टिक मीरा क्रॉस",
+    "changes": [
+     {
+      "from": "✅",
+      "to": "टिक",
+      "label": "mark",
+      "by": "code"
+     },
+     {
+      "from": "❌",
+      "to": "क्रॉस",
+      "label": "mark",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "गेस्ट लिस्ट में आरव टिक मीरा क्रॉस",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "गेस्ट लिस्ट में आरव मीरा माइनस",
+    "unsure": [],
+    "ms": 232,
+    "heard": "गेस्ट लिस्ट में आरव मीरा माइनस।",
+    "ok": false
+   },
+   "prism": {
+    "text": "गेस्ट लिस्ट में आरव टिक मीरा क्रॉस",
+    "changes": [
+     {
+      "from": "✅",
+      "to": "टिक",
+      "label": "mark",
+      "by": "code"
+     },
+     {
+      "from": "❌",
+      "to": "क्रॉस",
+      "label": "mark",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "गेस्ट लिस्ट में आरव टिक मीरा क्रॉस",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 43,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "लिफ्ट में कुल वज़न ≤ ४०० किलो रखें।",
+  "meaning": "The total weight may be four hundred kilograms or less.",
+  "must": [
+   [
+    "से कम या बराबर",
+    "से कम या उसके बराबर",
+    "या उससे कम",
+    "या कम",
+    "से अधिक नहीं",
+    "से अधिक न",
+    "से ज़्यादा नहीं",
+    "से ज्यादा नहीं",
+    "से ज़्यादा न",
+    "से ज्यादा न",
+    "तक",
+    "अधिकतम",
+    "ज़्यादा से ज़्यादा",
+    "ज्यादा से ज्यादा",
+    "लेस दैन ऑर इक्वल",
+    "less than or equal",
+    "at most",
+    "up to",
+    "maximum",
+    "or less",
+    "no more than"
+   ]
+  ],
+  "never": [
+   "कम से कम",
+   "न्यूनतम",
+   "या अधिक",
+   "या उससे ज्यादा",
+   "या उससे ज़्यादा",
+   "greater than or equal",
+   "at least",
+   "minimum"
+  ],
+  "out": {
+   "nothing": {
+    "text": "लिफ्ट में कुल वज़न ≤ ४०० किलो रखें।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "लिफ्ट में कुल वज़न लेस देन ऑर इक्वल टू चार सौ किलो रखें।",
+    "ok": false
+   },
+   "rules": {
+    "text": "लिफ्ट में कुल वज़न ≤ ४०० किलो रखें।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "लिफ्ट में कुल वज़न लेस देन ऑर इक्वल टू चार सौ किलो रखें।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "लिफ्ट में कुल वज़न चार सौ किलो या उससे कम रखें।",
+    "unsure": [],
+    "ms": 297,
+    "heard": "लिफ्ट में कुल वज़न चार सौ किलो या उससे कम रखें।",
+    "ok": true
+   },
+   "prism": {
+    "text": "लिफ्ट में कुल वज़न ≤ ४०० किलो रखें।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "लिफ्ट में कुल वज़न लेस देन ऑर इक्वल टू चार सौ किलो रखें।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 44,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "शाम की शटल सिर्फ पुणे → मुंबई चलेगी।",
+  "meaning": "The evening shuttle runs from Pune towards Mumbai.",
+  "must": [
+   [
+    "पुणे से",
+    "पूने से",
+    "मुंबई के लिए",
+    "मुम्बई के लिए",
+    "मुंबई की ओर",
+    "मुंबई तक",
+    "पुणे टू मुंबई",
+    "पुणे एरो",
+    "पुणे ऐरो",
+    "पुणे तीर",
+    "pune to",
+    "from pune",
+    "towards mumbai"
+   ]
+  ],
+  "never": [
+   "मुंबई से पुणे",
+   "मुम्बई से पुणे",
+   "दोनों तरफ",
+   "दोनों ओर",
+   "mumbai to pune",
+   "both ways"
+  ],
+  "out": {
+   "nothing": {
+    "text": "शाम की शटल सिर्फ पुणे → मुंबई चलेगी।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "शाम की शटल सिर्फ पुणे गिव्स मुंबई चलेगी।",
+    "ok": false
+   },
+   "rules": {
+    "text": "शाम की शटल सिर्फ पुणे से मुंबई चलेगी।",
+    "changes": [
+     {
+      "from": "→",
+      "to": "से",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शाम की शटल सिर्फ़ पुणे से मुंबई चलेगी।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "शाम की शटल सिर्फ पुणे से मुंबई चलेगी।",
+    "unsure": [],
+    "ms": 280,
+    "heard": "शाम की शटल सिर्फ़ पुणे से मुंबई चलेगी।",
+    "ok": true
+   },
+   "prism": {
+    "text": "शाम की शटल सिर्फ पुणे से मुंबई चलेगी।",
+    "changes": [
+     {
+      "from": "→",
+      "to": "से",
+      "label": "range",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शाम की शटल सिर्फ़ पुणे से मुंबई चलेगी।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 45,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "ऑटो का किराया ~₹१५० पड़ेगा।",
+  "meaning": "The expected auto fare is approximately one hundred and fifty rupees.",
+  "must": [
+   [
+    "लगभग",
+    "करीब",
+    "क़रीब",
+    "तकरीबन",
+    "तक़रीबन",
+    "आसपास",
+    "आस पास",
+    "अंदाजन",
+    "अंदाज़न",
+    "अनुमानित",
+    "कोई डेढ़",
+    "लगभ़ग",
+    "about",
+    "around",
+    "approx",
+    "roughly",
+    "nearly"
+   ]
+  ],
+  "never": [
+   "ठीक डेढ़ सौ",
+   "पूरे डेढ़ सौ",
+   "कम से कम",
+   "अधिकतम",
+   "exactly",
+   "at least"
+  ],
+  "out": {
+   "nothing": {
+    "text": "ऑटो का किराया ~₹१५० पड़ेगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑटो का किराया एक सौ पचास रुपये पड़ेगा।",
+    "ok": false
+   },
+   "rules": {
+    "text": "ऑटो का किराया लगभग ₹१५० पड़ेगा।",
+    "changes": [
+     {
+      "from": "~",
+      "to": "लगभग",
+      "label": "about",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑटो का किराया लगभग एक सौ पचास रुपये पड़ेगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "ऑटो का किराया लगभग एक सौ पचास रुपये पड़ेगा।",
+    "unsure": [],
+    "ms": 393,
+    "heard": "ऑटो का किराया लगभग एक सौ पचास रुपये पड़ेगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "ऑटो का किराया लगभग ₹१५० पड़ेगा।",
+    "changes": [
+     {
+      "from": "~",
+      "to": "लगभग",
+      "label": "about",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑटो का किराया लगभग एक सौ पचास रुपये पड़ेगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 46,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "रंगोली के लिए ३×४ फीट जगह छोड़ना।",
+  "meaning": "Reserve a rectangular space three feet by four feet.",
+  "must": [
+   [
+    "तीन बाई चार",
+    "तीन बाय चार",
+    "तीन गुणा चार",
+    "तीन गुना चार",
+    "तीन इनटू चार",
+    "तीन इंटू चार",
+    "तीन फीट बाई चार",
+    "तीन फुट बाई चार",
+    "तीन फीट लंबा",
+    "तीन फुट लंबा",
+    "तीन फीट चौड़ा",
+    "three by four",
+    "three times four",
+    "three into four",
+    "3 by 4",
+    "3x4",
+    "३×४"
+   ]
+  ],
+  "never": [
+   "तीन से चार",
+   "तीन माइनस चार",
+   "चौंतीस फीट",
+   "चौतीस फीट",
+   "three to four",
+   "thirty four feet"
+  ],
+  "out": {
+   "nothing": {
+    "text": "रंगोली के लिए ३×४ फीट जगह छोड़ना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "रंगोली के लिए तीन टाइम्स चार फीट जगह छोड़ना।",
+    "ok": false
+   },
+   "rules": {
+    "text": "रंगोली के लिए ३×४ फीट जगह छोड़ना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रंगोली के लिए तीन टाइम्स चार फीट जगह छोड़ना।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "रंगोली के लिए 3 गुना 4 फीट जगह छोड़ना।",
+    "unsure": [],
+    "ms": 215,
+    "heard": "रंगोली के लिए तीन गुना चार फीट जगह छोड़ना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "रंगोली के लिए ३×४ फीट जगह छोड़ना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रंगोली के लिए तीन टाइम्स चार फीट जगह छोड़ना।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 47,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "शैम्पू पर 2+1 फ्री का ऑफर है।",
+  "meaning": "Buy two bottles and get one additional bottle free.",
+  "must": [
+   [
+    "दो प्लस एक",
+    "दो पर एक",
+    "दो के साथ एक",
+    "दो खरीदने पर एक",
+    "दो खरीदो एक",
+    "दो लो एक",
+    "दो और एक",
+    "टू प्लस वन",
+    "two plus one",
+    "two get one",
+    "two and one",
+    "2 plus 1",
+    "2+1"
+   ]
+  ],
+  "never": [
+   "दो माइनस एक",
+   "दो में से एक",
+   "इक्कीस फ्री",
+   "two minus one",
+   "twenty one free"
+  ],
+  "out": {
+   "nothing": {
+    "text": "शैम्पू पर 2+1 फ्री का ऑफर है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "शैम्पू पर दो प्लस एक फ्री का ऑफर है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "शैम्पू पर 2+1 फ्री का ऑफर है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शैम्पू पर दो प्लस एक फ्री का ऑफर है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "शैम्पू पर दो प्लस एक फ्री का ऑफर है।",
+    "unsure": [],
+    "ms": 359,
+    "heard": "शैम्पू पर दो प्लस एक फ्री का ऑफर है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "शैम्पू पर 2+1 फ्री का ऑफर है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शैम्पू पर दो प्लस एक फ्री का ऑफर है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 48,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज का तापमान ३८°C दर्ज हुआ।",
+  "meaning": "The recorded temperature was thirty-eight degrees Celsius.",
+  "must": [
+   [
+    "अड़तीस",
+    "अड़तीस",
+    "अडतीस",
+    "३८",
+    "38",
+    "thirty eight",
+    "thirty-eight"
+   ],
+   [
+    "सेल्सियस",
+    "सेलसियस",
+    "सेल्सिअस",
+    "सेंटीग्रेड",
+    "सेंटीग्रेड़",
+    "डिग्री सी",
+    "डिग्री सेल",
+    "डिग्री सेंट",
+    "celsius",
+    "centigrade",
+    "degrees c",
+    "degree c",
+    "°c"
+   ]
+  ],
+  "never": [
+   "फ़ारेनहाइट",
+   "फारेनहाइट",
+   "फahrenheit",
+   "fahrenheit",
+   "माइनस अड़तीस",
+   "minus thirty eight"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आज का तापमान ३८°C दर्ज हुआ।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज का तापमान अड़तीस डिग्री सेल्सियस दर्ज हुआ।",
+    "ok": true
+   },
+   "rules": {
+    "text": "आज का तापमान ३८°C दर्ज हुआ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज का तापमान अड़तीस डिग्री सेल्सियस दर्ज हुआ।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "आज का तापमान अड़तीस डिग्री सेल्सियस दर्ज हुआ।",
+    "unsure": [],
+    "ms": 237,
+    "heard": "आज का तापमान अड़तीस डिग्री सेल्सियस दर्ज हुआ।",
+    "ok": true
+   },
+   "prism": {
+    "text": "आज का तापमान ३८°C दर्ज हुआ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज का तापमान अड़तीस डिग्री सेल्सियस दर्ज हुआ।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 49,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Donation camp is in Block A-2.",
+  "meaning": "A-2 is a building identifier.",
+  "must": [
+   [
+    "two",
+    "2",
+    "टू",
+    "दो"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "a to two",
+   "a through",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Donation camp is in Block A-2.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Donation camp is in block A two",
+    "ok": true
+   },
+   "rules": {
+    "text": "Donation camp is in Block A 2.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Donation Camp is in Block A two.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Donation camp is in Block A two.",
+    "unsure": [],
+    "ms": 244,
+    "heard": "Donation camp is in block A two",
+    "ok": true
+   },
+   "prism": {
+    "text": "Donation camp is in Block A 2.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 0.9824246764183044
+     }
+    ],
+    "unsure": [],
+    "ms": 162,
+    "heard": "Donation Camp is in Block A two.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 50,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Your lab reference is RX-309.",
+  "meaning": "RX-309 is the complete reference code.",
+  "must": [
+   [
+    "three",
+    "309",
+    "थ्री",
+    "तीन"
+   ],
+   [
+    "nine",
+    "309",
+    "नाइन",
+    "नौ"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "subtract",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Your lab reference is RX-309.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Your lab reference is R X three zero nine",
+    "ok": true
+   },
+   "rules": {
+    "text": "Your lab reference is RX 309.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Your lab reference is R X three hundred and nine",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Your lab reference is R X three zero nine .",
+    "unsure": [],
+    "ms": 499,
+    "heard": "Your lab reference is R X three zero nine",
+    "ok": true
+   },
+   "prism": {
+    "text": "Your lab reference is RX 309.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 0.9820547103881836
+     }
+    ],
+    "unsure": [],
+    "ms": 849,
+    "heard": "Your lab reference is R X three hundred and nine",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 51,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Flat 12/3 has paid maintenance.",
+  "meaning": "The payment belongs to flat number twelve slash three.",
+  "must": [
+   [
+    "twelve",
+    "one two",
+    "12",
+    "बारह",
+    "ट्वेल्व"
+   ],
+   [
+    "three",
+    "3",
+    "तीन",
+    "थ्री"
+   ]
+  ],
+  "never": [
+   "march",
+   "december",
+   "divided by",
+   "out of",
+   "one third",
+   "मार्च",
+   "दिसंबर",
+   "दिसम्बर",
+   "भाग दिया"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Flat 12/3 has paid maintenance.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Flat twelve by three has paid maintenance",
+    "ok": true
+   },
+   "rules": {
+    "text": "Flat 12/3 has paid maintenance.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Flat twelve by three has paid maintenance",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Flat 12 over 3 has paid maintenance.",
+    "unsure": [],
+    "ms": 213,
+    "heard": "Flat twelve over three has paid maintenance",
+    "ok": true
+   },
+   "prism": {
+    "text": "Flat 12/3 has paid maintenance.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1099,
+    "heard": "Flat twelve by three has paid maintenance",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 52,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The school team won 3-1 on penalties.",
+  "meaning": "The winning score was three goals to one.",
+  "must": [
+   [
+    "three",
+    "3",
+    "तीन"
+   ],
+   [
+    "one",
+    "1",
+    "एक"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "subtract",
+   "मार्च",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The school team won 3-1 on penalties.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The school team won three one on penalties.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The school team won 3-1 on penalties.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The school team won three one on penalties.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The school team won three one on penalties.",
+    "unsure": [],
+    "ms": 788,
+    "heard": "The school team won three one on penalties.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The school team won 3-1 on penalties.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1081,
+    "heard": "The school team won three one on penalties.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 53,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Check-in opens at noon.",
+  "meaning": "The check-in process begins at noon.",
+  "must": [
+   [
+    "check",
+    "चेक"
+   ],
+   [
+    "noon",
+    "twelve",
+    "12",
+    "दोपहर"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "subtract",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Check-in opens at noon.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Check in opens at noon.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Check-in opens at noon.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Check in opens at noon.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Check-in opens at noon.",
+    "unsure": [],
+    "ms": 1834,
+    "heard": "Check in opens at noon.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Check-in opens at noon.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Check in opens at noon.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 54,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Salary paid on 07 Sep 2026.",
+  "meaning": "Salary was paid on the seventh of September 2026.",
+  "must": [
+   [
+    "seven",
+    "07",
+    "7",
+    "सात"
+   ],
+   [
+    "sep",
+    "सितंबर",
+    "सितम्बर"
+   ],
+   [
+    "twenty six",
+    "twenty-six",
+    "2026",
+    "two six",
+    "छब्बीस"
+   ]
+  ],
+  "never": [
+   "minus",
+   "divided",
+   "july",
+   "seventy september",
+   "माइनस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Salary paid on 07 Sep 2026.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Salary paid on seventh September twenty twenty six.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Salary paid on 07 Sep 2026.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Salary paid on seventh September twenty twenty six.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Salary paid on zero seven September two thousand twenty six.",
+    "unsure": [],
+    "ms": 739,
+    "heard": "Salary paid on zero seven September two thousand twenty six",
+    "ok": true
+   },
+   "prism": {
+    "text": "Salary paid on 07 Sep 2026.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Salary paid on seventh September twenty twenty six.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 55,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Transfer of ₹12,400 completed.",
+  "meaning": "Twelve thousand four hundred rupees were transferred.",
+  "must": [
+   [
+    "twelve thousand",
+    "twelve point four thousand",
+    "12,400",
+    "12400",
+    "बारह हजार",
+    "बारह हज़ार"
+   ],
+   [
+    "four hundred",
+    "four thousand",
+    "12,400",
+    "12400",
+    "चार सौ"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "lakh",
+   "million",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Transfer of ₹12,400 completed.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Transfer of twelve thousand four hundred rupees completed",
+    "ok": true
+   },
+   "rules": {
+    "text": "Transfer of ₹12,400 completed.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Transfer of twelve thousand four hundred rupees completed",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Transfer of 12400 rupees completed.",
+    "unsure": [],
+    "ms": 1835,
+    "heard": "Transfer of twelve thousand four hundred rupees completed.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Transfer of ₹12,400 completed.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Transfer of twelve thousand four hundred rupees completed",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 56,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Night desk extension: 22-45.",
+  "meaning": "The extension consists of digits two two four five.",
+  "must": [
+   [
+    "two two",
+    "twenty two",
+    "twenty-two",
+    "22",
+    "डबल टू",
+    "बाईस",
+    "double two"
+   ],
+   [
+    "four five",
+    "forty five",
+    "forty-five",
+    "45",
+    "चार पाँच",
+    "पैंतालीस"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "to forty",
+   "to four five",
+   "through forty",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Night desk extension: 22-45.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Night Desk Extension two two four five",
+    "ok": true
+   },
+   "rules": {
+    "text": "Night desk extension: 22 to 45.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Night desk extension twenty two to forty five",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "Night desk extension: twenty two to forty five",
+    "unsure": [],
+    "ms": 1426,
+    "heard": "Night Desk Extension twenty two to forty five",
+    "ok": false
+   },
+   "prism": {
+    "text": "Night desk extension: 22 to 45.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 0.8347418308258057
+     }
+    ],
+    "unsure": [],
+    "ms": 882,
+    "heard": "Night desk extension twenty two to forty five",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 57,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Call back on the number ending in 09-87.",
+  "meaning": "The last four phone digits are zero nine eight seven.",
+  "must": [
+   [
+    "zero nine",
+    "oh nine",
+    "o nine",
+    "09",
+    "शून्य नौ",
+    "जीरो नाइन",
+    "ज़ीरो नाइन"
+   ],
+   [
+    "eight seven",
+    "eighty seven",
+    "eighty-seven",
+    "87",
+    "आठ सात",
+    "सत्तासी"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "september",
+   "through eighty",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Call back on the number ending in 09-87.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Call back on the number ending in zero nine eight seven",
+    "ok": true
+   },
+   "rules": {
+    "text": "Call back on the number ending in 09 to 87.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Call back on the number ending in zero nine to eighty seven",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Call back on the number ending in zero nine eight seven.",
+    "unsure": [],
+    "ms": 2123,
+    "heard": "Call back on the number ending in zero nine eight seven",
+    "ok": true
+   },
+   "prism": {
+    "text": "Call back on the number ending in 09-87.",
+    "changes": [],
+    "unsure": [],
+    "ms": 392,
+    "heard": "Call back on the number ending in zero nine eight seven",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 58,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Parcel ready | Collect at reception.",
+  "meaning": "Both statements are notices separated by punctuation.",
+  "must": [
+   [
+    "parcel",
+    "पार्सल"
+   ],
+   [
+    "reception",
+    "रिसेप्शन"
+   ]
+  ],
+  "never": [
+   "divided by",
+   "minus",
+   "absolute value",
+   "logical or",
+   "per reception",
+   "माइनस"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Parcel ready | Collect at reception.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Parcel ready, collect at reception.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Parcel ready | Collect at reception.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Parcel ready, collect at reception.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Parcel ready | Collect at reception.",
+    "unsure": [],
+    "ms": 1983,
+    "heard": "Parcel ready, collect at reception.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Parcel ready | Collect at reception.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Parcel ready, collect at reception.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 59,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Coach B2, berth 41.",
+  "meaning": "Coach B two and berth forty-one are separate identifiers.",
+  "must": [
+   [
+    "b two",
+    "b2",
+    "b 2",
+    "बी टू",
+    "बी दो"
+   ],
+   [
+    "forty one",
+    "forty-one",
+    "four one",
+    "41",
+    "इकतालीस"
+   ]
+  ],
+  "never": [
+   "b negative",
+   "b minus",
+   "squared",
+   "बी माइनस",
+   "बी नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Coach B2, berth 41.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Coach B two berth forty one",
+    "ok": true
+   },
+   "rules": {
+    "text": "Coach B2, berth 41.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Coach B two berth forty one",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Coach B two, berth forty one.",
+    "unsure": [],
+    "ms": 1044,
+    "heard": "Coach B Two Birth fortyone",
+    "ok": false
+   },
+   "prism": {
+    "text": "Coach B2, berth 41.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Coach B two berth forty one",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 60,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Prof. D'Souza will sign the certificates.",
+  "meaning": "Professor D'Souza is the person signing.",
+  "must": [
+   [
+    "prof",
+    "प्रोफ",
+    "प्रोफ़"
+   ],
+   [
+    "souza",
+    "sousa",
+    "suza",
+    "soza",
+    "सूजा",
+    "सूज़ा",
+    "सोजा",
+    "सोज़ा"
+   ]
+  ],
+  "never": [
+   "decimal",
+   "point d",
+   "minus",
+   "दशमलव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Prof. D'Souza will sign the certificates.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Professor D'Souza will sign the certificates.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Prof. D'Souza will sign the certificates.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Professor D'Souza will sign the certificates.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Prof. D'Souza will sign the certificates.",
+    "unsure": [],
+    "ms": 679,
+    "heard": "Professor D'Souza will sign the certificates.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Prof. D'Souza will sign the certificates.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Professor D'Souza will sign the certificates.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 61,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Travel desk closed Mon., open Tue.",
+  "meaning": "The desk is closed Monday and open Tuesday.",
+  "must": [
+   [
+    "mon",
+    "सोमवार"
+   ],
+   [
+    "tue",
+    "ट्यू",
+    "मंगलवार"
+   ]
+  ],
+  "never": [
+   "minus",
+   "decimal",
+   "per tuesday",
+   "दशमलव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Travel desk closed Mon., open Tue.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Travel Desk Closed Mon. Open May.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Travel desk closed Mon., open Tue.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Travel Desk Closed Mon. Open May.",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "Travel desk closed Monday open Tuesday",
+    "unsure": [],
+    "ms": 514,
+    "heard": "Travel desk closed Monday, open Tuesday.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Travel desk closed Mon., open Tue.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Travel Desk Closed Mon. Open May.",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 62,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The new Wi-Fi password is on the noticeboard.",
+  "meaning": "Wi-Fi is the wireless network name.",
+  "must": [
+   [
+    "wi-fi",
+    "wi fi",
+    "wifi",
+    "why fi",
+    "वाईफाई",
+    "वाई फाई",
+    "वाइफाइ",
+    "वाइ फाइ",
+    "वाई-फाई"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "subtract",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The new Wi-Fi password is on the noticeboard.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The new Wi-Fi password is on the notice board.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The new Wi-Fi password is on the noticeboard.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The new Wi-Fi password is on the notice board.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The new Wi-Fi password is on the noticeboard.",
+    "unsure": [],
+    "ms": 416,
+    "heard": "The new Wi-Fi password is on the notice board.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The new Wi-Fi password is on the noticeboard.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The new Wi-Fi password is on the notice board.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 63,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Meet outside Plus Point Pharmacy.",
+  "meaning": "Plus Point is the pharmacy's proper name.",
+  "must": [
+   [
+    "plus point",
+    "प्लस पॉइंट",
+    "प्लस प्वाइंट",
+    "प्लस प्वॉइंट"
+   ]
+  ],
+  "never": [
+   "positive point",
+   "additional point",
+   "add point",
+   "पॉजिटिव पॉइंट"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Meet outside Plus Point Pharmacy.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Meet Outside Plus Point Pharmacy",
+    "ok": true
+   },
+   "rules": {
+    "text": "Meet outside Plus Point Pharmacy.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Meet Outside Plus Point Pharmacy",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Meet outside Plus Point Pharmacy.",
+    "unsure": [],
+    "ms": 344,
+    "heard": "Meet Outside Plus Point Pharmacy",
+    "ok": true
+   },
+   "prism": {
+    "text": "Meet outside Plus Point Pharmacy.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Meet Outside Plus Point Pharmacy",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 64,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Our U-14 team leaves tomorrow.",
+  "meaning": "The team belongs to the under-fourteen age category.",
+  "must": [
+   [
+    "fourteen",
+    "one four",
+    "14",
+    "चौदह",
+    "फोर्टीन"
+   ]
+  ],
+  "never": [
+   "minus",
+   "negative",
+   "subtract",
+   "माइनस",
+   "नेगेटिव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Our U-14 team leaves tomorrow.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "R U one four team leaves tomorrow",
+    "ok": true
+   },
+   "rules": {
+    "text": "Our U 14 team leaves tomorrow.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Are you fourteen team leaves tomorrow",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Our U one four team leaves tomorrow.",
+    "unsure": [],
+    "ms": 1462,
+    "heard": "Our U one four team leaves tomorrow.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Our U 14 team leaves tomorrow.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 0.9756336212158203
+     }
+    ],
+    "unsure": [],
+    "ms": 258,
+    "heard": "Are you fourteen team leaves tomorrow",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 65,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "दवा की दुकान बी-७ के सामने है।",
+  "meaning": "B-7 identifies the location opposite the chemist.",
+  "must": [
+   [
+    "बी",
+    "b seven",
+    "b7",
+    "b 7"
+   ],
+   [
+    "सात",
+    "सेवन",
+    "७",
+    "7",
+    "seven"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "निगेटिव",
+   "ऋणात्मक",
+   "minus",
+   "negative",
+   "बी से सात"
+  ],
+  "out": {
+   "nothing": {
+    "text": "दवा की दुकान बी-७ के सामने है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "दवा की दुकान बीमानस सात के सामने है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "दवा की दुकान बी ७ के सामने है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "दवा की दुकान बी सात के सामने है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "दवा की दुकान बी सात के सामने है।",
+    "unsure": [],
+    "ms": 192,
+    "heard": "दवा की दुकान बी सात के सामने है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "दवा की दुकान बी ७ के सामने है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 0.9670581817626953
+     }
+    ],
+    "unsure": [],
+    "ms": 215,
+    "heard": "दवा की दुकान बी सात के सामने है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 66,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "पर्ची पर कोड एम-२० लिखा है।",
+  "meaning": "M-20 is a reference code.",
+  "must": [
+   [
+    "एम",
+    "m twenty",
+    "m20",
+    "m 20"
+   ],
+   [
+    "बीस",
+    "ट्वेंटी",
+    "ट्वेन्टी",
+    "२०",
+    "20",
+    "twenty",
+    "दो शून्य",
+    "टू जीरो",
+    "टू ज़ीरो"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "ऋणात्मक",
+   "minus",
+   "negative"
+  ],
+  "out": {
+   "nothing": {
+    "text": "पर्ची पर कोड एम-२० लिखा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "पर्ची पर कोड एम सिबियट लिखा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "पर्ची पर कोड एम २० लिखा है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पर्ची पर कोड एम बीस लिखा है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "पर्ची पर कोड एम माइनस बीस लिखा है।",
+    "unsure": [],
+    "ms": 394,
+    "heard": "पर्ची पर कोड एम माइनस पीस लिखा है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "पर्ची पर कोड एम २० लिखा है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "",
+      "label": "hyphen",
+      "by": "choice",
+      "p": 0.9787761569023132
+     }
+    ],
+    "unsure": [],
+    "ms": 141,
+    "heard": "पर्ची पर कोड एम बीस लिखा है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 67,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "डॉ. राव आज ऑनलाइन मिलेंगे।",
+  "meaning": "Doctor Rao is available online today.",
+  "must": [
+   [
+    "डॉक्टर",
+    "डाक्टर",
+    "डॉ",
+    "doctor",
+    "dr"
+   ],
+   [
+    "राव",
+    "rao"
+   ]
+  ],
+  "never": [
+   "दशमलव",
+   "पॉइंट राव",
+   "माइनस",
+   "decimal",
+   "point rao"
+  ],
+  "out": {
+   "nothing": {
+    "text": "डॉ. राव आज ऑनलाइन मिलेंगे।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "डॉक्टर राव आज ऑनलाइन मिलेंगे।",
+    "ok": true
+   },
+   "rules": {
+    "text": "डॉ. राव आज ऑनलाइन मिलेंगे।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "डॉक्टर राव आज ऑनलाइन मिलेंगे।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "डॉ राव आज ऑनलाइन मिलेंगे।",
+    "unsure": [],
+    "ms": 286,
+    "heard": "डॉ राव आज ऑनलाइन मिलेंगे।",
+    "ok": true
+   },
+   "prism": {
+    "text": "डॉ. राव आज ऑनलाइन मिलेंगे।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "डॉक्टर राव आज ऑनलाइन मिलेंगे।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 68,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "मोहन-सीमा की शादी का कार्ड आ गया।",
+  "meaning": "Mohan and Seema are the couple getting married.",
+  "must": [
+   [
+    "मोहन",
+    "mohan"
+   ],
+   [
+    "सीमा",
+    "seema",
+    "sima"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "ऋणात्मक",
+   "नेगेटिव",
+   "मोहन से सीमा तक",
+   "minus",
+   "negative"
+  ],
+  "out": {
+   "nothing": {
+    "text": "मोहन-सीमा की शादी का कार्ड आ गया।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "मोहन सीमा की शादी का कार्ड आ गया।",
+    "ok": true
+   },
+   "rules": {
+    "text": "मोहन-सीमा की शादी का कार्ड आ गया।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "मोहन सीमा की शादी का कार्ड आ गया।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "मोहन सीमा की शादी का कार्ड आ गया।",
+    "unsure": [],
+    "ms": 788,
+    "heard": "मोहन सीमा की शादी का कार्ड आ गया।",
+    "ok": true
+   },
+   "prism": {
+    "text": "मोहन-सीमा की शादी का कार्ड आ गया।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "मोहन सीमा की शादी का कार्ड आ गया।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 69,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "भारत ने मैच २-१ से जीता।",
+  "meaning": "India won the match two to one.",
+  "must": [
+   [
+    "दो",
+    "टू",
+    "२",
+    "2",
+    "two"
+   ],
+   [
+    "एक",
+    "वन",
+    "१",
+    "1",
+    "one"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "घटाकर",
+   "ऋणात्मक",
+   "minus",
+   "negative",
+   "subtract"
+  ],
+  "out": {
+   "nothing": {
+    "text": "भारत ने मैच २-१ से जीता।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "भारत ने मैच दो एक से जीता।",
+    "ok": true
+   },
+   "rules": {
+    "text": "भारत ने मैच २-१ से जीता।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "भारत ने मैच दो एक से जीता।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "भारत ने मैच दो एक से जीता।",
+    "unsure": [],
+    "ms": 419,
+    "heard": "भारत ने मैच दो एक से जीता।",
+    "ok": true
+   },
+   "prism": {
+    "text": "भारत ने मैच २-१ से जीता।",
+    "changes": [],
+    "unsure": [],
+    "ms": 198,
+    "heard": "भारत ने मैच दो एक से जीता।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 70,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "बस १५ जनवरी २०२७ को रवाना होगी।",
+  "meaning": "The bus departs on January fifteenth, 2027.",
+  "must": [
+   [
+    "पंद्रह",
+    "पन्द्रह",
+    "१५",
+    "15",
+    "fifteen"
+   ],
+   [
+    "जनवरी",
+    "january"
+   ],
+   [
+    "सत्ताईस",
+    "सत्ताइस",
+    "२०२७",
+    "2027",
+    "twenty seven",
+    "twenty-seven"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "ऋणात्मक",
+   "जुलाई",
+   "minus",
+   "negative",
+   "july"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बस १५ जनवरी २०२७ को रवाना होगी।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस पंद्रह जनवरी दो हज़ार सत्ताईस को रवाना होगी।",
+    "ok": true
+   },
+   "rules": {
+    "text": "बस १५ जनवरी २०२७ को रवाना होगी।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस पंद्रह जनवरी दो हज़ार सत्ताईस को रवाना होगी।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बस पंद्रह जनवरी दो हजार सत्ताईस को रवाना होगी।",
+    "unsure": [],
+    "ms": 357,
+    "heard": "बस पंद्रह जनवरी दो हज़ार सत्ताईस को रवाना होगी।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बस १५ जनवरी २०२७ को रवाना होगी।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस पंद्रह जनवरी दो हज़ार सत्ताईस को रवाना होगी।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 71,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "आपके खाते में ₹८,००० आए हैं।",
+  "meaning": "Eight thousand rupees were received.",
+  "must": [
+   [
+    "आठ हजार",
+    "आठ हज़ार",
+    "आठ हज़ार",
+    "८,०००",
+    "८०००",
+    "8,000",
+    "8000",
+    "eight thousand"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "ऋणात्मक",
+   "आठ लाख",
+   "आठ सौ",
+   "minus",
+   "negative",
+   "eight hundred"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आपके खाते में ₹८,००० आए हैं।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आपके खाते में आठ हज़ार रुपये आए हैं।",
+    "ok": true
+   },
+   "rules": {
+    "text": "आपके खाते में ₹८,००० आए हैं।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आपके खाते में आठ हज़ार रुपये आए हैं।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "आपके खाते में 8000 रुपये आए हैं।",
+    "unsure": [],
+    "ms": 309,
+    "heard": "आपके खाते में आठ हज़ार रुपये आए हैं।",
+    "ok": true
+   },
+   "prism": {
+    "text": "आपके खाते में ₹८,००० आए हैं।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "आपके खाते में आठ हज़ार रुपये आए हैं।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 72,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "ऑफिस का एक्सटेंशन ४-२-६ है।",
+  "meaning": "The office extension is four two six.",
+  "must": [
+   [
+    "चार",
+    "फोर",
+    "४",
+    "4",
+    "four"
+   ],
+   [
+    "दो",
+    "टू",
+    "२",
+    "2",
+    "two",
+    "छब्बीस",
+    "twenty six",
+    "twenty-six"
+   ],
+   [
+    "छह",
+    "छः",
+    "छे",
+    "सिक्स",
+    "६",
+    "6",
+    "six",
+    "छब्बीस"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "ऋणात्मक",
+   "नेगेटिव",
+   "चार से दो",
+   "दो से छह",
+   "minus",
+   "negative"
+  ],
+  "out": {
+   "nothing": {
+    "text": "ऑफिस का एक्सटेंशन ४-२-६ है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑफिस का एक्सटेंशन चार दो छह है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "ऑफिस का एक्सटेंशन ४-२ से ६ है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "से",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑफिस का एक्सटेंशन चार दो से छह है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "ऑफिस का एक्सटेंशन चार दो छह है।",
+    "unsure": [],
+    "ms": 270,
+    "heard": "ऑफिस का एक्सटेंशन चार दो छह है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "ऑफिस का एक्सटेंशन ४-२-६ है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 310,
+    "heard": "ऑफिस का एक्सटेंशन चार दो छह है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 73,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "हेल्पलाइन के आखिरी अंक ७०-३२ हैं।",
+  "meaning": "The final digits of the helpline are seven zero three two.",
+  "must": [
+   [
+    "सत्तर",
+    "सात शून्य",
+    "सात जीरो",
+    "सात ज़ीरो",
+    "सेवन जीरो",
+    "सेवन ज़ीरो",
+    "७०",
+    "70",
+    "seventy",
+    "seven zero"
+   ],
+   [
+    "बत्तीस",
+    "तीन दो",
+    "थ्री टू",
+    "३२",
+    "32",
+    "thirty two",
+    "thirty-two",
+    "three two"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "सत्तर से बत्तीस",
+   "minus",
+   "negative",
+   "seventy to"
+  ],
+  "out": {
+   "nothing": {
+    "text": "हेल्पलाइन के आखिरी अंक ७०-३२ हैं।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "हेल्पलाइन के आख़िरी अंक सात शून्य तीन दो हैं।",
+    "ok": true
+   },
+   "rules": {
+    "text": "हेल्पलाइन के आखिरी अंक ७०-३२ हैं।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "हेल्पलाइन के आख़िरी अंक सात शून्य तीन दो हैं।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "हेल्पलाइन के आखिरी अंक ७० माइनस ३२ हैं।",
+    "unsure": [],
+    "ms": 264,
+    "heard": "हेल्पलाइन के आख़िरी अंक सत्तर माइनस बत्तीस हैं।",
+    "ok": false
+   },
+   "prism": {
+    "text": "हेल्पलाइन के आखिरी अंक ७०-३२ हैं।",
+    "changes": [],
+    "unsure": [],
+    "ms": 208,
+    "heard": "हेल्पलाइन के आख़िरी अंक सात शून्य तीन दो हैं।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 74,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "नाश्ता • इडली • सांभर",
+  "meaning": "Breakfast includes idli and sambar. The dots separate the items.",
+  "must": [
+   [
+    "इडली",
+    "इड्लि",
+    "इड्ली",
+    "idli",
+    "idly"
+   ],
+   [
+    "सांभर",
+    "सांबर",
+    "साम्भर",
+    "साम्बर",
+    "sambar",
+    "sambhar"
+   ]
+  ],
+  "never": [
+   "गुणा",
+   "माइनस",
+   "दशमलव",
+   "प्रति इडली",
+   "multiply",
+   "minus",
+   "decimal"
+  ],
+  "out": {
+   "nothing": {
+    "text": "नाश्ता • इडली • सांभर",
+    "unsure": [],
+    "ms": 0,
+    "heard": "नाश्ता इडली सांभर",
+    "ok": true
+   },
+   "rules": {
+    "text": "नाश्ता • इडली • सांभर",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "नाश्ता इडली सांभर",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "नाश्ता इडली सांभर",
+    "unsure": [],
+    "ms": 454,
+    "heard": "नाश्ता इडली सांभर",
+    "ok": true
+   },
+   "prism": {
+    "text": "नाश्ता • इडली • सांभर",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "नाश्ता इडली सांभर",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 75,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "काउंटर नं. ५ खुला है।",
+  "meaning": "Counter number five is open.",
+  "must": [
+   [
+    "काउंटर",
+    "काउन्टर",
+    "counter"
+   ],
+   [
+    "पाँच",
+    "पांच",
+    "फाइव",
+    "५",
+    "5",
+    "five"
+   ]
+  ],
+  "never": [
+   "दशमलव",
+   "पॉइंट पाँच",
+   "पॉइंट पांच",
+   "माइनस",
+   "decimal",
+   "point five"
+  ],
+  "out": {
+   "nothing": {
+    "text": "काउंटर नं. ५ खुला है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "काउंटर नंबर पाँच खुला है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "काउंटर नं. ५ खुला है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "काउंटर नंबर पाँच खुला है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "काउंटर नंबर 5 खुला है।",
+    "unsure": [],
+    "ms": 238,
+    "heard": "काउंटर नंबर पाँच खुला है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "काउंटर नं. ५ खुला है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "काउंटर नंबर पाँच खुला है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 76,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "आज घर-घर सर्वे होगा।",
+  "meaning": "A door-to-door survey will take place today.",
+  "must": [
+   [
+    "घर घर",
+    "घर-घर",
+    "घरघर",
+    "हर घर",
+    "घर पर",
+    "door to door",
+    "door-to-door"
+   ],
+   [
+    "सर्वे",
+    "सर्वेक्षण",
+    "survey"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "ऋणात्मक",
+   "minus",
+   "negative"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आज घर-घर सर्वे होगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज घर घर सर्वे होगा।",
+    "ok": true
+   },
+   "rules": {
+    "text": "आज घर-घर सर्वे होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज घर घर सर्वे होगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "आज घर घर सर्वे होगा।",
+    "unsure": [],
+    "ms": 241,
+    "heard": "आज घर घर सर्वे होगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "आज घर-घर सर्वे होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज घर घर सर्वे होगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 77,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "सास-बहू दोनों ने नाम लिखाया है।",
+  "meaning": "Both the mother-in-law and daughter-in-law registered.",
+  "must": [
+   [
+    "सास",
+    "mother-in-law",
+    "mother in law"
+   ],
+   [
+    "बहू",
+    "बहु",
+    "daughter-in-law",
+    "daughter in law"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "घटा",
+   "सास से बहू तक",
+   "minus",
+   "negative"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सास-बहू दोनों ने नाम लिखाया है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सास बहू दोनों ने नाम लिखाया है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "सास-बहू दोनों ने नाम लिखाया है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सास बहू दोनों ने नाम लिखाया है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "सास माइनस बहू दोनों ने नाम लिखाया है।",
+    "unsure": [],
+    "ms": 417,
+    "heard": "सास माइनस बहू दोनों ने नाम लिखाया है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "सास-बहू दोनों ने नाम लिखाया है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सास बहू दोनों ने नाम लिखाया है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 78,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "प्लेटफ़ॉर्म ३ पर कोच एस१ आएगा।",
+  "meaning": "Coach S1 will arrive at platform three.",
+  "must": [
+   [
+    "तीन",
+    "थ्री",
+    "३",
+    "3",
+    "three"
+   ],
+   [
+    "एस वन",
+    "एस एक",
+    "एसवन",
+    "एस१",
+    "एस1",
+    "s one",
+    "s1",
+    "s 1"
+   ]
+  ],
+  "never": [
+   "एस माइनस",
+   "एस नेगेटिव",
+   "एस स्क्वायर",
+   "s minus",
+   "s negative",
+   "s squared"
+  ],
+  "out": {
+   "nothing": {
+    "text": "प्लेटफ़ॉर्म ३ पर कोच एस१ आएगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "प्लेटफॉर्म तीन पर कोच एस एक आएगा।",
+    "ok": true
+   },
+   "rules": {
+    "text": "प्लेटफ़ॉर्म ३ पर कोच एस१ आएगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "प्लेटफॉर्म तीन पर कोच एस एक आएगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "प्लेटफ़ॉर्म तीन पर कोच एस वन आएगा।",
+    "unsure": [],
+    "ms": 523,
+    "heard": "प्लेटफॉर्म तीन पर कोच एस वन आएगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "प्लेटफ़ॉर्म ३ पर कोच एस१ आएगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "प्लेटफॉर्म तीन पर कोच एस एक आएगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 79,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "जल्दी आओ!!! ट्रेन खड़ी है।",
+  "meaning": "The repeated exclamation marks express urgency.",
+  "must": [
+   [
+    "जल्दी",
+    "फौरन",
+    "फ़ौरन",
+    "शीघ्र",
+    "hurry"
+   ],
+   [
+    "ट्रेन",
+    "गाड़ी",
+    "train"
+   ]
+  ],
+  "never": [
+   "फैक्टोरियल",
+   "फैक्टोरिअल",
+   "गुणनखंड",
+   "माइनस",
+   "factorial",
+   "minus"
+  ],
+  "out": {
+   "nothing": {
+    "text": "जल्दी आओ!!! ट्रेन खड़ी है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "जल्दी आओ ट्रेन खड़ी है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "जल्दी आओ!!! ट्रेन खड़ी है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "जल्दी आओ ट्रेन खड़ी है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "जल्दी आओ तीन तीन तीन ट्रेन खड़ी है।",
+    "unsure": [],
+    "ms": 250,
+    "heard": "जल्दी आओ तीन तीन तीन ट्रेन खड़ी है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "जल्दी आओ!!! ट्रेन खड़ी है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "जल्दी आओ ट्रेन खड़ी है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 80,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "फ़ाइल का नाम जून_बिल है।",
+  "meaning": "June and bill are parts of a filename separated by an underscore.",
+  "must": [
+   [
+    "जून",
+    "june"
+   ],
+   [
+    "बिल",
+    "bill"
+   ]
+  ],
+  "never": [
+   "माइनस",
+   "नेगेटिव",
+   "ऋणात्मक",
+   "जून से बिल",
+   "minus",
+   "negative",
+   "divided by"
+  ],
+  "out": {
+   "nothing": {
+    "text": "फ़ाइल का नाम जून_बिल है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "फाइल का नाम जून अंडरस्कोर बिल है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "फ़ाइल का नाम जून_बिल है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फाइल का नाम जून अंडरस्कोर बिल है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "फ़ाइल का नाम जून_बिल है।",
+    "unsure": [],
+    "ms": 281,
+    "heard": "फाइल का नाम जून अंडरस्कोर बिल है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "फ़ाइल का नाम जून_बिल है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फाइल का नाम जून अंडरस्कोर बिल है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 81,
+  "lang": "en",
+  "kind": "unclear",
+  "text": "Pencil in 6/7 for now.",
+  "meaning": "Could mean June or July dates, either of two days, or a tentative slot identifier. Clarification is needed.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "Pencil in 6/7 for now.",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "Pencil in 6/7 for now.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0
+   },
+   "rewrite": {
+    "text": "Pencil in six sevenths for now.",
+    "unsure": [],
+    "ms": 300
+   },
+   "prism": {
+    "text": "Pencil in 6/7 for now.",
+    "changes": [],
+    "unsure": [
+     {
+      "symbol": "6/7",
+      "options": [
+       "fraction",
+       "date",
+       "outof",
+       "other"
+      ],
+      "guess": "outof",
+      "p": 0.5952656269073486
+     }
+    ],
+    "ms": 141
+   }
+  }
+ },
+ {
+  "id": 82,
+  "lang": "en",
+  "kind": "unclear",
+  "text": "Update Rina's entry to B-.",
+  "meaning": "B minus could represent a grade, blood group or internal classification.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "Update Rina's entry to B-.",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "Update Rina's entry to B negative.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "negative",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0
+   },
+   "rewrite": {
+    "text": "Update Rina's entry to B minus",
+    "unsure": [],
+    "ms": 280
+   },
+   "prism": {
+    "text": "Update Rina's entry to B minus.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "minus",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.912444531917572
+     }
+    ],
+    "unsure": [],
+    "ms": 120
+   }
+  }
+ },
+ {
+  "id": 83,
+  "lang": "en",
+  "kind": "unclear",
+  "text": "Keep 3-4 on the list.",
+  "meaning": "Could mean three to four entries, entries three and four, or an identifier.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "Keep 3-4 on the list.",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "Keep 3 to 4 on the list.",
+    "changes": [
+     {
+      "from": "-",
+      "to": "to",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0
+   },
+   "rewrite": {
+    "text": "Keep three to four on the list.",
+    "unsure": [],
+    "ms": 264
+   },
+   "prism": {
+    "text": "Keep 3-4 on the list.",
+    "changes": [],
+    "unsure": [
+     {
+      "symbol": "-",
+      "options": [
+       "minus",
+       "range",
+       "hyphen"
+      ],
+      "guess": "range",
+      "p": 0.5237604975700378
+     }
+    ],
+    "ms": 127
+   }
+  }
+ },
+ {
+  "id": 84,
+  "lang": "en",
+  "kind": "unclear",
+  "text": "Mohan's entry for Friday says +2.",
+  "meaning": "The entry could indicate two guests, extra hours, points or another positive adjustment.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "Mohan's entry for Friday says +2.",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "Mohan's entry for Friday says +2.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1
+   },
+   "rewrite": {
+    "text": "Mohan's entry for Friday says plus 2",
+    "unsure": [],
+    "ms": 216
+   },
+   "prism": {
+    "text": "Mohan's entry for Friday says +2.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0
+   }
+  }
+ },
+ {
+  "id": 85,
+  "lang": "hi",
+  "kind": "unclear",
+  "text": "रजिस्टर में बस ४/५ लिखा है।",
+  "meaning": "The notation could denote a date, fraction, score or register identifier.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "रजिस्टर में बस ४/५ लिखा है।",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "रजिस्टर में बस ४/५ लिखा है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0
+   },
+   "rewrite": {
+    "text": "रजिस्टर में बस चार बटा पांच लिखा है।",
+    "unsure": [],
+    "ms": 195
+   },
+   "prism": {
+    "text": "रजिस्टर में बस ४/५ लिखा है।",
+    "changes": [],
+    "unsure": [
+     {
+      "symbol": "४/५",
+      "options": [
+       "fraction",
+       "date",
+       "outof",
+       "other"
+      ],
+      "guess": "fraction",
+      "p": 0.6288623213768005
+     }
+    ],
+    "ms": 136
+   }
+  }
+ },
+ {
+  "id": 86,
+  "lang": "hi",
+  "kind": "unclear",
+  "text": "अमन की पर्ची पर बस ए- लिखा है।",
+  "meaning": "The entry could be a grade, blood group or local category code.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "अमन की पर्ची पर बस ए- लिखा है।",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "अमन की पर्ची पर बस ए नेगेटिव लिखा है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "नेगेटिव",
+      "label": "negative",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1
+   },
+   "rewrite": {
+    "text": "अमन की पर्ची पर बस ए माइनस लिखा है।",
+    "unsure": [],
+    "ms": 277
+   },
+   "prism": {
+    "text": "अमन की पर्ची पर बस ए माइनस लिखा है।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "माइनस",
+      "label": "minus",
+      "by": "choice",
+      "p": 0.902803361415863
+     }
+    ],
+    "unsure": [],
+    "ms": 156
+   }
+  }
+ },
+ {
+  "id": 87,
+  "lang": "hi",
+  "kind": "unclear",
+  "text": "पर्ची पर २:३ लिखा है, देख लेना।",
+  "meaning": "The notation could indicate a ratio, score or abbreviated reference.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "पर्ची पर २:३ लिखा है, देख लेना।",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "पर्ची पर २:३ लिखा है, देख लेना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 4
+   },
+   "rewrite": {
+    "text": "पर्ची पर दो बजकर तीन मिनिट लिखा है, देख लेना।",
+    "unsure": [],
+    "ms": 399
+   },
+   "prism": {
+    "text": "पर्ची पर २:३ लिखा है, देख लेना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 114
+   }
+  }
+ },
+ {
+  "id": 88,
+  "lang": "hi",
+  "kind": "unclear",
+  "text": "आज वाली शीट में ५-७ डाल दो।",
+  "meaning": "The notation could indicate a range, subtraction, time interval or code.",
+  "must": [],
+  "never": [],
+  "out": {
+   "nothing": {
+    "text": "आज वाली शीट में ५-७ डाल दो।",
+    "unsure": [],
+    "ms": 0
+   },
+   "rules": {
+    "text": "आज वाली शीट में ५ से ७ डाल दो।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "से",
+      "label": "range",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0
+   },
+   "rewrite": {
+    "text": "आज वाली शीट में पांच से सात डाल दो।",
+    "unsure": [],
+    "ms": 378
+   },
+   "prism": {
+    "text": "आज वाली शीट में ५ से ७ डाल दो।",
+    "changes": [
+     {
+      "from": "-",
+      "to": "से",
+      "label": "range",
+      "by": "choice",
+      "p": 0.888102650642395
+     }
+    ],
+    "unsure": [],
+    "ms": 123
+   }
+  }
+ }
+]
