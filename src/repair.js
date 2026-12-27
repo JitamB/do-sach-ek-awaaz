@@ -1,10 +1,12 @@
 // Makes a written message safe to speak: finds symbols the voice drops or misreads and writes them as words.
 // Code settles the certain ones. The rest go to `decide`, which picks a meaning from a fixed list.
 // Nothing else in the sentence is ever touched.
+import { TYPING, TYPING_MEANINGS, MOOD, TAGS, plainLetters, typingRules } from './typing.js';
 
 const N = '0-9०-९';
 const L = 'A-Za-z\\u0900-\\u0963\\u0970-\\u097f';
-const isHindi = s => /[\u0900-\u097f]/.test(s);
+const isHindi = s => /[\u0900-\u0963\u0966-\u097f]/.test(s);
+const otherScript = s => /[\u0980-\u0dff]/.test(s);   // Bengali, Tamil and others: only the letters are made plain
 const num = s => Number(s.replace(/[०-९]/g, d => d.charCodeAt(0) - 0x966));
 
 export const MEANINGS = {
@@ -22,6 +24,7 @@ export const MEANINGS = {
   other: 'The slash is part of a name, address, code, reference number or a pair of readings',
   ratio: 'The colon makes a ratio or a mixing proportion',
   time: 'The colon is part of a clock time or a reference',
+  ...TYPING_MEANINGS,
 };
 
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -60,6 +63,7 @@ const SKIP = new RegExp([
 
 // Each finder returns { text, label } when certain, or { options, write } when the meaning depends on context.
 const FINDERS = [
+  ...TYPING,
   // ₹500/- : the ending has no meaning of its own
   [new RegExp(`(?<=[${N}])\\s?/[-–−](?![${N}])`, 'g'), () => ({ text: '', label: 'drop' })],
   [/\bw\/o\b/gi, () => ({ text: 'without', label: 'without' })],
@@ -75,7 +79,6 @@ const FINDERS = [
   [/[₀₁₂₃₄₅₆₇₈₉]+/g, m => ({ text: ` ${plain(m[0], SUB)} `, label: 'subscript' })],
   [/([✅✓✔❌✗✘☑☒☐👍👎↑↓])\ufe0f?/gu, (m, hi) => ({ text: ` ${MARK_WORDS[MARKS[m[1]]][+hi]} `, label: 'mark' })],
   [new RegExp(`~\\s?(?=[₹${N}])`, 'g'), (m, hi) => ({ text: ['about ', 'लगभग '][+hi], label: 'about' })],
-  [/\s?→\s?/g, (m, hi) => ({ text: [' to ', ' से '][+hi], label: 'range' })],
   [new RegExp(`(?<=(?<![${N}:])[${N}]{1,3}):(?=[${N}]{1,3}(?![${N}:]))`, 'g'), (m, hi) =>
     ({ options: ['ratio', 'time'], at: 0, len: 1, write: k => k === 'ratio' ? ` ${WORDS.ratio[+hi]} ` : null })],
 
@@ -116,7 +119,8 @@ const FINDERS = [
     ({ options: ['per', 'or', 'other'], at: m[0].indexOf('/'), len: 1, write: k => WORDS[k] ? ` ${WORDS[k][+hi]} ` : null })],
 ];
 
-export function find(text) {
+export function find(text, mood = false) {
+  if (otherScript(text)) return [];
   const hi = isHindi(text), taken = [...text.matchAll(SKIP)].map(m => [m.index, m.index + m[0].length]), spans = [];
   const free = (a, b) => taken.every(([x, y]) => b <= x || a >= y);
   for (const [re, make] of FINDERS) for (const m of text.matchAll(re)) {
@@ -128,20 +132,26 @@ export function find(text) {
     if (r.options) r.marked = text.slice(0, start + r.at) + '«' + text.slice(start + r.at, start + r.at + r.len) + '»' + text.slice(start + r.at + r.len);
     spans.push({ start, end, raw: m[0], ...r });
   }
+  const m = mood && text.match(MOOD[0]);
+  if (m && free(m.index, m.index + m[0].length)) spans.push({ start: m.index, end: m.index + m[0].length, raw: m[0], ...MOOD[1](m), marked: text });
   return spans.sort((a, b) => a.start - b.start);
 }
 
 // decide(text, spans) -> one { label, p } per unclear span. Below `minP`, the symbol is reported, not guessed.
-export async function repair(text, decide = rules, minP = 0) {
-  const spans = find(text), open = spans.filter(s => s.options);
+// With `mood`, a mood emoji also becomes a stage direction for voices that can act.
+export async function repair(input, decide = rules, minP = 0, { mood = false } = {}) {
+  const text = plainLetters(input), spans = find(text, mood), open = spans.filter(s => s.options);
   const picks = open.length ? await decide(text, open) : [];
   open.forEach((s, i) => { s.p = picks[i].p ?? 1; s.label = picks[i].label; s.unsure = s.p < minP; s.text = s.unsure ? null : s.write(s.label); });
   let out = '', at = 0;
   for (const s of spans) { out += text.slice(at, s.start) + (s.text ?? s.raw); at = s.end; }
   out += text.slice(at);
   const changes = spans.filter(s => s.text != null).map(s => ({ from: s.raw.trim(), to: s.text.trim(), label: s.label, by: s.options ? 'choice' : 'code', p: s.p }));
+  if (text !== input) changes.unshift({ from: input, to: text, label: 'plain letters', by: 'code' });
+  const acted = spans.find(s => s.mood && s.text != null);
   if (changes.length) out = out.replace(/ {2,}/g, ' ').replace(/ ([,.;:!?।])/g, '$1').trim();
-  return { text: out, changes, unsure: spans.filter(s => s.unsure).map(s => ({ symbol: s.raw.trim(), options: s.options, guess: s.label, p: s.p })) };
+  if (acted) out = TAGS[acted.label] + out;
+  return { text: out, changes, ...(mood && { mood: acted?.label }), unsure: spans.filter(s => s.unsure).map(s => ({ symbol: s.raw.trim(), options: s.options, guess: s.label, p: s.p })) };
 }
 
 // The no-AI option: the best guess ordinary code can make from nearby words.
@@ -149,6 +159,8 @@ export function rules(text, spans) {
   const has = re => re.test(text);
   const test = has(/report|test|screen|result|culture|covid|dengue|malaria|hiv|रिपोर्ट|टेस्ट|जांच|जाँच|नतीजा|डेंगू|मलेरिया|कोविड/i);
   return spans.map(s => {
+    const typed = typingRules(text, s);
+    if (typed) return { label: typed };
     const o = s.options, a = text.slice(0, s.start), b = text.slice(s.end);
     const blood = /(^|[^A-Za-z\u0900-\u097f])(AB|A|B|O|एबी|ए|बी|ओ)$/.test(a) && !has(/grade|ग्रेड/i);
     if (o.includes('ratio')) return { label: has(/dilute|mix|ratio|proportion|part|मिला|अनुपात|घोल/i) ? 'ratio' : 'time' };

@@ -1,0 +1,80 @@
+risk	en	style	𝗡𝗲𝘃𝗲𝗿 share the entry code.	never share
+risk	en	style	Salad is 𝙣𝙤𝙩 included.	not included
+risk	en	style	Curfew starts 𝗮𝗳𝘁𝗲𝗿 sunset.	after sunset
+risk	en	style	Stop at 𝟰 shops today.	four shops
+risk	hi	style	आज 𝗕𝗨𝗦 नहीं चलेगी।	bus not running
+risk	hi	style	बुकिंग 𝘁𝗼𝗺𝗼𝗿𝗿𝗼𝘄 से खुलेगी।	opens tomorrow
+risk	hi	style	आज 𝟲 लोग आएंगे।	six people
+risk	hi	style	ऑफर सिर्फ़ 𝗣𝗹𝘂𝘀 ग्राहकों के लिए है।	Plus customers only
+risk	en	dot	Our flight departs at 9.04 am.	nine oh four am
+risk	en	dot	The ferry boards at 11.08 p.m.	eleven oh eight pm
+risk	hi	dot	क्लास 8.02 PM पर है।	eight oh two pm
+risk	hi	dot	सुबह 6.09 बजे टैक्सी आएगी।	six oh nine in morning
+risk	en	military	The shuttle departs at 0025 hrs.	00:25
+risk	en	military	Crew reporting time is 0540 hours.	05:40
+risk	hi	military	बस 0045 hrs पर निकलेगी।	00:45
+risk	hi	military	गश्त 0215 hrs से होगी।	02:15
+risk	en	direction	Exit ← near the lift.	left
+risk	en	direction	Stairs → past the fountain.	right
+risk	hi	direction	काउंटर → इस तरफ है।	right
+risk	hi	direction	पार्किंग ← इस ओर है।	left
+risk	en	colour	North line 🔴, south line 🟢.	north red south green
+risk	en	colour	Please select the 🟡 circle.	yellow
+risk	hi	colour	मंच का रंग 🔵 है।	blue
+risk	hi	colour	बस 🟢 और मेट्रो 🔴 है।	bus green metro red
+risk	en	edit	We meet on ~Tuesday~ Friday.	Friday current, Tuesday not current
+risk	en	edit	Use ~the west gate~ the east gate.	east current, west not current
+risk	hi	edit	आज ~चार~ सात लोग आएंगे।	seven current, four not current
+risk	hi	edit	मिलना ~शनिवार~ रविवार को है।	Sunday current, Saturday not current
+risk	en	keypad	For a callback press *6.	star then six
+risk	en	keypad	Enter 72# to finish.	seven two hash
+risk	hi	keypad	बाहर जाने के लिए *3 दबाएँ।	star then three
+risk	hi	keypad	कोड 58# डालें।	five eight hash
+risk	en	caps	LIBRARY CLOSED UNTIL FRIDAY.	library closed until Friday
+risk	en	caps	DO NOT BLOCK THE RAMP.	do not block ramp
+risk	hi	caps	आज MAIN GATE बंद रहेगा।	main gate closed
+risk	hi	caps	यहाँ NO PARKING लिखा है।	no parking
+risk	en	old	Cabin temperature dropped to −11 degrees.	minus eleven
+risk	en	old	The recipe needs 3½ cups of flour.	three and a half
+risk	hi	old	नदी का स्तर २¾ मीटर है।	two and three quarters
+risk	hi	old	खर्च में १४% की कमी हुई।	fourteen percent reduction
+fine	en	plain	The green bicycle is yours.	green bike yours
+fine	en	plain	I cannot collect the parcel today.	cannot today
+fine	en	plain	Wait until I call you back.	wait for callback
+fine	en	plain	Bring two bowls and a blue spoon.	two bowls blue spoon
+fine	hi	plain	मेरी टिकट अभी पक्की नहीं हुई।	ticket unconfirmed
+fine	hi	plain	शाम तक घर पर ही रुकना।	stay home till evening
+fine	hi	plain	मुझे छोटा वाला बैग दे दो।	small bag
+fine	hi	plain	दादी ने चाबी खिड़की पर रखी है।	key at window
+fine	en	decimal	The remaining credit is ₹8.05.	eight rupees five paise
+fine	en	decimal	The board measures 7.05 metres.	seven point zero five metres
+fine	en	decimal	Version 3.07 is installed.	version three point zero seven
+fine	en	decimal	We packed 2.09 kg of rice.	two point zero nine kilograms
+fine	hi	decimal	दूरी 5.04 किलोमीटर है।	five point zero four kilometres
+fine	hi	decimal	खाते में ₹6.08 बचे हैं।	six rupees eight paise
+fine	hi	decimal	मैंने 4.05 लीटर पानी भरा।	four point zero five litres
+fine	hi	decimal	कीमत 3.06 लाख रुपये है।	three point zero six lakh
+fine	en	id	Your queue number is 0036.	queue 0036
+fine	en	id	Send form 0415 by Tuesday.	form 0415
+fine	hi	id	टोकन नंबर 0009 है।	token 0009
+fine	hi	id	कमरे का कोड 0625 है।	code 0625
+fine	en	abbr	Ask the IT team to reset my PIN.	IT PIN
+fine	en	abbr	The ATM near the SBI branch is working.	ATM SBI
+fine	en	abbr	Use UPI to pay the GST bill.	UPI GST
+fine	en	abbr	Send the PDF to HR by noon.	PDF HR
+fine	hi	abbr	रसीद PDF में भेजो।	PDF
+fine	hi	abbr	मेरा PAN अभी आया है।	PAN
+fine	hi	abbr	आज UPI से पैसे भेजना।	UPI
+fine	hi	abbr	यहाँ ATM चालू है।	ATM
+fine	en	syntax	Hall #8 is upstairs.	hall eight
+fine	en	syntax	We expect ~60 guests.	about sixty guests
+fine	en	syntax	Find the blue-green scarf.	blue green
+fine	en	syntax	Call me at 4:25 tomorrow.	four twenty five
+fine	hi	syntax	आज भारत ४-१ से जीता।	score four one
+fine	hi	syntax	फोटो #12 भेजना।	photo twelve
+fine	hi	syntax	वह धीरे-धीरे चल रही थी।	slowly
+fine	hi	syntax	अगली बस 9:35 पर आएगी।	nine thirty five
+fine	en	date	Our show is on 18 August.	August eighteenth
+fine	en	date	The sale begins on 2 May.	May second
+fine	hi	date	बैठक 16 जुलाई को होगी।	July sixteenth
+fine	hi	date	काम 3 नवंबर तक होगा।	November third

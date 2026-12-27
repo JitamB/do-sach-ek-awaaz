@@ -7,7 +7,8 @@ Report for the Beta Testers track, 27 December 2026.
 - Sarvam's latest TTS model often skips or misreads small symbols, and gives no warning. "Your account balance is -₹1,200" is spoken as "Your account balance is one thousand two hundred rupees".
 - So two messages with opposite meanings can come out as the same words. A person listening cannot know that anything is missing.
 - Bulbul v4 Flash, the public voice, does the same. We recorded 25 of the 40 sentences in our list on it, once each, and all 25 went wrong in the same way.
-- Writing the symbol as a word before the voice reads it solves most of this. We compared three ways to do that on 88 new messages. Risky messages read correctly went from 18 of 48 to 45 of 48.
+- Writing the lost part as words before the voice reads it solves most of this. We tested it on three sets of messages the fix had never seen. Correct risky messages went from 18 to 45 of 48, from 6 to 42 of 48, and from 7 to 32 of 40.
+- The new voice can act. Our fix can turn a dropped emoji into the right emotion. On 24 new messages, Sarvam Prism picked the sender's mood 21 times. A plain emoji list managed 12.
 
 ## 1. What breaks
 
@@ -55,7 +56,7 @@ Every sentence and every transcript is in [`data/findings.json`](../data/finding
 
 ### More ways to lose the meaning
 
-We then looked beyond dashes and fractions, at about 350 other messages. These are the finds that held up, each recorded at least three times. They come from everyday typing: styled text, emoji, capital letters and short forms. The fix in this repo does not handle them yet.
+We then looked beyond dashes and fractions, at about 350 other messages. These are the finds that held up, each recorded at least three times. They come from everyday typing: styled text, emoji, capital letters and short forms. Section 5 shows how our fix does on them.
 
 | Written | Spoken | What is lost |
 |---|---|---|
@@ -147,25 +148,85 @@ A script scored every transcript. Then Claude, the AI that wrote the fix, read t
 
 When Prism was needed, its answer took about 0.14 seconds (middle value of 43 messages).
 
-## 5. What we cannot claim
+## 5. Second test: everyday typing
+
+We taught the fix the finds from section 1, locked it, and set the rules again. Then GPT wrote 80 new messages: 48 risky and 32 ordinary, half in Hindi.
+
+| Option | Risky messages read correctly (48) | Ordinary messages still fine (32) | Ordinary messages it broke |
+|---|---|---|---|
+| | script / after review | script / after review | after review |
+| No fix | 7 / 6 | 28 / 32 | 0 |
+| **Plain code rules** | **40 / 42** | **28 / 32** | **0** |
+| 105B rewrite | 31 / 33 | 29 / 30 | 2 |
+| Code + Prism | 38 / 40 | 28 / 32 | 0 |
+
+**Plain code was enough here, and AI added nothing.** Styled letters, arrows and crossed-out text have one clear reading. Prism lost two messages by being unsure about "SAVE" and "HOLD" in capitals. So code now decides capitals of four letters or more by itself, and Prism is kept for what is really unclear.
+
+**The 105B rewrite was the riskiest again.** It changed a curtain's length from 7 feet to 5, and added the word "unsure" to a Diwali greeting. (Our prompt had mentioned 5' as an example, which may have caused the first one.)
+
+**An independent check.** GPT also wrote and ran its own 80 messages on the same locked code, without us.
+
+| | No fix | Our earlier fix | New fix |
+|---|---|---|---|
+| Tricky messages (40) | 7 | 10 | 32 |
+| Ordinary messages (40) | 39 | 40 | 40 |
+
+It also found a bad bug: "Training takes 1000 hours" became "Training takes 10:00 am". We fixed that and the other misses from both tests. The numbers above are from before those repairs, and the repaired version has not been tested on new messages.
+
+## 6. Emotions
+
+The new voice follows stage directions such as `<angry>` or `[LAUGH]`.
+
+**Do the emotions sound different?** We recorded 320 clips: 4 neutral sentences, 2 speakers, 2 languages, 5 takes of each. A script then guessed the emotion from pitch, loudness, length and similar measurements. Pure guessing gets 5 of 40.
+
+| Shout | Whisper | Angry | Sad | Fear | No tag | Happy | Confused |
+|---|---|---|---|---|---|---|---|
+| 37 | 31 | 28 | 21 | 21 | 18 | 12 | 9 |
+
+Happy and confused were hard to tell apart from the rest. The speaker mattered more than the language. People may hear moods these measurements miss.
+
+**What works well**
+
+- **Acting kept the facts.** Numbers, times and "not" came through in all 96 acted clips we transcribed.
+- **Emotion does not leak.** After an angry quote closed with `</angry>`, the next sentence measured as calm again.
+
+**What does not**
+
+- **Unknown tags are read aloud.** `<calm>` is spoken as "less than calm, greater than", with no warning.
+- **Real words in brackets disappear.** "Read the word [happy] aloud" became "Read the word aloud". This happened in 15 of 15 recordings of five sentences.
+
+**Giving the emoji its feeling back.** "कल मत आना 😂" and "कल मत आना 😡" mean different things, but the voice drops the emoji. From measurements, the emoji could be guessed 11 times in 30, about the same as chance. When the voice acted the mood, it was 25 in 30. One member of our team listened and said the moods sound right.
+
+Choosing the mood needs the words, not just the emoji. "मैं पास हो गया 😭" is happy. We tested this on 24 new messages by GPT:
+
+| | Clear messages (12) | Tricky messages, where the emoji misleads (12) |
+|---|---|---|
+| Emoji list | 12 right | 0 right, 12 wrong |
+| Prism | 12 right | 9 right, 2 wrong, 1 unsure |
+
+The tricky ones were chosen to fool a list, so the gap would be smaller in everyday messages. When Prism is unsure, the fix keeps the plain voice. This feature is off unless you turn it on, because the public voice reads the tags aloud.
+
+## 7. What we cannot claim
 
 - **How often this happens in real life.** The messages were invented and chosen because they contain risky symbols.
 - **That people in general understand the repaired messages better.** Only two friends have taken the listening test so far. Software alone judged the comparison in section 4.
 - **That it is safe for medical or bank messages.** It is not tested for that.
 - **That it reliably spots unclear messages.** It caught 3 of 8.
-- **That each transcript is perfect.** Saaras makes mistakes too. For example, it once wrote "Micramed" for "micrograms". This matters most in section 4, where each version was recorded only once.
+- **That listeners recognise the moods.** Only one person has heard them, and they knew which mood to expect.
+- **That each transcript is perfect.** Saaras makes mistakes too. For example, it once wrote "Micramed" for "micrograms". This matters most in sections 4 and 5, where each version was recorded only once.
 
 We did not test Sarvam's pronunciation dictionary. It gives each word one fixed reading, so we expect it to struggle with symbols like the dash, whose meaning changes with the sentence.
 
-## 6. What we suggest to Sarvam
+## 8. What we suggest to Sarvam
 
 1. **Never skip a symbol silently.** If the voice drops a character that carries meaning, say so in the API response. This is the smallest change, and developers could act on it straight away.
 2. **Fix the certain ones first.** A minus before ₹, ½, ¼, ¾, 10⁶, m², µg and "Tue." have one clear reading in nearly every message.
 3. **Use Prism for the unclear ones.** A dash can mean negative, minus, "to", or nothing. Picking from a short list is quick and keeps the rest of the message untouched.
 4. **Check capital letters before release.** The public voice reads most of these notices correctly, so this looks like a step back.
 5. **Read styled letters as ordinary letters**, and give arrows and coloured circles a spoken name.
-6. **Ask when unsure.** Return the unclear symbol to the developer instead of guessing.
+6. **Warn about unknown tags**, and keep a bracketed word when it is part of the sentence.
+7. **Ask when unsure.** Return the unclear symbol to the developer instead of guessing.
 
-## 7. Check it yourself
+## 9. Check it yourself
 
 See "Check it yourself" in the [README](../README.md). The scoring script lists every correction made by hand, with its reason.

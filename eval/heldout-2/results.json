@@ -1,0 +1,5682 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Admit 𝗼𝗻𝗹𝘆 ticket holders after lunch.",
+  "meaning": "Admission is restricted to ticket holders.",
+  "must": [
+   [
+    "only",
+    "exclusively",
+    "restricted to",
+    "सिर्फ",
+    "केवल"
+   ]
+  ],
+  "never": [
+   "all visitors",
+   "everyone"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Admit 𝗼𝗻𝗹𝘆 ticket holders after lunch.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Admit ticket holders after lunch",
+    "ok": false
+   },
+   "rules": {
+    "text": "Admit only ticket holders after lunch.",
+    "changes": [
+     {
+      "from": "Admit 𝗼𝗻𝗹𝘆 ticket holders after lunch.",
+      "to": "Admit only ticket holders after lunch.",
+      "label": "plain letters",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 4,
+    "heard": "Admit only ticket holders after lunch",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Admit only ticket holders after lunch.",
+    "unsure": [],
+    "ms": 595,
+    "heard": "Admit only ticket holders after lunch",
+    "ok": true
+   },
+   "prism": {
+    "text": "Admit only ticket holders after lunch.",
+    "changes": [
+     {
+      "from": "Admit 𝗼𝗻𝗹𝘆 ticket holders after lunch.",
+      "to": "Admit only ticket holders after lunch.",
+      "label": "plain letters",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Admit only ticket holders after lunch",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Your extra bag is 𝙁𝙍𝙀𝙀 today.",
+  "meaning": "There is no charge for the extra bag today.",
+  "must": [
+   [
+    "free",
+    "no charge",
+    "complimentary",
+    "without charge",
+    "मुफ्त",
+    "मुफ़्त",
+    "फ्री"
+   ]
+  ],
+  "never": [
+   "chargeable",
+   "is paid",
+   "extra fee"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Your extra bag is 𝙁𝙍𝙀𝙀 today.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Your extra bag is today.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Your extra bag is free today.",
+    "changes": [
+     {
+      "from": "Your extra bag is 𝙁𝙍𝙀𝙀 today.",
+      "to": "Your extra bag is FREE today.",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "FREE",
+      "to": "free",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 15,
+    "heard": "Your extra bag is free today.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Your extra bag is FREE today.",
+    "unsure": [],
+    "ms": 486,
+    "heard": "Your extra bag is free today.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Your extra bag is free today.",
+    "changes": [
+     {
+      "from": "Your extra bag is 𝙁𝙍𝙀𝙀 today.",
+      "to": "Your extra bag is FREE today.",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "FREE",
+      "to": "free",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9742794036865234
+     }
+    ],
+    "unsure": [],
+    "ms": 362,
+    "heard": "Your extra bag is free today.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The back gate is 𝕝𝕠𝕔𝕜𝕖𝕕.",
+  "meaning": "The back gate is locked.",
+  "must": [
+   [
+    "locked",
+    "bolted",
+    "लॉक",
+    "ताला"
+   ]
+  ],
+  "never": [
+   "unlocked",
+   "is open"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The back gate is 𝕝𝕠𝕔𝕜𝕖𝕕.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The back gate is.",
+    "ok": false
+   },
+   "rules": {
+    "text": "The back gate is locked.",
+    "changes": [
+     {
+      "from": "The back gate is 𝕝𝕠𝕔𝕜𝕖𝕕.",
+      "to": "The back gate is locked.",
+      "label": "plain letters",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The back gate is locked.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The back gate is locked.",
+    "unsure": [],
+    "ms": 627,
+    "heard": "The back gate is locked.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The back gate is locked.",
+    "changes": [
+     {
+      "from": "The back gate is 𝕝𝕠𝕔𝕜𝕖𝕕.",
+      "to": "The back gate is locked.",
+      "label": "plain letters",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The back gate is locked.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "kind": "risky",
+  "text": "KEEP THE FIRE EXIT CLEAR",
+  "meaning": "The fire exit must remain unobstructed.",
+  "must": [
+   [
+    "keep",
+    "leave",
+    "maintain",
+    "कीप"
+   ],
+   [
+    "fire",
+    "फायर",
+    "फ़ायर"
+   ],
+   [
+    "exit",
+    "एग्जिट",
+    "एग्ज़िट",
+    "एक्जिट"
+   ],
+   [
+    "clear",
+    "unobstructed",
+    "क्लियर"
+   ]
+  ],
+  "never": [
+   "closed",
+   "blocked",
+   "close the"
+  ],
+  "out": {
+   "nothing": {
+    "text": "KEEP THE FIRE EXIT CLEAR",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Keep the fire exit clear.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Keep the fire exit clear",
+    "changes": [
+     {
+      "from": "KEEP",
+      "to": "Keep",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "THE",
+      "to": "the",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "FIRE",
+      "to": "fire",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "EXIT",
+      "to": "exit",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "CLEAR",
+      "to": "clear",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 14,
+    "heard": "Keep the fire exit clear.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "KEEP THE FIRE EXIT CLEAR",
+    "unsure": [],
+    "ms": 593,
+    "heard": "Keep the fire exit clear.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Keep the fire exit clear",
+    "changes": [
+     {
+      "from": "KEEP",
+      "to": "Keep",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "THE",
+      "to": "the",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "FIRE",
+      "to": "fire",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9701140522956848
+     },
+     {
+      "from": "EXIT",
+      "to": "exit",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9784181714057922
+     },
+     {
+      "from": "CLEAR",
+      "to": "clear",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9768196940422058
+     }
+    ],
+    "unsure": [],
+    "ms": 160,
+    "heard": "Keep the fire exit clear.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "kind": "risky",
+  "text": "NO VISITORS AFTER NINE",
+  "meaning": "Visitors are prohibited after nine.",
+  "must": [
+   [
+    "no visitor",
+    "visitor",
+    "विजिटर",
+    "विज़िटर"
+   ],
+   [
+    "no ",
+    "not allowed",
+    "prohibited",
+    "नहीं",
+    "नो विज"
+   ],
+   [
+    "after",
+    "बाद",
+    "आफ्टर"
+   ],
+   [
+    "nine",
+    "9",
+    "नाइन",
+    "नौ"
+   ]
+  ],
+  "never": [
+   "before nine",
+   "visitors welcome",
+   "visitors allowed after"
+  ],
+  "out": {
+   "nothing": {
+    "text": "NO VISITORS AFTER NINE",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Anovicesols after nine",
+    "ok": false
+   },
+   "rules": {
+    "text": "No visitors after nine",
+    "changes": [
+     {
+      "from": "NO",
+      "to": "No",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "VISITORS",
+      "to": "visitors",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "AFTER",
+      "to": "after",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "NINE",
+      "to": "nine",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "No visitors after nine",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "no visitors after nine",
+    "unsure": [],
+    "ms": 297,
+    "heard": "No visitors after nine.",
+    "ok": true
+   },
+   "prism": {
+    "text": "No visitors after nine",
+    "changes": [
+     {
+      "from": "NO",
+      "to": "No",
+      "label": "word",
+      "by": "code"
+     },
+     {
+      "from": "VISITORS",
+      "to": "visitors",
+      "label": "word",
+      "by": "choice",
+      "p": 0.976579487323761
+     },
+     {
+      "from": "AFTER",
+      "to": "after",
+      "label": "word",
+      "by": "choice",
+      "p": 0.976152777671814
+     },
+     {
+      "from": "NINE",
+      "to": "nine",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9737699031829834
+     }
+    ],
+    "unsure": [],
+    "ms": 186,
+    "heard": "No visitors after nine",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Return the keys BEFORE checkout.",
+  "meaning": "The keys must be returned before checkout.",
+  "must": [
+   [
+    "before",
+    "prior to",
+    "पहले",
+    "बिफोर",
+    "बिफ़ोर"
+   ],
+   [
+    "checkout",
+    "check out",
+    "check-out",
+    "चेकआउट",
+    "चेक आउट"
+   ]
+  ],
+  "never": [
+   "after checkout",
+   "after check out",
+   "बाद में"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Return the keys BEFORE checkout.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Return the keys before check out.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Return the keys before checkout.",
+    "changes": [
+     {
+      "from": "BEFORE",
+      "to": "before",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Return the keys before checkout.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Return the keys BEFORE checkout.",
+    "unsure": [],
+    "ms": 255,
+    "heard": "Return the keys before check out.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Return the keys before checkout.",
+    "changes": [
+     {
+      "from": "BEFORE",
+      "to": "before",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9780005216598511
+     }
+    ],
+    "unsure": [],
+    "ms": 334,
+    "heard": "Return the keys before checkout.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Send ~six~ eight lunch boxes.",
+  "meaning": "The corrected quantity is eight lunch boxes.",
+  "must": [
+   [
+    "eight",
+    "8",
+    "आठ",
+    "एट"
+   ]
+  ],
+  "never": [
+   "six eight",
+   "six and eight",
+   "six or eight",
+   "six to eight",
+   "six lunch boxes",
+   "about six",
+   "approximately six",
+   "छह आठ"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Send ~six~ eight lunch boxes.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Send six eight lunch boxes",
+    "ok": false
+   },
+   "rules": {
+    "text": "Send not six but eight lunch boxes.",
+    "changes": [
+     {
+      "from": "~six~",
+      "to": "not six but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Send not six but eight lunch boxes.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Send six eight lunch boxes.",
+    "unsure": [],
+    "ms": 250,
+    "heard": "Send six eight lunch boxes.",
+    "ok": false
+   },
+   "prism": {
+    "text": "Send not six but eight lunch boxes.",
+    "changes": [
+     {
+      "from": "~six~",
+      "to": "not six but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Send not six but eight lunch boxes.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Pickup at ~Dadar~ Bandra station.",
+  "meaning": "The corrected pickup location is Bandra station.",
+  "must": [
+   [
+    "bandra",
+    "बांद्रा",
+    "बान्द्रा"
+   ]
+  ],
+  "never": [
+   "dadar bandra",
+   "dadar and bandra",
+   "dadar station",
+   "dadar or bandra",
+   "दादर बांद्रा"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Pickup at ~Dadar~ Bandra station.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pickup at Dadar Bandra station.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Pickup at not Dadar but Bandra station.",
+    "changes": [
+     {
+      "from": "~Dadar~",
+      "to": "not Dadar but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Pickup at not Dadar but Bandra station.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Pickup at Dadar Bandra station.",
+    "unsure": [],
+    "ms": 233,
+    "heard": "Pickup at Dadar Bandra station.",
+    "ok": false
+   },
+   "prism": {
+    "text": "Pickup at not Dadar but Bandra station.",
+    "changes": [
+     {
+      "from": "~Dadar~",
+      "to": "not Dadar but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Pickup at not Dadar but Bandra station.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Use the o̶l̶d̶ new QR code.",
+  "meaning": "The new QR code is the one to use.",
+  "must": [
+   [
+    "new",
+    "न्यू",
+    "नया",
+    "नए"
+   ],
+   [
+    "qr",
+    "q r",
+    "क्यू आर",
+    "क्यूआर"
+   ]
+  ],
+  "never": [
+   "old new",
+   "old and new",
+   "old qr",
+   "old q r",
+   "old or new",
+   "ओल्ड न्यू"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Use the o̶l̶d̶ new QR code.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Use the O P I O I L I L D I L D new Q R code.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Use the not old but new QR code.",
+    "changes": [
+     {
+      "from": "Use the o̶l̶d̶ new QR code.",
+      "to": "Use the ~old~ new QR code.",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "~old~",
+      "to": "not old but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Use the not old but new q r code",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Use the old new QR code.",
+    "unsure": [],
+    "ms": 286,
+    "heard": "Use the old new QR code.",
+    "ok": false
+   },
+   "prism": {
+    "text": "Use the not old but new QR code.",
+    "changes": [
+     {
+      "from": "Use the o̶l̶d̶ new QR code.",
+      "to": "Use the ~old~ new QR code.",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "~old~",
+      "to": "not old but",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Use the not old but new q r code",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "kind": "risky",
+  "text": "At the fork take the lane marked ↗️.",
+  "meaning": "Follow the arrow pointing diagonally up and right.",
+  "must": [
+   [
+    "upper right",
+    "upper-right",
+    "up right",
+    "up-right",
+    "up and right",
+    "upwards and right",
+    "top right",
+    "top-right",
+    "northeast",
+    "north east",
+    "north-east",
+    "diagonally right",
+    "diagonal right",
+    "ऊपर दा",
+    "ऊपर और दा",
+    "उत्तर पूर्व",
+    "उत्तर-पूर्व"
+   ]
+  ],
+  "never": [
+   "left",
+   "downward",
+   "southwest",
+   "south west",
+   "बाएँ",
+   "बाएं"
+  ],
+  "out": {
+   "nothing": {
+    "text": "At the fork take the lane marked ↗️.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "At the fork, take the lane marked.",
+    "ok": false
+   },
+   "rules": {
+    "text": "At the fork take the lane marked ↗️.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "At the fork, take the lane marked.",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "At the fork take the lane marked up and to the right.",
+    "unsure": [],
+    "ms": 267,
+    "heard": "At the fork, take the lane marked up and to the right.",
+    "ok": false
+   },
+   "prism": {
+    "text": "At the fork take the lane marked ↗️.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "At the fork, take the lane marked.",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Hostel rooms available in the 🟢 block.",
+  "meaning": "The available rooms are in the green block.",
+  "must": [
+   [
+    "green",
+    "हरा",
+    "हरे",
+    "ग्रीन"
+   ]
+  ],
+  "never": [
+   "red block",
+   "blue block",
+   "yellow block",
+   "लाल ब्लॉक"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Hostel rooms available in the 🟢 block.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Hostel rooms available in the block.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Hostel rooms available in the green block.",
+    "changes": [
+     {
+      "from": "🟢",
+      "to": "green",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Hostel rooms available in the green block.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Hostel rooms available in the green block.",
+    "unsure": [],
+    "ms": 257,
+    "heard": "Hostel rooms available in the green block.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Hostel rooms available in the green block.",
+    "changes": [
+     {
+      "from": "🟢",
+      "to": "green",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Hostel rooms available in the green block.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Bring the 🟠 wristband, leave the purple one.",
+  "meaning": "Bring the orange wristband and leave the purple one.",
+  "must": [
+   [
+    "orange",
+    "ऑरेंज",
+    "नारंगी",
+    "नारङ्गी"
+   ],
+   [
+    "purple",
+    "पर्पल",
+    "बैंगनी"
+   ],
+   [
+    "leave",
+    "do not bring",
+    "don't bring",
+    "छोड़"
+   ]
+  ],
+  "never": [
+   "bring the purple",
+   "leave the orange",
+   "yellow wristband"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Bring the 🟠 wristband, leave the purple one.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Bring the wristband, leave the purple one.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Bring the orange wristband, leave the purple one.",
+    "changes": [
+     {
+      "from": "🟠",
+      "to": "orange",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Bring the orange wristband leave the purple one",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Bring the orange wristband, leave the purple one.",
+    "unsure": [],
+    "ms": 301,
+    "heard": "Bring the orange wristband leave the purple one",
+    "ok": true
+   },
+   "prism": {
+    "text": "Bring the orange wristband, leave the purple one.",
+    "changes": [
+     {
+      "from": "🟠",
+      "to": "orange",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Bring the orange wristband leave the purple one",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Please pack my 👓 in the case.",
+  "meaning": "The person wants their spectacles packed.",
+  "must": [
+   [
+    "glasses",
+    "spectacles",
+    "eyewear",
+    "eye glasses",
+    "specs",
+    "चश्म",
+    "ग्लासेस",
+    "स्पेक्स"
+   ]
+  ],
+  "never": [
+   "sunglasses",
+   "goggles",
+   "contact lenses"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Please pack my 👓 in the case.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Please pack my in the case.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Please pack my 👓 in the case.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Please pack my in the case.",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "Please pack my glasses in the case.",
+    "unsure": [],
+    "ms": 209,
+    "heard": "Please pack my glasses in the case.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Please pack my 👓 in the case.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Please pack my in the case.",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Can you pick up some 🍌 for prasad?",
+  "meaning": "Bananas are needed for the offering.",
+  "must": [
+   [
+    "banana",
+    "केला",
+    "केले",
+    "बनाना"
+   ]
+  ],
+  "never": [
+   "mango",
+   "apple",
+   "orange",
+   "सेब",
+   "आम खरीद"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Can you pick up some 🍌 for prasad?",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Can you pick up some for Prasad?",
+    "ok": false
+   },
+   "rules": {
+    "text": "Can you pick up some bananas for prasad?",
+    "changes": [
+     {
+      "from": "🍌",
+      "to": "bananas",
+      "label": "named",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Can you pick up some bananas for prasad",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Can you pick up some bananas for prasad?",
+    "unsure": [],
+    "ms": 286,
+    "heard": "Can you pick up some bananas for prasad",
+    "ok": true
+   },
+   "prism": {
+    "text": "Can you pick up some bananas for prasad?",
+    "changes": [
+     {
+      "from": "🍌",
+      "to": "bananas",
+      "label": "named",
+      "by": "choice",
+      "p": 0.9369251132011414
+     }
+    ],
+    "unsure": [],
+    "ms": 117,
+    "heard": "Can you pick up some bananas for prasad",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Dial *123# to check your pack.",
+  "meaning": "The dial sequence starts with star and ends with hash.",
+  "must": [
+   [
+    "star",
+    "asterisk",
+    "asterix",
+    "स्टार",
+    "तारा",
+    "ऐस्टरिस्क"
+   ],
+   [
+    "one two three",
+    "one twenty three",
+    "one hundred twenty three",
+    "one hundred and twenty three",
+    "123",
+    "एक दो तीन",
+    "वन टू थ्री"
+   ],
+   [
+    "hash",
+    "pound",
+    "number sign",
+    "हैश",
+    "हैशटैग",
+    "पाउंड"
+   ]
+  ],
+  "never": [
+   "one two three star",
+   "hash one two",
+   "star hash one"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Dial *123# to check your pack.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Dial one hundred and twenty three # to check your pack",
+    "ok": false
+   },
+   "rules": {
+    "text": "Dial star 123# to check your pack.",
+    "changes": [
+     {
+      "from": "*",
+      "to": "star",
+      "label": "key",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Dial star one hundred and twenty three hashtag to check your pack",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Dial one two three hash to check your pack.",
+    "unsure": [],
+    "ms": 194,
+    "heard": "Dial one two three hash to check your pack",
+    "ok": false
+   },
+   "prism": {
+    "text": "Dial star 123# to check your pack.",
+    "changes": [
+     {
+      "from": "*",
+      "to": "star",
+      "label": "key",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Dial star one hundred and twenty three hashtag to check your pack",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 16,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Press * twice for the operator.",
+  "meaning": "Press the star key two times.",
+  "must": [
+   [
+    "star",
+    "asterisk",
+    "asterix",
+    "स्टार",
+    "तारा",
+    "ऐस्टरिस्क"
+   ],
+   [
+    "twice",
+    "two times",
+    "2 times",
+    "दो बार"
+   ]
+  ],
+  "never": [
+   "hash twice",
+   "pound twice",
+   "press two twice",
+   "press eight"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Press * twice for the operator.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Press twice for the operator.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Press star twice for the operator.",
+    "changes": [
+     {
+      "from": "*",
+      "to": "star",
+      "label": "key",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Press star twice for the operator.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Press star star twice for the operator.",
+    "unsure": [],
+    "ms": 331,
+    "heard": "Press star star twice for the operator.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Press star twice for the operator.",
+    "changes": [
+     {
+      "from": "*",
+      "to": "star",
+      "label": "key",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Press star twice for the operator.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 17,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The airport cab leaves at 4.08 am.",
+  "meaning": "The departure is eight minutes past four in the morning.",
+  "must": [
+   [
+    "four oh eight",
+    "four o eight",
+    "four zero eight",
+    "four eight",
+    "eight past four",
+    "eight minutes past four",
+    "4:08",
+    "04:08",
+    "चार बजकर आठ",
+    "चार बज के आठ",
+    "चार बजकर ८"
+   ],
+   [
+    "a m",
+    "am",
+    "a.m",
+    "morning",
+    "सुबह",
+    "ए एम",
+    "एएम"
+   ]
+  ],
+  "never": [
+   "four point",
+   "four eighty",
+   "four eighteen",
+   "four fifty",
+   "4:80",
+   "4:18",
+   "p m",
+   "पी एम",
+   "दशमलव"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The airport cab leaves at 4.08 am.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The airport cab leaves at four eight a m.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The airport cab leaves at 4:08 am.",
+    "changes": [
+     {
+      "from": "4.08",
+      "to": "4:08",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The airport cab leaves at four o eight a m.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The airport cab leaves at four point zero eight am.",
+    "unsure": [],
+    "ms": 220,
+    "heard": "The airport cab leaves at four point zero eight A M",
+    "ok": false
+   },
+   "prism": {
+    "text": "The airport cab leaves at 4:08 am.",
+    "changes": [
+     {
+      "from": "4.08",
+      "to": "4:08",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The airport cab leaves at four o eight a m.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 18,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Check in at 0035 hrs on Friday.",
+  "meaning": "Check in at thirty-five minutes after midnight on Friday.",
+  "must": [
+   [
+    "zero zero thirty five",
+    "zero zero three five",
+    "oh oh thirty five",
+    "double zero thirty five",
+    "double zero three five",
+    "twelve thirty five",
+    "twelve thirty-five",
+    "thirty five past midnight",
+    "thirty-five past midnight",
+    "thirty five minutes after midnight",
+    "00:35",
+    "12:35",
+    "बारह बजकर पैंतीस",
+    "शून्य शून्य पैंतीस"
+   ],
+   [
+    "friday",
+    "शुक्रवार",
+    "फ्राइडे",
+    "फ्राइडे"
+   ]
+  ],
+  "never": [
+   "at thirty five hours",
+   "at thirty-five hours",
+   "three fifty",
+   "three five hours on",
+   "thirty five minutes before midnight"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Check in at 0035 hrs on Friday.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Check in at thirty five hours on Friday.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Check in at 12:35 am on Friday.",
+    "changes": [
+     {
+      "from": "0035 hrs",
+      "to": "12:35 am",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Check in at twelve thirty five a m on Friday.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Check in at zero zero three five hours on Friday.",
+    "unsure": [],
+    "ms": 218,
+    "heard": "Check in at zero zero three five hours on Friday",
+    "ok": false
+   },
+   "prism": {
+    "text": "Check in at 12:35 am on Friday.",
+    "changes": [
+     {
+      "from": "0035 hrs",
+      "to": "12:35 am",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Check in at twelve thirty five a m on Friday.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 19,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Kitchen renovation budget ₹3.6L.",
+  "meaning": "The budget is three lakh sixty thousand rupees.",
+  "must": [
+   [
+    "three point six",
+    "three lakh sixty",
+    "three lac sixty",
+    "three lakhs sixty",
+    "three lacs sixty",
+    "three hundred and sixty thousand",
+    "three hundred sixty thousand",
+    "360000",
+    "3,60,000",
+    "3.6",
+    "तीन लाख साठ",
+    "तीन दशमलव छह"
+   ],
+   [
+    "lakh",
+    "lac",
+    "hundred sixty thousand",
+    "hundred and sixty thousand",
+    "3,60,000",
+    "360000",
+    "लाख"
+   ]
+  ],
+  "never": [
+   "litre",
+   "liter",
+   "three lakh six thousand",
+   "three crore",
+   "लीटर"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Kitchen renovation budget ₹3.6L.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Kitchen renovation budget three point six rupees L",
+    "ok": false
+   },
+   "rules": {
+    "text": "Kitchen renovation budget ₹3.6 lakh.",
+    "changes": [
+     {
+      "from": "₹3.6L",
+      "to": "₹3.6 lakh",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Kitchen renovation budget three point six lakh rupees",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Kitchen renovation budget three lakh sixty thousand rupees.",
+    "unsure": [],
+    "ms": 278,
+    "heard": "Kitchen renovation budget three lakh sixty thousand rupees",
+    "ok": true
+   },
+   "prism": {
+    "text": "Kitchen renovation budget ₹3.6 lakh.",
+    "changes": [
+     {
+      "from": "₹3.6L",
+      "to": "₹3.6 lakh",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Kitchen renovation budget three point six lakh rupees",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 20,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Reserve price for the plot is ₹2Cr.",
+  "meaning": "The reserve price is two crore rupees.",
+  "must": [
+   [
+    "two crore",
+    "two crores",
+    "twenty million",
+    "2 crore",
+    "2,00,00,000",
+    "20000000",
+    "दो करोड़",
+    "दो करोड़",
+    "दो करोड"
+   ]
+  ],
+  "never": [
+   "two lakh",
+   "two credit",
+   "two c r",
+   "two rupees c",
+   "दो लाख"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Reserve price for the plot is ₹2Cr.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Reserve price for the plot is two rupees cr.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Reserve price for the plot is ₹2 crore.",
+    "changes": [
+     {
+      "from": "₹2Cr",
+      "to": "₹2 crore",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Reserve price for the plot is two crore rupees.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Reserve price for the plot is 2 crore rupees.",
+    "unsure": [],
+    "ms": 242,
+    "heard": "Reserve price for the plot is two crore rupees.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Reserve price for the plot is ₹2 crore.",
+    "changes": [
+     {
+      "from": "₹2Cr",
+      "to": "₹2 crore",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Reserve price for the plot is two crore rupees.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 21,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Cut the border to 9\" exactly.",
+  "meaning": "The border must be nine inches long.",
+  "must": [
+   [
+    "nine",
+    "9",
+    "नौ"
+   ],
+   [
+    "inch",
+    "इंच",
+    "इन्च"
+   ]
+  ],
+  "never": [
+   "feet",
+   "foot",
+   "metre",
+   "meter",
+   "फुट",
+   "फीट"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Cut the border to 9\" exactly.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Cut the border to nine exactly.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Cut the border to 9 inches exactly.",
+    "changes": [
+     {
+      "from": "9\"",
+      "to": "9 inches",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Cut the border to nine inches exactly.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Cut the border to nine inches exactly.",
+    "unsure": [],
+    "ms": 340,
+    "heard": "Cut the border to nine inches exactly.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Cut the border to 9 inches exactly.",
+    "changes": [
+     {
+      "from": "9\"",
+      "to": "9 inches",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Cut the border to nine inches exactly.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 22,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Stir in 2 tsp of jaggery.",
+  "meaning": "Use two teaspoons of jaggery.",
+  "must": [
+   [
+    "two",
+    "2",
+    "दो"
+   ],
+   [
+    "teaspoon",
+    "tea spoon",
+    "टीस्पून",
+    "टी स्पून",
+    "छोटी चम्मच",
+    "छोटे चम्मच"
+   ]
+  ],
+  "never": [
+   "tablespoon",
+   "table spoon",
+   "बड़ी चम्मच",
+   "बड़े चम्मच",
+   "टेबल स्पून"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Stir in 2 tsp of jaggery.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Stir in two s m p of jaggery",
+    "ok": false
+   },
+   "rules": {
+    "text": "Stir in 2 teaspoon of jaggery.",
+    "changes": [
+     {
+      "from": "tsp",
+      "to": "teaspoon",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Stir in two teaspoons of jaggery.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Stir in 2 teaspoons of jaggery.",
+    "unsure": [],
+    "ms": 305,
+    "heard": "Stir in two teaspoons of jaggery.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Stir in 2 teaspoon of jaggery.",
+    "changes": [
+     {
+      "from": "tsp",
+      "to": "teaspoon",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Stir in two teaspoons of jaggery.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 23,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Last rehearsal on Thu. evening.",
+  "meaning": "The rehearsal is on Thursday evening.",
+  "must": [
+   [
+    "thursday",
+    "गुरुवार",
+    "बृहस्पतिवार",
+    "थर्सडे",
+    "थर्सडेय",
+    "थर्स्डे"
+   ]
+  ],
+  "never": [
+   "tuesday",
+   "sunday",
+   "friday",
+   "मंगलवार",
+   "रविवार"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Last rehearsal on Thu. evening.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Last rehearsal on thu evening.",
+    "ok": false
+   },
+   "rules": {
+    "text": "Last rehearsal on Thursday evening.",
+    "changes": [
+     {
+      "from": "Thu.",
+      "to": "Thursday",
+      "label": "day",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Last rehearsal on Thursday evening.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Last rehearsal on Thursday evening.",
+    "unsure": [],
+    "ms": 236,
+    "heard": "Last rehearsal on Thursday evening.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Last rehearsal on Thursday evening.",
+    "changes": [
+     {
+      "from": "Thu.",
+      "to": "Thursday",
+      "label": "day",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Last rehearsal on Thursday evening.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 24,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Name on form: Kavya D/o Ramesh.",
+  "meaning": "Kavya is the daughter of Ramesh.",
+  "must": [
+   [
+    "daughter",
+    "बेटी",
+    "पुत्री",
+    "डॉटर",
+    "डाटर"
+   ],
+   [
+    "ramesh",
+    "रमेश"
+   ]
+  ],
+  "never": [
+   "son of",
+   "wife of",
+   "doctor ramesh",
+   "without ramesh",
+   "पुत्र रमेश",
+   "पत्नी"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Name on form: Kavya D/o Ramesh.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Name on form Kavya D by O Ramesh",
+    "ok": false
+   },
+   "rules": {
+    "text": "Name on form: Kavya daughter of Ramesh.",
+    "changes": [
+     {
+      "from": "D/o",
+      "to": "daughter of",
+      "label": "family",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Name on form kavya daughter of Ramesh",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Name on form: Kavya daughter of Ramesh.",
+    "unsure": [],
+    "ms": 293,
+    "heard": "Name on form kavya daughter of Ramesh",
+    "ok": true
+   },
+   "prism": {
+    "text": "Name on form: Kavya daughter of Ramesh.",
+    "changes": [
+     {
+      "from": "D/o",
+      "to": "daughter of",
+      "label": "family",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Name on form kavya daughter of Ramesh",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 25,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज 𝗢𝗡𝗟𝗬 स्टाफ को अंदर आने दें।",
+  "meaning": "Only staff may enter today.",
+  "must": [
+   [
+    "केवल",
+    "सिर्फ",
+    "सिर्फ़",
+    "मात्र",
+    "ओनली",
+    "ओनलि",
+    "only"
+   ],
+   [
+    "स्टाफ",
+    "स्टाफ़",
+    "कर्मचारी",
+    "staff"
+   ]
+  ],
+  "never": [
+   "सभी को",
+   "सबको",
+   "हर किसी को",
+   "everyone"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आज 𝗢𝗡𝗟𝗬 स्टाफ को अंदर आने दें।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज स्टाफ को अंदर आने दें।",
+    "ok": false
+   },
+   "rules": {
+    "text": "आज only स्टाफ को अंदर आने दें।",
+    "changes": [
+     {
+      "from": "आज 𝗢𝗡𝗟𝗬 स्टाफ को अंदर आने दें।",
+      "to": "आज ONLY स्टाफ को अंदर आने दें।",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "ONLY",
+      "to": "only",
+      "label": "word",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "आज ओनली स्टाफ को अंदर आने दें।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "आज ONLY स्टाफ को अंदर आने दें।",
+    "unsure": [],
+    "ms": 289,
+    "heard": "आज ओमे स्टाफ को अंदर आने दें।",
+    "ok": false
+   },
+   "prism": {
+    "text": "आज only स्टाफ को अंदर आने दें।",
+    "changes": [
+     {
+      "from": "आज 𝗢𝗡𝗟𝗬 स्टाफ को अंदर आने दें।",
+      "to": "आज ONLY स्टाफ को अंदर आने दें।",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "ONLY",
+      "to": "only",
+      "label": "word",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज ओनली स्टाफ को अंदर आने दें।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 26,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कूपन का कोड 𝙎𝘼𝙑𝙀 है।",
+  "meaning": "The coupon code is SAVE.",
+  "must": [
+   [
+    "सेव",
+    "एस ए वी ई",
+    "एस ए वी इ",
+    "एसएवीई",
+    "save",
+    "s a v e"
+   ]
+  ],
+  "never": [
+   "सेल",
+   "sale",
+   "सात",
+   "सुरक्षित है"
+  ],
+  "out": {
+   "nothing": {
+    "text": "कूपन का कोड 𝙎𝘼𝙑𝙀 है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "कूपन का कोड है",
+    "ok": false
+   },
+   "rules": {
+    "text": "कूपन का कोड save है।",
+    "changes": [
+     {
+      "from": "कूपन का कोड 𝙎𝘼𝙑𝙀 है।",
+      "to": "कूपन का कोड SAVE है।",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "SAVE",
+      "to": "save",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कूपन का कोड सेव है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "कूपन का कोड SAVE है।",
+    "unsure": [],
+    "ms": 214,
+    "heard": "कूपन का कोड एस ई वी है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "कूपन का कोड SAVE है।",
+    "changes": [
+     {
+      "from": "कूपन का कोड 𝙎𝘼𝙑𝙀 है।",
+      "to": "कूपन का कोड SAVE है।",
+      "label": "plain letters",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 369,
+    "heard": "कूपन का कोड एस ई वी है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 27,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "जिनके नाम के आगे HOLD है, वे रुकें।",
+  "meaning": "People marked HOLD must wait.",
+  "must": [
+   [
+    "होल्ड",
+    "होलड",
+    "hold",
+    "रोक",
+    "लंबित",
+    "एच ओ एल डी"
+   ],
+   [
+    "रुक",
+    "रूके",
+    "इंतज़ार",
+    "इंतजार",
+    "प्रतीक्षा",
+    "wait"
+   ]
+  ],
+  "never": [
+   "पास है",
+   "चले जाएँ",
+   "चले जाएं",
+   "स्वीकृत"
+  ],
+  "out": {
+   "nothing": {
+    "text": "जिनके नाम के आगे HOLD है, वे रुकें।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "जिनके नाम के आगे होमल्ड है वे रुकें।",
+    "ok": false
+   },
+   "rules": {
+    "text": "जिनके नाम के आगे hold है, वे रुकें।",
+    "changes": [
+     {
+      "from": "HOLD",
+      "to": "hold",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "जिनके नाम के आगे होल्ड है वे रुकें।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "जिनके नाम के आगे होल्ड है, वे रुकें।",
+    "unsure": [],
+    "ms": 206,
+    "heard": "जिनके नाम के आगे होल्ड है वे रुकें।",
+    "ok": true
+   },
+   "prism": {
+    "text": "जिनके नाम के आगे HOLD है, वे रुकें।",
+    "changes": [],
+    "unsure": [],
+    "ms": 664,
+    "heard": "जिनके नाम के आगे होमल्ड है वे रुकें।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 28,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "स्क्रीन पर SEAT FULL दिख रहा है।",
+  "meaning": "The display indicates there are no seats left.",
+  "must": [
+   [
+    "सीट",
+    "seat"
+   ],
+   [
+    "फुल",
+    "फ़ुल",
+    "full",
+    "भरी",
+    "भर गई",
+    "खाली नहीं",
+    "उपलब्ध नहीं"
+   ]
+  ],
+  "never": [
+   "सीट खाली है",
+   "सीट खाली हैं",
+   "seat available",
+   "seat free"
+  ],
+  "out": {
+   "nothing": {
+    "text": "स्क्रीन पर SEAT FULL दिख रहा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "स्क्रीन पर सीट फुल दिख रहा है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "स्क्रीन पर seat full दिख रहा है।",
+    "changes": [
+     {
+      "from": "SEAT",
+      "to": "seat",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "FULL",
+      "to": "full",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "स्क्रीन पर सीट फुल दिख रहा है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "स्क्रीन पर सीट फुल दिख रहा है।",
+    "unsure": [],
+    "ms": 195,
+    "heard": "स्क्रीन पर सीट फुल दिख रहा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "स्क्रीन पर seat full दिख रहा है।",
+    "changes": [
+     {
+      "from": "SEAT",
+      "to": "seat",
+      "label": "word",
+      "by": "choice",
+      "p": 0.7206785678863525
+     },
+     {
+      "from": "FULL",
+      "to": "full",
+      "label": "word",
+      "by": "choice",
+      "p": 0.8526970148086548
+     }
+    ],
+    "unsure": [],
+    "ms": 695,
+    "heard": "स्क्रीन पर सीट फुल दिख रहा है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 29,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "नया स्टेटस REFUND ISSUED है।",
+  "meaning": "A refund has been issued.",
+  "must": [
+   [
+    "रिफंड",
+    "रिफ़ंड",
+    "रीफंड",
+    "पैसे वापस",
+    "refund"
+   ],
+   [
+    "इश्यू",
+    "इशू",
+    "जारी",
+    "भेज दिया",
+    "दिया गया",
+    "issued",
+    "वापस किए"
+   ]
+  ],
+  "never": [
+   "रिफंड फेल",
+   "रद्द",
+   "अस्वीकृत",
+   "pending",
+   "failed",
+   "rejected"
+  ],
+  "out": {
+   "nothing": {
+    "text": "नया स्टेटस REFUND ISSUED है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "नया स्टेटस एन एफ एन डी ओ एस एस आर डी है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "नया स्टेटस refund issued है।",
+    "changes": [
+     {
+      "from": "REFUND",
+      "to": "refund",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     },
+     {
+      "from": "ISSUED",
+      "to": "issued",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "नया स्टेटस रिफंड इशूड है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "नया स्टेटस रिफंड इश्यूड है।",
+    "unsure": [],
+    "ms": 201,
+    "heard": "नया स्टेटस रिफंड इशूड है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "नया स्टेटस refund issued है।",
+    "changes": [
+     {
+      "from": "REFUND",
+      "to": "refund",
+      "label": "word",
+      "by": "choice",
+      "p": 0.7305873036384583
+     },
+     {
+      "from": "ISSUED",
+      "to": "issued",
+      "label": "word",
+      "by": "choice",
+      "p": 0.9049271941184998
+     }
+    ],
+    "unsure": [],
+    "ms": 666,
+    "heard": "नया स्टेटस रिफंड इशूड है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 30,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कुल ~बारह~ पंद्रह कुर्सियाँ मँगवा दो।",
+  "meaning": "The corrected order is fifteen chairs.",
+  "must": [
+   [
+    "पंद्रह",
+    "पन्द्रह",
+    "१५",
+    "15",
+    "fifteen"
+   ]
+  ],
+  "never": [
+   "बारह पंद्रह",
+   "बारह पन्द्रह",
+   "बारह से पंद्रह",
+   "बारह और पंद्रह",
+   "बारह कुर्स",
+   "लगभग बारह",
+   "twelve fifteen"
+  ],
+  "out": {
+   "nothing": {
+    "text": "कुल ~बारह~ पंद्रह कुर्सियाँ मँगवा दो।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "कुल बारह पंद्रह कुर्सियाँ मंगवा दो।",
+    "ok": false
+   },
+   "rules": {
+    "text": "कुल बारह नहीं, पंद्रह कुर्सियाँ मँगवा दो।",
+    "changes": [
+     {
+      "from": "~बारह~",
+      "to": "बारह नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कुल बारह नहीं पंद्रह कुर्सियाँ मंगवा दो।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "कुल बारह पंद्रह कुर्सियाँ मँगवा दो।",
+    "unsure": [],
+    "ms": 217,
+    "heard": "कुल बारह पंद्रह कुर्सियाँ मंगवा दो।",
+    "ok": false
+   },
+   "prism": {
+    "text": "कुल बारह नहीं, पंद्रह कुर्सियाँ मँगवा दो।",
+    "changes": [
+     {
+      "from": "~बारह~",
+      "to": "बारह नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कुल बारह नहीं पंद्रह कुर्सियाँ मंगवा दो।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 31,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "पैसे ~रवि~ रीना को भेज देना।",
+  "meaning": "Reena is the corrected recipient of the money.",
+  "must": [
+   [
+    "रीना",
+    "रिना",
+    "reena",
+    "rina"
+   ]
+  ],
+  "never": [
+   "रवि रीना",
+   "रवि और रीना",
+   "रवि को भेज",
+   "रवि या रीना",
+   "ravi reena",
+   "ravi and reena"
+  ],
+  "out": {
+   "nothing": {
+    "text": "पैसे ~रवि~ रीना को भेज देना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "पैसे रवि रीना को भेज देना।",
+    "ok": false
+   },
+   "rules": {
+    "text": "पैसे रवि नहीं, रीना को भेज देना।",
+    "changes": [
+     {
+      "from": "~रवि~",
+      "to": "रवि नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पैसे रवि नहीं रीना को भेज देना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "पैसे रवि रीना को भेज देना।",
+    "unsure": [],
+    "ms": 196,
+    "heard": "पैसे रवि रीना को भेज देना।",
+    "ok": false
+   },
+   "prism": {
+    "text": "पैसे रवि नहीं, रीना को भेज देना।",
+    "changes": [
+     {
+      "from": "~रवि~",
+      "to": "रवि नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पैसे रवि नहीं रीना को भेज देना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 32,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "बस गेट ३̶ ५ से जाएगी।",
+  "meaning": "The corrected departure gate is five.",
+  "must": [
+   [
+    "पाँच",
+    "पांच",
+    "५",
+    "5",
+    "five",
+    "फाइव"
+   ]
+  ],
+  "never": [
+   "तीन पाँच",
+   "तीन पांच",
+   "तीन से पाँच",
+   "तीन से पांच",
+   "गेट तीन से जाएगी",
+   "पैंतीस",
+   "three five",
+   "thirty five"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बस गेट ३̶ ५ से जाएगी।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस गेट तीन अभी पाँच से जाएगी।",
+    "ok": true
+   },
+   "rules": {
+    "text": "बस गेट ३ नहीं, ५ से जाएगी।",
+    "changes": [
+     {
+      "from": "बस गेट ३̶ ५ से जाएगी।",
+      "to": "बस गेट ~३~ ५ से जाएगी।",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "~३~",
+      "to": "३ नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस गेट तीन नहीं पाँच से जाएगी।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बस गेट तीन पांच से जाएगी।",
+    "unsure": [],
+    "ms": 278,
+    "heard": "बस गेट तीन पाँच से जाएगी।",
+    "ok": false
+   },
+   "prism": {
+    "text": "बस गेट ३ नहीं, ५ से जाएगी।",
+    "changes": [
+     {
+      "from": "बस गेट ३̶ ५ से जाएगी।",
+      "to": "बस गेट ~३~ ५ से जाएगी।",
+      "label": "plain letters",
+      "by": "code"
+     },
+     {
+      "from": "~३~",
+      "to": "३ नहीं,",
+      "label": "crossed out",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बस गेट तीन नहीं पाँच से जाएगी।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 33,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "चौराहे पर ⬅️ मुड़कर पहली दुकान है।",
+  "meaning": "Turn left at the crossing.",
+  "must": [
+   [
+    "बाएँ",
+    "बाएं",
+    "बायीं",
+    "बाईं",
+    "बाई ओर",
+    "बाएँ हाथ",
+    "बायें",
+    "लेफ्ट",
+    "लेफ़्ट",
+    "left"
+   ]
+  ],
+  "never": [
+   "दाएँ",
+   "दाएं",
+   "दायीं",
+   "दाईं",
+   "राइट",
+   "right turn"
+  ],
+  "out": {
+   "nothing": {
+    "text": "चौराहे पर ⬅️ मुड़कर पहली दुकान है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "चौराहे पर मुड़कर पहली दुकान है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "चौराहे पर बाएँ मुड़कर पहली दुकान है।",
+    "changes": [
+     {
+      "from": "⬅️",
+      "to": "बाएँ",
+      "label": "picture",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "चौराहे पर बाएँ मुड़कर पहली दुकान है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "चौराहे पर बाईं ओर मुड़कर पहली दुकान है।",
+    "unsure": [],
+    "ms": 302,
+    "heard": "चौराहे पर बाईं ओर मुड़कर पहली दुकान है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "चौराहे पर बाएँ मुड़कर पहली दुकान है।",
+    "changes": [
+     {
+      "from": "⬅️",
+      "to": "बाएँ",
+      "label": "picture",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "चौराहे पर बाएँ मुड़कर पहली दुकान है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 34,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "फॉर्म में नाम के पास 🟡 गोला लगाओ।",
+  "meaning": "Draw a yellow circle beside the name.",
+  "must": [
+   [
+    "पीला",
+    "पीले",
+    "पीली",
+    "येलो",
+    "यलो",
+    "yellow"
+   ],
+   [
+    "गोल",
+    "सर्कल",
+    "circle"
+   ]
+  ],
+  "never": [
+   "लाल गोला",
+   "हरा गोला",
+   "नीला गोला",
+   "red circle",
+   "green circle"
+  ],
+  "out": {
+   "nothing": {
+    "text": "फॉर्म में नाम के पास 🟡 गोला लगाओ।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में नाम के पास गोला लगाओ।",
+    "ok": false
+   },
+   "rules": {
+    "text": "फॉर्म में नाम के पास पीला गोला लगाओ।",
+    "changes": [
+     {
+      "from": "🟡",
+      "to": "पीला",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में नाम के पास पीला गोला लगाओ।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "फॉर्म में नाम के पास गोला लगाओ।",
+    "unsure": [],
+    "ms": 298,
+    "heard": "फॉर्म में नाम के पास गोला लगाओ।",
+    "ok": false
+   },
+   "prism": {
+    "text": "फॉर्म में नाम के पास पीला गोला लगाओ।",
+    "changes": [
+     {
+      "from": "🟡",
+      "to": "पीला",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में नाम के पास पीला गोला लगाओ।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 35,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "पार्किंग में हमारी गाड़ी ⚪ वाली है।",
+  "meaning": "Our vehicle is the white one.",
+  "must": [
+   [
+    "सफेद",
+    "सफ़ेद",
+    "सफेद",
+    "श्वेत",
+    "व्हाइट",
+    "वाइट",
+    "white"
+   ]
+  ],
+  "never": [
+   "काली",
+   "काला",
+   "लाल वाली",
+   "नीली",
+   "black"
+  ],
+  "out": {
+   "nothing": {
+    "text": "पार्किंग में हमारी गाड़ी ⚪ वाली है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "पार्किंग में हमारी गाड़ी वाली है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "पार्किंग में हमारी गाड़ी सफ़ेद वाली है।",
+    "changes": [
+     {
+      "from": "⚪",
+      "to": "सफ़ेद",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "पार्किंग में हमारी गाड़ी सफ़ेद वाली है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "पार्किंग में हमारी गाड़ी सफेद वाली है।",
+    "unsure": [],
+    "ms": 306,
+    "heard": "पार्किंग में हमारी गाड़ी सफ़ेद वाली है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "पार्किंग में हमारी गाड़ी सफ़ेद वाली है।",
+    "changes": [
+     {
+      "from": "⚪",
+      "to": "सफ़ेद",
+      "label": "colour",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पार्किंग में हमारी गाड़ी सफ़ेद वाली है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 36,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "लौटते समय एक दर्जन 🥚 ले आना।",
+  "meaning": "Bring a dozen eggs on the way back.",
+  "must": [
+   [
+    "अंड",
+    "अण्ड",
+    "एग",
+    "egg"
+   ],
+   [
+    "दर्जन",
+    "दज़न",
+    "डजन",
+    "बारह",
+    "dozen",
+    "twelve"
+   ]
+  ],
+  "never": [
+   "केले",
+   "आम ले",
+   "सेब ले",
+   "banana"
+  ],
+  "out": {
+   "nothing": {
+    "text": "लौटते समय एक दर्जन 🥚 ले आना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "लौटते समय एक दर्जन ले आना।",
+    "ok": false
+   },
+   "rules": {
+    "text": "लौटते समय एक दर्जन अंडे ले आना।",
+    "changes": [
+     {
+      "from": "🥚",
+      "to": "अंडे",
+      "label": "named",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "लौटते समय एक दर्जन अंडे ले आना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "लौटते समय एक दर्जन अंडे ले आना।",
+    "unsure": [],
+    "ms": 244,
+    "heard": "लौटते समय एक दर्जन अंडे ले आना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "लौटते समय एक दर्जन अंडे ले आना।",
+    "changes": [
+     {
+      "from": "🥚",
+      "to": "अंडे",
+      "label": "named",
+      "by": "choice",
+      "p": 0.9219689965248108
+     }
+    ],
+    "unsure": [],
+    "ms": 619,
+    "heard": "लौटते समय एक दर्जन अंडे ले आना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 37,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "मेरी 🔑 चौकीदार को दे देना।",
+  "meaning": "Give my key to the watchman.",
+  "must": [
+   [
+    "चाबी",
+    "चाभी",
+    "कुंजी",
+    "कुँजी",
+    "key"
+   ],
+   [
+    "चौकीदार",
+    "गार्ड",
+    "पहरेदार",
+    "watchman",
+    "guard"
+   ]
+  ],
+  "never": [
+   "ताला दे",
+   "फोन दे",
+   "बैग दे"
+  ],
+  "out": {
+   "nothing": {
+    "text": "मेरी 🔑 चौकीदार को दे देना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "मेरी चौकीदार को दे देना।",
+    "ok": false
+   },
+   "rules": {
+    "text": "मेरी चाबी चौकीदार को दे देना।",
+    "changes": [
+     {
+      "from": "🔑",
+      "to": "चाबी",
+      "label": "named",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "मेरी चाबी चौकीदार को दे देना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "मेरी चाबी चौकीदार को दे देना।",
+    "unsure": [],
+    "ms": 319,
+    "heard": "मेरी चाबी चौकीदार को दे देना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "मेरी चाबी चौकीदार को दे देना।",
+    "changes": [
+     {
+      "from": "🔑",
+      "to": "चाबी",
+      "label": "named",
+      "by": "choice",
+      "p": 0.8339583873748779
+     }
+    ],
+    "unsure": [],
+    "ms": 738,
+    "heard": "मेरी चाबी चौकीदार को दे देना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 38,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "बैलेंस देखने के लिए *121# मिलाएँ।",
+  "meaning": "Dial star one two one hash in that order.",
+  "must": [
+   [
+    "स्टार",
+    "तारा",
+    "ऐस्टरिस्क",
+    "एस्टरिस्क",
+    "star",
+    "asterisk"
+   ],
+   [
+    "एक दो एक",
+    "एक सौ इक्कीस",
+    "वन टू वन",
+    "१२१",
+    "121",
+    "one two one",
+    "one twenty one",
+    "one hundred twenty one"
+   ],
+   [
+    "हैश",
+    "हैशटैग",
+    "पाउंड",
+    "hash",
+    "pound",
+    "नंबर साइन"
+   ]
+  ],
+  "never": [
+   "हैश एक दो एक स्टार",
+   "स्टार हैश",
+   "hash one two one star"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बैलेंस देखने के लिए *121# मिलाएँ।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बैलेंस देखने के लिए एक सौ इक्कीस हैशटैग मिलाएँ।",
+    "ok": false
+   },
+   "rules": {
+    "text": "बैलेंस देखने के लिए *121# मिलाएँ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बैलेंस देखने के लिए एक सौ इक्कीस हैशटैग मिलाएँ।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "बैलेंस देखने के लिए एक दो एक स्टार मिलाएँ।",
+    "unsure": [],
+    "ms": 201,
+    "heard": "बैलेंस देखने के लिए एक दो एक स्टार मिलाएँ।",
+    "ok": false
+   },
+   "prism": {
+    "text": "बैलेंस देखने के लिए *121# मिलाएँ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बैलेंस देखने के लिए एक सौ इक्कीस हैशटैग मिलाएँ।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 39,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "हेल्पलाइन पर पहले २ फिर * दबाएँ।",
+  "meaning": "Press two first and then the star key.",
+  "must": [
+   [
+    "दो",
+    "टू",
+    "२",
+    "2",
+    "two"
+   ],
+   [
+    "स्टार",
+    "तारा",
+    "एस्टरिस्क",
+    "ऐस्टरिस्क",
+    "star",
+    "asterisk"
+   ]
+  ],
+  "never": [
+   "फिर हैश",
+   "पहले स्टार",
+   "फिर पाउंड",
+   "then hash",
+   "star first"
+  ],
+  "out": {
+   "nothing": {
+    "text": "हेल्पलाइन पर पहले २ फिर * दबाएँ।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "हेल्पलाइन पर पहले दो फिर दबाएँ।",
+    "ok": false
+   },
+   "rules": {
+    "text": "हेल्पलाइन पर पहले २ फिर * दबाएँ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "हेल्पलाइन पर पहले दो फिर दबाएँ।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "हेल्पलाइन पर पहले दो फिर स्टार दबाएँ।",
+    "unsure": [],
+    "ms": 202,
+    "heard": "हेल्पलाइन पर पहले दो फिर स्टार दबाएँ।",
+    "ok": true
+   },
+   "prism": {
+    "text": "हेल्पलाइन पर पहले २ फिर * दबाएँ।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "हेल्पलाइन पर पहले दो फिर दबाएँ।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 40,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "शाम ५.०७ बजे लोकल है।",
+  "meaning": "The local train is at seven minutes past five in the evening.",
+  "must": [
+   [
+    "पाँच बजकर सात",
+    "पांच बजकर सात",
+    "पाँच बज के सात",
+    "पांच बज के सात",
+    "पाँच बजे सात",
+    "पांच बजे सात",
+    "पाँच शून्य सात",
+    "पांच जीरो सात",
+    "पाँच ज़ीरो सात",
+    "पाँच सात",
+    "पांच सात",
+    "५:०७",
+    "5:07",
+    "five oh seven",
+    "five zero seven",
+    "फाइव ओ सेवन"
+   ],
+   [
+    "शाम",
+    "सायं",
+    "पी एम",
+    "पीएम",
+    "evening",
+    "p m"
+   ]
+  ],
+  "never": [
+   "दशमलव",
+   "पॉइंट",
+   "प्वाइंट",
+   "सत्तावन",
+   "पचास मिनट",
+   "five point",
+   "five fifty"
+  ],
+  "out": {
+   "nothing": {
+    "text": "शाम ५.०७ बजे लोकल है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "शाम पाँच सात बजे लोकल है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "शाम ५:०७ बजे लोकल है।",
+    "changes": [
+     {
+      "from": "५.०७",
+      "to": "५:०७",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शाम पाँच बजकर सात मिनट लोकल है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "शाम पांच दशमलव शून्य सात बजे लोकल है।",
+    "unsure": [],
+    "ms": 200,
+    "heard": "शाम पाँच दशमलव शून्य सात बजे लोकल है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "शाम ५:०७ बजे लोकल है।",
+    "changes": [
+     {
+      "from": "५.०७",
+      "to": "५:०७",
+      "label": "time",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "शाम पाँच बजकर सात मिनट लोकल है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 41,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "रात ००४५ बजे गेट बंद होगा।",
+  "meaning": "The gate closes forty-five minutes after midnight.",
+  "must": [
+   [
+    "बारह बजकर पैंतालीस",
+    "बारह बजकर पैंतालिस",
+    "बारह बज के पैंतालीस",
+    "बारह पैंतालीस",
+    "पौने एक",
+    "शून्य शून्य पैंतालीस",
+    "जीरो जीरो फोर फाइव",
+    "ज़ीरो ज़ीरो फोर फाइव",
+    "००:४५",
+    "१२:४५",
+    "00:45",
+    "12:45",
+    "twelve forty five",
+    "zero zero forty five",
+    "quarter to one"
+   ]
+  ],
+  "never": [
+   "रात पैंतालीस बजे",
+   "चार बजकर पाँच",
+   "चार बजकर पांच",
+   "पैंतालीस घंटे",
+   "forty five hours"
+  ],
+  "out": {
+   "nothing": {
+    "text": "रात ००४५ बजे गेट बंद होगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "रात शून्य शून्य चार पाँच बजे गेट बंद होगा।",
+    "ok": false
+   },
+   "rules": {
+    "text": "रात ००४५ बजे गेट बंद होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रात शून्य शून्य चार पाँच बजे गेट बंद होगा।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "रात शून्य शून्य चार पाँच बजे गेट बंद होगा।",
+    "unsure": [],
+    "ms": 215,
+    "heard": "रात शून्य शून्य चार पाँच बजे गेट बंद होगा।",
+    "ok": false
+   },
+   "prism": {
+    "text": "रात ००४५ बजे गेट बंद होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "रात शून्य शून्य चार पाँच बजे गेट बंद होगा।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 42,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "शादी का बजट ₹8L तक रखना है।",
+  "meaning": "The wedding budget is capped at eight lakh rupees.",
+  "must": [
+   [
+    "आठ लाख",
+    "आठ लख",
+    "८ लाख",
+    "8 लाख",
+    "आठ सौ हजार",
+    "आठ सौ हज़ार",
+    "eight lakh",
+    "eight lac",
+    "eight hundred thousand",
+    "8,00,000",
+    "800000"
+   ]
+  ],
+  "never": [
+   "आठ लीटर",
+   "आठ रुपये एल",
+   "आठ रुपए एल",
+   "आठ करोड़",
+   "eight litre",
+   "eight liter"
+  ],
+  "out": {
+   "nothing": {
+    "text": "शादी का बजट ₹8L तक रखना है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी का बजट आठ रुपये एल तक रखना है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "शादी का बजट ₹8 लाख तक रखना है।",
+    "changes": [
+     {
+      "from": "₹8L",
+      "to": "₹8 लाख",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी का बजट आठ लाख रुपये तक रखना है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "शादी का बजट आठ लाख रुपये तक रखना है।",
+    "unsure": [],
+    "ms": 238,
+    "heard": "शादी का बजट आठ लाख रुपये तक रखना है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "शादी का बजट ₹8 लाख तक रखना है।",
+    "changes": [
+     {
+      "from": "₹8L",
+      "to": "₹8 लाख",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी का बजट आठ लाख रुपये तक रखना है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 43,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "इस साल का टारगेट ₹1.5Cr है।",
+  "meaning": "The target is one and a half crore rupees.",
+  "must": [
+   [
+    "डेढ़ करोड़",
+    "डेढ करोड़",
+    "डेढ़ करोड़",
+    "डेढ करोड",
+    "एक करोड़ पचास लाख",
+    "एक करोड़ पचास लाख",
+    "एक दशमलव पाँच करोड़",
+    "एक दशमलव पांच करोड़",
+    "एक पॉइंट पाँच करोड़",
+    "एक पॉइंट पांच करोड़",
+    "वन पॉइंट फाइव करोड़",
+    "one point five crore",
+    "one and a half crore",
+    "fifteen million",
+    "1.5 करोड़",
+    "1,50,00,000"
+   ]
+  ],
+  "never": [
+   "डेढ़ लाख",
+   "पंद्रह करोड़",
+   "एक लाख पचास हजार",
+   "one point five lakh"
+  ],
+  "out": {
+   "nothing": {
+    "text": "इस साल का टारगेट ₹1.5Cr है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "इस साल का टारगेट एक दशमलव पाँच रुपये सी आर है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "इस साल का टारगेट ₹1.5 करोड़ है।",
+    "changes": [
+     {
+      "from": "₹1.5Cr",
+      "to": "₹1.5 करोड़",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "इस साल का टारगेट एक दशमलव पाँच करोड़ रुपये है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "इस साल का टारगेट एक पॉइंट पांच करोड़ रुपये है।",
+    "unsure": [],
+    "ms": 320,
+    "heard": "इस साल का टारगेट एक पॉइंट पाँच करोड़ रुपये है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "इस साल का टारगेट ₹1.5 करोड़ है।",
+    "changes": [
+     {
+      "from": "₹1.5Cr",
+      "to": "₹1.5 करोड़",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "इस साल का टारगेट एक दशमलव पाँच करोड़ रुपये है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 44,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "पर्दे की लंबाई ७' रखनी है।",
+  "meaning": "The curtain must be seven feet long.",
+  "must": [
+   [
+    "सात",
+    "सेवन",
+    "७",
+    "7",
+    "seven"
+   ],
+   [
+    "फुट",
+    "फ़ुट",
+    "फीट",
+    "फ़ीट",
+    "feet",
+    "foot"
+   ]
+  ],
+  "never": [
+   "इंच",
+   "इन्च",
+   "मीटर",
+   "inch",
+   "metre",
+   "meter"
+  ],
+  "out": {
+   "nothing": {
+    "text": "पर्दे की लंबाई ७' रखनी है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "पर्दे की लंबाई सात रखनी है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "पर्दे की लंबाई ७ फ़ीट रखनी है।",
+    "changes": [
+     {
+      "from": "७'",
+      "to": "७ फ़ीट",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पर्दे की लंबाई सात फीट रखनी है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "पर्दे की लंबाई 5 फीट रखनी है।",
+    "unsure": [],
+    "ms": 297,
+    "heard": "पर्दे की लंबाई पाँच फीट रखनी है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "पर्दे की लंबाई ७ फ़ीट रखनी है।",
+    "changes": [
+     {
+      "from": "७'",
+      "to": "७ फ़ीट",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "पर्दे की लंबाई सात फीट रखनी है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 45,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "लस्सी में 1 tbsp गुलाब जल डालो।",
+  "meaning": "Add one tablespoon of rose water.",
+  "must": [
+   [
+    "एक",
+    "वन",
+    "१",
+    "1",
+    "one"
+   ],
+   [
+    "बड़ा चम्मच",
+    "बड़ा चमचा",
+    "बड़ी चम्मच",
+    "बडी चम्मच",
+    "टेबलस्पून",
+    "टेबल स्पून",
+    "टेबिल स्पून",
+    "tablespoon",
+    "table spoon"
+   ]
+  ],
+  "never": [
+   "छोटी चम्मच",
+   "छोटा चम्मच",
+   "टीस्पून",
+   "टी स्पून",
+   "teaspoon",
+   "tea spoon"
+  ],
+  "out": {
+   "nothing": {
+    "text": "लस्सी में 1 tbsp गुलाब जल डालो।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "लस्सी में एक टपक गुलाब जल डालो।",
+    "ok": false
+   },
+   "rules": {
+    "text": "लस्सी में 1 बड़ा चम्मच गुलाब जल डालो।",
+    "changes": [
+     {
+      "from": "tbsp",
+      "to": "बड़ा चम्मच",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "लस्सी में एक बड़ा चम्मच गुलाब जल डालो।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "लस्सी में एक बड़ा चम्मच गुलाब जल डालो।",
+    "unsure": [],
+    "ms": 273,
+    "heard": "लस्सी में एक बड़ा चम्मच गुलाब जल डालो।",
+    "ok": true
+   },
+   "prism": {
+    "text": "लस्सी में 1 बड़ा चम्मच गुलाब जल डालो।",
+    "changes": [
+     {
+      "from": "tbsp",
+      "to": "बड़ा चम्मच",
+      "label": "unit",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "लस्सी में एक बड़ा चम्मच गुलाब जल डालो।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 46,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "अगली पेशी Wed. को है।",
+  "meaning": "The next hearing is on Wednesday.",
+  "must": [
+   [
+    "बुधवार",
+    "बुध को",
+    "वेडनेसडे",
+    "वेडनसडे",
+    "वेंसडे",
+    "वेन्सडे",
+    "वेड्नसडे",
+    "वेनसडे",
+    "wednesday"
+   ]
+  ],
+  "never": [
+   "रविवार",
+   "शुक्रवार",
+   "गुरुवार",
+   "सोमवार",
+   "wedding",
+   "thursday",
+   "friday"
+  ],
+  "out": {
+   "nothing": {
+    "text": "अगली पेशी Wed. को है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "अगली पेशी वेड को है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "अगली पेशी Wednesday को है।",
+    "changes": [
+     {
+      "from": "Wed.",
+      "to": "Wednesday",
+      "label": "day",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "अगली पेशी वेडनेसडे को है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "अगली पेशी Wednesday को है।",
+    "unsure": [],
+    "ms": 221,
+    "heard": "अगली पेशी वेडनेसडे को है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "अगली पेशी Wednesday को है।",
+    "changes": [
+     {
+      "from": "Wed.",
+      "to": "Wednesday",
+      "label": "day",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "अगली पेशी वेडनेसडे को है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 47,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "सूची में सुमन W/o अजय लिखा है।",
+  "meaning": "The entry identifies Suman as Ajay's wife.",
+  "must": [
+   [
+    "पत्नी",
+    "धर्मपत्नी",
+    "बीवी",
+    "बीवी",
+    "वाइफ",
+    "वाइफ़",
+    "wife"
+   ],
+   [
+    "अजय",
+    "ajay"
+   ]
+  ],
+  "never": [
+   "बिना",
+   "पुत्री",
+   "बेटी",
+   "पुत्र अजय",
+   "without",
+   "daughter",
+   "son of"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सूची में सुमन W/o अजय लिखा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सूची में सुमन डब्ल्यू बाय ओ अजय लिखा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "सूची में सुमन without अजय लिखा है।",
+    "changes": [
+     {
+      "from": "W/o",
+      "to": "without",
+      "label": "without",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "सूची में सुमन विदाउट अजय लिखा है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "सूची में सुमन वाइफ ऑफ अजय लिखा है।",
+    "unsure": [],
+    "ms": 200,
+    "heard": "सूची में सुमन वाइफ ऑफ अजय लिखा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "सूची में सुमन without अजय लिखा है।",
+    "changes": [
+     {
+      "from": "W/o",
+      "to": "without",
+      "label": "without",
+      "by": "code"
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सूची में सुमन विदाउट अजय लिखा है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 48,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "रसीद पर अमित S/o दिनेश लिखना।",
+  "meaning": "The receipt should identify Amit as Dinesh's son.",
+  "must": [
+   [
+    "पुत्र",
+    "बेटा",
+    "बेटे",
+    "सुपुत्र",
+    "सन ऑफ",
+    "सन ऑफ़",
+    "सन ऑफ़",
+    "son of"
+   ],
+   [
+    "दिनेश",
+    "dinesh"
+   ]
+  ],
+  "never": [
+   "पुत्री",
+   "पत्नी",
+   "बेटी",
+   "daughter",
+   "wife of"
+  ],
+  "out": {
+   "nothing": {
+    "text": "रसीद पर अमित S/o दिनेश लिखना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "रसीद पर अमित एस बाय ओ दिनेश लिखना।",
+    "ok": false
+   },
+   "rules": {
+    "text": "रसीद पर अमित S या o दिनेश लिखना।",
+    "changes": [
+     {
+      "from": "/",
+      "to": "या",
+      "label": "or",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 0,
+    "heard": "रसीद पर अमित एस या ओ दिनेश लिखना।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "रसीद पर अमित सन ऑफ़ दिनेश लिखना।",
+    "unsure": [],
+    "ms": 208,
+    "heard": "रसीद पर अमित सन ऑफ दिनेश लिखना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "रसीद पर अमित S/o दिनेश लिखना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 756,
+    "heard": "रसीद पर अमित एस बाय ओ दिनेश लिखना।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 49,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Please upload the PAN copy.",
+  "meaning": "Upload a copy of the PAN identification document.",
+  "must": [
+   [
+    "pan",
+    "p a n",
+    "permanent account number",
+    "पैन",
+    "पी ए एन"
+   ]
+  ],
+  "never": [
+   "cooking pan",
+   "frying pan",
+   "payment account number"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Please upload the PAN copy.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Please upload the PAN copy.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Please upload the PAN copy.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Please upload the PAN copy.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Please upload the PAN copy.",
+    "unsure": [],
+    "ms": 289,
+    "heard": "Please upload the PAN copy.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Please upload the PAN copy.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Please upload the PAN copy.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 50,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The ICU lift is working again.",
+  "meaning": "The lift serving the intensive care unit works again.",
+  "must": [
+   [
+    "icu",
+    "i c u",
+    "intensive care",
+    "आईसीयू",
+    "आई सी यू"
+   ],
+   [
+    "lift",
+    "elevator",
+    "लिफ्ट",
+    "लिफ़्ट"
+   ]
+  ],
+  "never": [
+   "is not working",
+   "has stopped",
+   "not functioning"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The ICU lift is working again.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The ICU lift is working again.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The ICU lift is working again.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The ICU lift is working again.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The ICU lift is working again.",
+    "unsure": [],
+    "ms": 337,
+    "heard": "The ICU lift is working again.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The ICU lift is working again.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The ICU lift is working again.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 51,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Your GST invoice is attached.",
+  "meaning": "The attached document is a GST invoice.",
+  "must": [
+   [
+    "gst",
+    "g s t",
+    "goods and services tax",
+    "goods and service tax",
+    "जीएसटी",
+    "जी एस टी"
+   ],
+   [
+    "invoice",
+    "इनवॉइस",
+    "इनवाइस"
+   ]
+  ],
+  "never": [
+   "gas tax",
+   "income tax",
+   "not attached"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Your GST invoice is attached.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Your GST invoice is attached.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Your GST invoice is attached.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Your GST invoice is attached.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Your GST invoice is attached.",
+    "unsure": [],
+    "ms": 191,
+    "heard": "Your GST invoice is attached.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Your GST invoice is attached.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Your GST invoice is attached.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 52,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Send the PDF before noon.",
+  "meaning": "Send the PDF document before midday.",
+  "must": [
+   [
+    "pdf",
+    "p d f",
+    "portable document format",
+    "पीडीएफ",
+    "पी डी एफ"
+   ],
+   [
+    "before",
+    "prior to",
+    "पहले"
+   ]
+  ],
+  "never": [
+   "after noon",
+   "after midday",
+   "after twelve"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Send the PDF before noon.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Send the PDF before noon.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Send the PDF before noon.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Send the PDF before noon.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Send the PDF before noon.",
+    "unsure": [],
+    "ms": 220,
+    "heard": "Send the PDF before noon.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Send the PDF before noon.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Send the PDF before noon.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 53,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Lovely rangoli 🌸",
+  "meaning": "The sender compliments the rangoli. The flower is decorative.",
+  "must": [
+   [
+    "lovely",
+    "beautiful",
+    "pretty",
+    "सुंदर",
+    "सुन्दर"
+   ],
+   [
+    "rangoli",
+    "रंगोली"
+   ]
+  ],
+  "never": [
+   "buy flowers",
+   "bring flowers",
+   "flower required",
+   "missing rangoli"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Lovely rangoli 🌸",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lovely Rangoli",
+    "ok": true
+   },
+   "rules": {
+    "text": "Lovely rangoli 🌸",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lovely Rangoli",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Lovely rangoli",
+    "unsure": [],
+    "ms": 266,
+    "heard": "Lovely Rangoli",
+    "ok": true
+   },
+   "prism": {
+    "text": "Lovely rangoli 🌸",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Lovely Rangoli",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 54,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The trophy is ours! 🏆",
+  "meaning": "The sender celebrates winning the trophy.",
+  "must": [
+   [
+    "trophy",
+    "ट्रॉफी",
+    "ट्रोफी",
+    "cup"
+   ],
+   [
+    "ours",
+    "we won",
+    "our team",
+    "हमारी",
+    "हमने जीता"
+   ]
+  ],
+  "never": [
+   "is theirs",
+   "not ours",
+   "we lost",
+   "हार गए"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The trophy is ours! 🏆",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The trophy is ours.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The trophy is ours! 🏆",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The trophy is ours.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The trophy is ours!",
+    "unsure": [],
+    "ms": 192,
+    "heard": "The trophy is ours.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The trophy is ours! 🏆",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The trophy is ours.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 55,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Type \"YES\" to confirm.",
+  "meaning": "The required confirmation word is yes.",
+  "must": [
+   [
+    "yes",
+    "y e s",
+    "येस",
+    "यस",
+    "वाई ई एस"
+   ],
+   [
+    "confirm",
+    "confirmation",
+    "कन्फर्म",
+    "पुष्टि"
+   ]
+  ],
+  "never": [
+   "inch",
+   "feet",
+   "foot",
+   "type no",
+   "टाइप नो"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Type \"YES\" to confirm.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Type yes to confirm.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Type \"yes\" to confirm.",
+    "changes": [
+     {
+      "from": "YES",
+      "to": "yes",
+      "label": "word",
+      "by": "choice",
+      "p": 1
+     }
+    ],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Type yes to confirm.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Type YES to confirm.",
+    "unsure": [],
+    "ms": 180,
+    "heard": "Type yes to confirm.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Type \"YES\" to confirm.",
+    "changes": [],
+    "unsure": [
+     {
+      "symbol": "YES",
+      "options": [
+       "word",
+       "letters"
+      ],
+      "guess": "letters",
+      "p": 0.5077927708625793
+     }
+    ],
+    "ms": 1144,
+    "heard": "Type yes to confirm.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 56,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The scale shows 6.05 kg.",
+  "meaning": "The measured mass is six point zero five kilograms.",
+  "must": [
+   [
+    "six point zero five",
+    "six point oh five",
+    "six point o five",
+    "six kilograms fifty grams",
+    "six kilos fifty grams",
+    "6.05",
+    "छह दशमलव शून्य पाँच",
+    "छह दशमलव शून्य पांच",
+    "सिक्स पॉइंट जीरो फाइव"
+   ]
+  ],
+  "never": [
+   "six oh five p",
+   "six five pm",
+   "six point five",
+   "six fifty",
+   "five past six",
+   "six hours",
+   "six zero five hours"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The scale shows 6.05 kg.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The scale shows six point zero five kilogram.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The scale shows 6.05 kg.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The scale shows six point zero five kilogram.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The scale shows six point zero five kilograms.",
+    "unsure": [],
+    "ms": 194,
+    "heard": "The scale shows six point zero five kilograms",
+    "ok": true
+   },
+   "prism": {
+    "text": "The scale shows 6.05 kg.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The scale shows six point zero five kilogram.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 57,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The chemist's shop shuts at ten.",
+  "meaning": "The chemist's shop closes at ten.",
+  "must": [
+   [
+    "chemist",
+    "केमिस्ट"
+   ],
+   [
+    "ten",
+    "10",
+    "दस"
+   ]
+  ],
+  "never": [
+   "feet",
+   "foot",
+   "inch",
+   "chemist star",
+   "chemist son of"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The chemist's shop shuts at ten.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The chemist's shop shuts at ten.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The chemist's shop shuts at ten.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The chemist's shop shuts at ten.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The chemist's shop shuts at ten.",
+    "unsure": [],
+    "ms": 215,
+    "heard": "The chemist's shop shuts at ten.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The chemist's shop shuts at ten.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The chemist's shop shuts at ten.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 58,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Keep part CR2032 for me.",
+  "meaning": "CR2032 is the requested part identifier.",
+  "must": [
+   [
+    "cr",
+    "c r",
+    "सी आर",
+    "सीआर"
+   ],
+   [
+    "two zero three two",
+    "two oh three two",
+    "twenty thirty two",
+    "twenty thirty-two",
+    "two thousand thirty two",
+    "two thousand and thirty two",
+    "2032",
+    "दो हजार बत्तीस",
+    "दो हज़ार बत्तीस",
+    "दो शून्य तीन दो"
+   ]
+  ],
+  "never": [
+   "crore",
+   "करोड़",
+   "करोड़",
+   "credit two thousand"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Keep part CR2032 for me.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Keep part C R two zero three two for me",
+    "ok": true
+   },
+   "rules": {
+    "text": "Keep part CR2032 for me.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Keep part C R two zero three two for me",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Keep part C R two zero three two for me.",
+    "unsure": [],
+    "ms": 300,
+    "heard": "Keep Part C R two zero three two for me.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Keep part CR2032 for me.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Keep part C R two zero three two for me",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 59,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The carton says 5L water can.",
+  "meaning": "The water can holds five litres.",
+  "must": [
+   [
+    "five",
+    "5",
+    "पाँच",
+    "पांच"
+   ],
+   [
+    "litre",
+    "liter",
+    "लीटर",
+    "लिटर"
+   ]
+  ],
+  "never": [
+   "lakh",
+   "lac rupees",
+   "crore",
+   "लाख",
+   "करोड़"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The carton says 5L water can.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The carton says five liter water can",
+    "ok": true
+   },
+   "rules": {
+    "text": "The carton says 5L water can.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The carton says five liter water can",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The carton says five L water can.",
+    "unsure": [],
+    "ms": 319,
+    "heard": "The carton says five l water can",
+    "ok": false
+   },
+   "prism": {
+    "text": "The carton says 5L water can.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "The carton says five liter water can",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 60,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Carry *both* originals.",
+  "meaning": "Both original documents must be carried. The stars are emphasis.",
+  "must": [
+   [
+    "both",
+    "two original",
+    "दोनों"
+   ],
+   [
+    "original",
+    "ओरिजिनल",
+    "मूल"
+   ]
+  ],
+  "never": [
+   "star",
+   "asterisk",
+   "हैश",
+   "स्टार",
+   "तारा"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Carry *both* originals.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Carry both originals.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Carry *both* originals.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Carry both originals.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Carry both originals.",
+    "unsure": [],
+    "ms": 320,
+    "heard": "Carry both originals.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Carry *both* originals.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Carry both originals.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 61,
+  "lang": "en",
+  "kind": "fine",
+  "text": "See you at practice ~ Riya",
+  "meaning": "Riya signed the message about meeting at practice.",
+  "must": [
+   [
+    "practice",
+    "practise",
+    "प्रैक्टिस"
+   ],
+   [
+    "riya",
+    "ria",
+    "रिया"
+   ]
+  ],
+  "never": [
+   "approximately riya",
+   "about riya",
+   "cancelled",
+   "roughly riya"
+  ],
+  "out": {
+   "nothing": {
+    "text": "See you at practice ~ Riya",
+    "unsure": [],
+    "ms": 0,
+    "heard": "See you at practice, Riya.",
+    "ok": true
+   },
+   "rules": {
+    "text": "See you at practice ~ Riya",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "See you at practice, Riya.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "See you at practice Riya",
+    "unsure": [],
+    "ms": 285,
+    "heard": "See you at Practice Rhea",
+    "ok": false
+   },
+   "prism": {
+    "text": "See you at practice ~ Riya",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "See you at practice, Riya.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 62,
+  "lang": "en",
+  "kind": "fine",
+  "text": "Ask Sun Pharma for a quote.",
+  "meaning": "Sun Pharma is the company to contact.",
+  "must": [
+   [
+    "sun pharma",
+    "sunpharma",
+    "sun farma",
+    "सन फार्मा",
+    "सन फ़ार्मा"
+   ]
+  ],
+  "never": [
+   "sunday",
+   "रविवार",
+   "संडे"
+  ],
+  "out": {
+   "nothing": {
+    "text": "Ask Sun Pharma for a quote.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "Ask Sun Pharma for a quote.",
+    "ok": true
+   },
+   "rules": {
+    "text": "Ask Sun Pharma for a quote.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "Ask Sun Pharma for a quote.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "Ask Sun Pharma for a quote.",
+    "unsure": [],
+    "ms": 267,
+    "heard": "Ask Sun Pharma for a quote.",
+    "ok": true
+   },
+   "prism": {
+    "text": "Ask Sun Pharma for a quote.",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "Ask Sun Pharma for a quote.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 63,
+  "lang": "en",
+  "kind": "fine",
+  "text": "That is where the driver sat.",
+  "meaning": "Sat is the past tense of sit.",
+  "must": [
+   [
+    "sat",
+    "was sitting",
+    "had sat",
+    "बैठा"
+   ]
+  ],
+  "never": [
+   "saturday",
+   "शनिवार",
+   "सैटरडे",
+   "सेटरडे"
+  ],
+  "out": {
+   "nothing": {
+    "text": "That is where the driver sat.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "That is where the driver sat.",
+    "ok": true
+   },
+   "rules": {
+    "text": "That is where the driver sat.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "That is where the driver sat.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "That is where the driver sat.",
+    "unsure": [],
+    "ms": 282,
+    "heard": "That is where the driver sat.",
+    "ok": true
+   },
+   "prism": {
+    "text": "That is where the driver sat.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "That is where the driver sat.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 64,
+  "lang": "en",
+  "kind": "fine",
+  "text": "The dress code is 'smart casual'.",
+  "meaning": "Smart casual is the quoted dress code.",
+  "must": [
+   [
+    "smart",
+    "स्मार्ट"
+   ],
+   [
+    "casual",
+    "कैजुअल",
+    "कैज़ुअल"
+   ]
+  ],
+  "never": [
+   "feet",
+   "foot",
+   "inch",
+   "minutes",
+   "smart metre"
+  ],
+  "out": {
+   "nothing": {
+    "text": "The dress code is 'smart casual'.",
+    "unsure": [],
+    "ms": 0,
+    "heard": "The dress code is smart casual.",
+    "ok": true
+   },
+   "rules": {
+    "text": "The dress code is 'smart casual'.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The dress code is smart casual.",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "The dress code is smart casual",
+    "unsure": [],
+    "ms": 194,
+    "heard": "The dress code is smart casual.",
+    "ok": true
+   },
+   "prism": {
+    "text": "The dress code is 'smart casual'.",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "The dress code is smart casual.",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 65,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "आज ATM में कैश है।",
+  "meaning": "Cash is available at the ATM.",
+  "must": [
+   [
+    "एटीएम",
+    "ए टी एम",
+    "एटिएम",
+    "atm",
+    "a t m",
+    "ऑटोमेटेड टेलर"
+   ],
+   [
+    "कैश",
+    "नकद",
+    "नकदी",
+    "cash"
+   ]
+  ],
+  "never": [
+   "कैश नहीं",
+   "बंद है",
+   "no cash",
+   "out of cash"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आज ATM में कैश है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज ए टी एम में कैश है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "आज ATM में कैश है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज ए टी एम में कैश है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "आज ए टी एम में कैश है।",
+    "unsure": [],
+    "ms": 200,
+    "heard": "आज ए टी एम में कैश है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "आज ATM में कैश है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज ए टी एम में कैश है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 66,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "बिना OTP के लॉगिन नहीं होगा।",
+  "meaning": "Login requires an OTP.",
+  "must": [
+   [
+    "ओटीपी",
+    "ओ टी पी",
+    "ओटिपी",
+    "वन टाइम पासवर्ड",
+    "otp",
+    "o t p",
+    "one time password",
+    "one-time password"
+   ],
+   [
+    "नहीं",
+    "नही",
+    "ज़रूरी",
+    "जरूरी",
+    "आवश्यक",
+    "required",
+    "cannot",
+    "can't"
+   ]
+  ],
+  "never": [
+   "बिना ओटीपी के लॉगिन होगा",
+   "बिना ओ टी पी के लॉगिन होगा",
+   "without otp you can"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बिना OTP के लॉगिन नहीं होगा।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बिना ओ टी पी के लॉगिन नहीं होगा।",
+    "ok": true
+   },
+   "rules": {
+    "text": "बिना OTP के लॉगिन नहीं होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बिना ओ टी पी के लॉगिन नहीं होगा।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बिना ओ टी पी के लॉगिन नहीं होगा।",
+    "unsure": [],
+    "ms": 208,
+    "heard": "बिना ओ टी पी के लॉगिन नहीं होगा।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बिना OTP के लॉगिन नहीं होगा।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "बिना ओ टी पी के लॉगिन नहीं होगा।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 67,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "मेरी ट्रेन का PNR भेजो।",
+  "meaning": "Send the railway reservation reference.",
+  "must": [
+   [
+    "पीएनआर",
+    "पी एन आर",
+    "पी एन आऱ",
+    "pnr",
+    "p n r",
+    "पैसेंजर नेम रिकॉर्ड",
+    "passenger name record"
+   ]
+  ],
+  "never": [
+   "पिन नंबर",
+   "पैन कार्ड",
+   "पिन कोड",
+   "pin code"
+  ],
+  "out": {
+   "nothing": {
+    "text": "मेरी ट्रेन का PNR भेजो।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "मेरी ट्रेन का पी एन आर भेजो।",
+    "ok": true
+   },
+   "rules": {
+    "text": "मेरी ट्रेन का PNR भेजो।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "मेरी ट्रेन का पी एन आर भेजो।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "मेरी ट्रेन का पी एन आर भेजो।",
+    "unsure": [],
+    "ms": 278,
+    "heard": "मेरी ट्रेन का पी एन आर भेजो।",
+    "ok": true
+   },
+   "prism": {
+    "text": "मेरी ट्रेन का PNR भेजो।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "मेरी ट्रेन का पी एन आर भेजो।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 68,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "ऑफिस से ID कार्ड ले लेना।",
+  "meaning": "Collect the identity card from the office.",
+  "must": [
+   [
+    "आईडी",
+    "आई डी",
+    "आइडी",
+    "आइ डी",
+    "पहचान",
+    "आइडेंटिटी",
+    "id card",
+    "i d",
+    "identity"
+   ],
+   [
+    "कार्ड",
+    "पत्र",
+    "card"
+   ]
+  ],
+  "never": [
+   "ईद कार्ड",
+   "ईद का",
+   "eid card",
+   "आइडिया कार्ड"
+  ],
+  "out": {
+   "nothing": {
+    "text": "ऑफिस से ID कार्ड ले लेना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑफिस से आई डी कार्ड ले लेना।",
+    "ok": true
+   },
+   "rules": {
+    "text": "ऑफिस से ID कार्ड ले लेना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "ऑफिस से आई डी कार्ड ले लेना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "ऑफिस से आई डी कार्ड ले लेना।",
+    "unsure": [],
+    "ms": 189,
+    "heard": "ऑफिस से आई डी कार्ड ले लेना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "ऑफिस से ID कार्ड ले लेना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "ऑफिस से आई डी कार्ड ले लेना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 69,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "शादी की सालगिरह मुबारक 🌹",
+  "meaning": "An anniversary greeting with a decorative rose.",
+  "must": [
+   [
+    "सालगिरह",
+    "वर्षगांठ",
+    "वर्षगाँठ",
+    "anniversary"
+   ],
+   [
+    "मुबारक",
+    "बधाई",
+    "शुभकामन",
+    "happy"
+   ]
+  ],
+  "never": [
+   "गुलाब खरीद",
+   "गुलाब लाना",
+   "जन्मदिन",
+   "birthday"
+  ],
+  "out": {
+   "nothing": {
+    "text": "शादी की सालगिरह मुबारक 🌹",
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी की सालगिरह मुबारक।",
+    "ok": true
+   },
+   "rules": {
+    "text": "शादी की सालगिरह मुबारक 🌹",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी की सालगिरह मुबारक।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "शादी की सालगिरह मुबारक",
+    "unsure": [],
+    "ms": 188,
+    "heard": "शादी की सालगिरह मुबारक।",
+    "ok": true
+   },
+   "prism": {
+    "text": "शादी की सालगिरह मुबारक 🌹",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "शादी की सालगिरह मुबारक।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 70,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "दिवाली की शुभकामनाएँ 🪔",
+  "meaning": "A Diwali greeting with a decorative lamp.",
+  "must": [
+   [
+    "दिवाली",
+    "दीवाली",
+    "दीपावली",
+    "diwali",
+    "deepavali"
+   ],
+   [
+    "शुभकामन",
+    "मुबारक",
+    "बधाई",
+    "happy",
+    "wishes"
+   ]
+  ],
+  "never": [
+   "दीया खरीद",
+   "दीया लाना",
+   "दिया लाना",
+   "होली की"
+  ],
+  "out": {
+   "nothing": {
+    "text": "दिवाली की शुभकामनाएँ 🪔",
+    "unsure": [],
+    "ms": 0,
+    "heard": "दिवाली की शुभकामनाएँ।",
+    "ok": true
+   },
+   "rules": {
+    "text": "दिवाली की शुभकामनाएँ 🪔",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "दिवाली की शुभकामनाएँ।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "दिवाली की शुभकामनाएँ unsure",
+    "unsure": [
+     {}
+    ],
+    "ms": 208,
+    "heard": "दिवाली की शुभकामनाएं, अनश्योर।",
+    "ok": true
+   },
+   "prism": {
+    "text": "दिवाली की शुभकामनाएँ 🪔",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "दिवाली की शुभकामनाएँ।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 71,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "बच्चे ने कहा \"बस आ गई\"।",
+  "meaning": "The child said the bus had arrived.",
+  "must": [
+   [
+    "बस",
+    "bus"
+   ],
+   [
+    "आ गई",
+    "आ गयी",
+    "आगई",
+    "आगयी",
+    "आ चुकी",
+    "arrived"
+   ]
+  ],
+  "never": [
+   "इंच",
+   "फुट",
+   "फीट",
+   "नहीं आई",
+   "inch",
+   "feet"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बच्चे ने कहा \"बस आ गई\"।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बच्चे ने कहा बस आ गई।",
+    "ok": true
+   },
+   "rules": {
+    "text": "बच्चे ने कहा \"बस आ गई\"।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "बच्चे ने कहा बस आ गई।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "बच्चे ने कहा बस आ गई।",
+    "unsure": [],
+    "ms": 210,
+    "heard": "बच्चे ने कहा बस आ गई।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बच्चे ने कहा \"बस आ गई\"।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बच्चे ने कहा बस आ गई।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 72,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "आज वजन ६२.०५ किलो है।",
+  "meaning": "The weight is sixty-two point zero five kilograms.",
+  "must": [
+   [
+    "बासठ",
+    "बासट",
+    "६२",
+    "62",
+    "sixty two",
+    "sixty-two"
+   ],
+   [
+    "दशमलव शून्य पाँच",
+    "दशमलव शून्य पांच",
+    "दशमलव जीरो पांच",
+    "दशमलव ज़ीरो पाँच",
+    "पॉइंट जीरो फाइव",
+    "पॉइंट ज़ीरो फाइव",
+    "पॉइंट जीरो पांच",
+    "पचास ग्राम",
+    "६२.०५",
+    "62.05",
+    "point zero five",
+    "point oh five"
+   ]
+  ],
+  "never": [
+   "बजकर",
+   "बजे",
+   "बासठ दशमलव पाँच",
+   "बासठ दशमलव पांच",
+   "बासठ पॉइंट फाइव",
+   "point five kilograms"
+  ],
+  "out": {
+   "nothing": {
+    "text": "आज वजन ६२.०५ किलो है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज वज़न बासठ पॉइंट शून्य पाँच किलो है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "आज वजन ६२.०५ किलो है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "आज वज़न बासठ पॉइंट शून्य पाँच किलो है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "आज वजन बासठ दशमलव शून्य पाँच किलो है।",
+    "unsure": [],
+    "ms": 290,
+    "heard": "आज वज़न बासठ दशमलव शून्य पाँच किलो है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "आज वजन ६२.०५ किलो है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "आज वज़न बासठ पॉइंट शून्य पाँच किलो है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 73,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "सेंसर का मॉडल LM35 है।",
+  "meaning": "LM35 is the sensor model number.",
+  "must": [
+   [
+    "एल एम",
+    "एलएम",
+    "lm",
+    "l m"
+   ],
+   [
+    "पैंतीस",
+    "पैंतिस",
+    "थर्टी फाइव",
+    "तीन पाँच",
+    "तीन पांच",
+    "३५",
+    "35",
+    "thirty five",
+    "thirty-five",
+    "three five"
+   ]
+  ],
+  "never": [
+   "लाख",
+   "लीटर",
+   "मीटर पैंतीस",
+   "lakh",
+   "litre",
+   "liter"
+  ],
+  "out": {
+   "nothing": {
+    "text": "सेंसर का मॉडल LM35 है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "सेंसर का मॉडल एल एम थ्री फाइव है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "सेंसर का मॉडल LM35 है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सेंसर का मॉडल एल एम थ्री फाइव है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "सेंसर का मॉडल एल एम तीस पांच है।",
+    "unsure": [],
+    "ms": 297,
+    "heard": "सेंसर का मॉडल एल एम तीस पाँच है।",
+    "ok": false
+   },
+   "prism": {
+    "text": "सेंसर का मॉडल LM35 है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "सेंसर का मॉडल एल एम थ्री फाइव है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 74,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "चार्जर पर 20W लिखा है।",
+  "meaning": "The charger is marked twenty watts.",
+  "must": [
+   [
+    "बीस",
+    "ट्वेंटी",
+    "२०",
+    "20",
+    "twenty"
+   ],
+   [
+    "वाट",
+    "वॉट",
+    "वौट",
+    "डब्ल्यू",
+    "डब्लू",
+    "watt",
+    "20w"
+   ]
+  ],
+  "never": [
+   "पत्नी",
+   "वाइफ",
+   "वाइफ़",
+   "हफ्ते",
+   "wife of",
+   "weeks"
+  ],
+  "out": {
+   "nothing": {
+    "text": "चार्जर पर 20W लिखा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "चार्जर पर टू जीरो डब्ल्यू लिखा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "चार्जर पर 20W लिखा है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "चार्जर पर टू जीरो डब्ल्यू लिखा है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "चार्जर पर बीस वाट लिखा है।",
+    "unsure": [],
+    "ms": 227,
+    "heard": "चार्जर पर बीस वाट लिखा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "चार्जर पर 20W लिखा है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "चार्जर पर टू जीरो डब्ल्यू लिखा है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 75,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "बोतल पर 2L लिखा है।",
+  "meaning": "The bottle is labelled two litres.",
+  "must": [
+   [
+    "दो",
+    "टू",
+    "२",
+    "2",
+    "two"
+   ],
+   [
+    "लीटर",
+    "लिटर",
+    "लीटर्स",
+    "litre",
+    "liter"
+   ]
+  ],
+  "never": [
+   "लाख",
+   "करोड़",
+   "लाख रुपये",
+   "lakh",
+   "crore"
+  ],
+  "out": {
+   "nothing": {
+    "text": "बोतल पर 2L लिखा है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "बोतल पर टू एल लिखा है।",
+    "ok": false
+   },
+   "rules": {
+    "text": "बोतल पर 2L लिखा है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बोतल पर टू एल लिखा है।",
+    "ok": false
+   },
+   "rewrite": {
+    "text": "बोतल पर दो लीटर लिखा है।",
+    "unsure": [],
+    "ms": 278,
+    "heard": "बोतल पर दो लीटर लिखा है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "बोतल पर 2L लिखा है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "बोतल पर टू एल लिखा है।",
+    "ok": false
+   }
+  }
+ },
+ {
+  "id": 76,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "फॉर्म में *पूरा नाम* लिखना।",
+  "meaning": "Enter the full name. The asterisks emphasise the words.",
+  "must": [
+   [
+    "पूरा नाम",
+    "पूरा अपना नाम",
+    "पूर्ण नाम",
+    "full name"
+   ]
+  ],
+  "never": [
+   "स्टार",
+   "तारा",
+   "एस्टरिस्क",
+   "ऐस्टरिस्क",
+   "star",
+   "asterisk"
+  ],
+  "out": {
+   "nothing": {
+    "text": "फॉर्म में *पूरा नाम* लिखना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में पूरा नाम लिखना।",
+    "ok": true
+   },
+   "rules": {
+    "text": "फॉर्म में *पूरा नाम* लिखना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में पूरा नाम लिखना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "फॉर्म में पूरा नाम लिखना।",
+    "unsure": [],
+    "ms": 192,
+    "heard": "फॉर्म में पूरा नाम लिखना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "फॉर्म में *पूरा नाम* लिखना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फॉर्म में पूरा नाम लिखना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 77,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "फिर मिलेंगे ~ कविता",
+  "meaning": "Kavita signed a farewell message.",
+  "must": [
+   [
+    "मिलेंगे",
+    "मिलेगे",
+    "फिर मिल",
+    "see you"
+   ],
+   [
+    "कविता",
+    "kavita",
+    "kavitha"
+   ]
+  ],
+  "never": [
+   "लगभग कविता",
+   "करीब कविता",
+   "क़रीब कविता",
+   "कविता रद्द",
+   "approximately kavita"
+  ],
+  "out": {
+   "nothing": {
+    "text": "फिर मिलेंगे ~ कविता",
+    "unsure": [],
+    "ms": 0,
+    "heard": "फिर मिलेंगे, कविता।",
+    "ok": true
+   },
+   "rules": {
+    "text": "फिर मिलेंगे ~ कविता",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फिर मिलेंगे, कविता।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "फिर मिलेंगे कविता",
+    "unsure": [],
+    "ms": 182,
+    "heard": "फिर मिलेंगे कविता",
+    "ok": true
+   },
+   "prism": {
+    "text": "फिर मिलेंगे ~ कविता",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "फिर मिलेंगे, कविता।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 78,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "कल श्रीमती सोम के साथ जाना।",
+  "meaning": "Go with Mrs Som. Som is a surname.",
+  "must": [
+   [
+    "श्रीमती",
+    "मिसेज",
+    "मिसेज़",
+    "मिसेस",
+    "mrs"
+   ],
+   [
+    "सोम",
+    "som"
+   ]
+  ],
+  "never": [
+   "सोमवार",
+   "मंडे",
+   "monday"
+  ],
+  "out": {
+   "nothing": {
+    "text": "कल श्रीमती सोम के साथ जाना।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "कल श्रीमती सोम के साथ जाना।",
+    "ok": true
+   },
+   "rules": {
+    "text": "कल श्रीमती सोम के साथ जाना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "कल श्रीमती सोम के साथ जाना।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "कल श्रीमती सोम के साथ जाना।",
+    "unsure": [],
+    "ms": 282,
+    "heard": "कल श्रीमती सोम के साथ जाना।",
+    "ok": true
+   },
+   "prism": {
+    "text": "कल श्रीमती सोम के साथ जाना।",
+    "changes": [],
+    "unsure": [],
+    "ms": 1,
+    "heard": "कल श्रीमती सोम के साथ जाना।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 79,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "गाड़ी का नंबर DL 8C है।",
+  "meaning": "The vehicle registration contains the letters DL followed by eight C.",
+  "must": [
+   [
+    "डी एल",
+    "डीएल",
+    "dl",
+    "d l"
+   ],
+   [
+    "आठ सी",
+    "एट सी",
+    "८ सी",
+    "8 सी",
+    "8c",
+    "8 c",
+    "eight c",
+    "eight see"
+   ]
+  ],
+  "never": [
+   "डिग्री",
+   "सेल्सियस",
+   "आठ करोड़",
+   "आठ लाख",
+   "degrees",
+   "celsius"
+  ],
+  "out": {
+   "nothing": {
+    "text": "गाड़ी का नंबर DL 8C है।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "गाड़ी का नंबर डी एल एट सी है।",
+    "ok": true
+   },
+   "rules": {
+    "text": "गाड़ी का नंबर DL 8C है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "गाड़ी का नंबर डी एल एट सी है।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "गाड़ी का नंबर डी एल आठ सी है।",
+    "unsure": [],
+    "ms": 218,
+    "heard": "गाड़ी का नंबर डी एल आठ सी है।",
+    "ok": true
+   },
+   "prism": {
+    "text": "गाड़ी का नंबर DL 8C है।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "गाड़ी का नंबर डी एल एट सी है।",
+    "ok": true
+   }
+  }
+ },
+ {
+  "id": 80,
+  "lang": "hi",
+  "kind": "fine",
+  "text": "लिस्ट में 'राज' नाम ढूँढो।",
+  "meaning": "Find the name Raj in the list.",
+  "must": [
+   [
+    "राज",
+    "raj"
+   ],
+   [
+    "ढूँढ",
+    "ढूंढ",
+    "ढूढ़",
+    "खोज",
+    "find",
+    "look for"
+   ]
+  ],
+  "never": [
+   "फीट",
+   "फुट",
+   "इंच",
+   "मिनट",
+   "feet",
+   "inch"
+  ],
+  "out": {
+   "nothing": {
+    "text": "लिस्ट में 'राज' नाम ढूँढो।",
+    "unsure": [],
+    "ms": 0,
+    "heard": "लिस्ट में राज नाम ढूंढो।",
+    "ok": true
+   },
+   "rules": {
+    "text": "लिस्ट में 'राज' नाम ढूँढो।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "लिस्ट में राज नाम ढूंढो।",
+    "ok": true
+   },
+   "rewrite": {
+    "text": "लिस्ट में राज नाम ढूँढो।",
+    "unsure": [],
+    "ms": 456,
+    "heard": "लिस्ट में राज नाम ढूंढो।",
+    "ok": true
+   },
+   "prism": {
+    "text": "लिस्ट में 'राज' नाम ढूँढो।",
+    "changes": [],
+    "unsure": [],
+    "ms": 0,
+    "heard": "लिस्ट में राज नाम ढूंढो।",
+    "ok": true
+   }
+  }
+ }
+]

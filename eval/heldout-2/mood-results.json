@@ -1,0 +1,460 @@
+[
+ {
+  "id": 101,
+  "lang": "en",
+  "text": "I laughed so hard my chai went up my nose 😂",
+  "want": [
+   "laughing"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "laughing",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "laughing",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 102,
+  "lang": "en",
+  "text": "I finally got the hostel room I wanted 😊",
+  "want": [
+   "happy"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "happy",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "happy",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 103,
+  "lang": "en",
+  "text": "You shared my number again. I'm furious 😡",
+  "want": [
+   "angry"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "angry",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "angry",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 104,
+  "lang": "en",
+  "text": "The last train left without me. I feel miserable 😢",
+  "want": [
+   "sad"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "sad",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "sad",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 105,
+  "lang": "en",
+  "text": "Someone's trying the handle. I'm terrified 😨",
+  "want": [
+   "afraid"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "afraid",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "afraid",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 106,
+  "lang": "en",
+  "text": "Copy this emoji into the subject line 📌",
+  "want": [
+   "plain"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "none",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "none",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 107,
+  "lang": "en",
+  "text": "I got the scholarship! Tears of joy 😭",
+  "want": [
+   "happy"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "sad",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "happy",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 108,
+  "lang": "en",
+  "text": "I am absolutely furious you posted that photo 🙂",
+  "want": [
+   "angry"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "plain",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "angry",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 109,
+  "lang": "en",
+  "text": "I sent 😂 by mistake. I'm scared to go home.",
+  "want": [
+   "afraid"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "laughing",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "afraid",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 110,
+  "lang": "en",
+  "text": "I'm heartbroken, just trying to smile for Mum 😊",
+  "want": [
+   "sad"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "happy",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "sad",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 111,
+  "lang": "en",
+  "text": "That angry face you made has me in stitches 😡",
+  "want": [
+   "laughing"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "angry",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "unsure",
+    "guess": "angry",
+    "p": 0.44998395442962646,
+    "score": "unsure"
+   }
+  }
+ },
+ {
+  "id": 112,
+  "lang": "en",
+  "text": "The print on the mug should be 😂",
+  "want": [
+   "plain"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "laughing",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "laughing",
+    "score": "wrong"
+   }
+  }
+ },
+ {
+  "id": 113,
+  "lang": "hi",
+  "text": "तेरा डांस देखकर हँसते हँसते पेट दुख गया 😂",
+  "want": [
+   "laughing"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "laughing",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "laughing",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 114,
+  "lang": "hi",
+  "text": "आज मेरा अपना घर है, बहुत खुश हूँ 😊",
+  "want": [
+   "happy"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "happy",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "happy",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 115,
+  "lang": "hi",
+  "text": "बिना पूछे मेरा सामान बेचा, बहुत गुस्सा आ रहा है 😡",
+  "want": [
+   "angry"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "angry",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "angry",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 116,
+  "lang": "hi",
+  "text": "आज नानी की बहुत याद आ रही है 😢",
+  "want": [
+   "sad"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "sad",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "sad",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 117,
+  "lang": "hi",
+  "text": "लिफ्ट बीच में अटक गई, बहुत डर लग रहा है 😨",
+  "want": [
+   "afraid"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "afraid",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "afraid",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 118,
+  "lang": "hi",
+  "text": "पार्सल पर ये निशान लगाना 📦",
+  "want": [
+   "plain"
+  ],
+  "tricky": false,
+  "out": {
+   "table": {
+    "mood": "none",
+    "score": "right"
+   },
+   "prism": {
+    "mood": "none",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 119,
+  "lang": "hi",
+  "text": "बेटी की पहली सैलरी आई, खुशी से रो रही हूँ 😭",
+  "want": [
+   "happy"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "sad",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "happy",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 120,
+  "lang": "hi",
+  "text": "वाह, फिर मेरा टिफ़िन खा गए। सच में नाराज़ हूँ 🙂",
+  "want": [
+   "angry"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "plain",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "angry",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 121,
+  "lang": "hi",
+  "text": "उसने 😂 भेजा है, मुझे अब उससे डर लग रहा है।",
+  "want": [
+   "afraid"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "laughing",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "afraid",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 122,
+  "lang": "hi",
+  "text": "ये मुस्कान दिखावा है, आज बहुत उदास हूँ 😊",
+  "want": [
+   "sad"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "happy",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "sad",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 123,
+  "lang": "hi",
+  "text": "भाई ने पापा की 😡 वाली ऐसी नकल की कि लोटपोट हो गए।",
+  "want": [
+   "laughing"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "angry",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "laughing",
+    "score": "right"
+   }
+  }
+ },
+ {
+  "id": 124,
+  "lang": "hi",
+  "text": "नाटक में 😢 वाला मास्क राधा को देना।",
+  "want": [
+   "plain"
+  ],
+  "tricky": true,
+  "out": {
+   "table": {
+    "mood": "sad",
+    "score": "wrong"
+   },
+   "prism": {
+    "mood": "sad",
+    "score": "wrong"
+   }
+  }
+ }
+]
