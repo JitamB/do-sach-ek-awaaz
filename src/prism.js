@@ -9,3 +9,10 @@ export async function prism(text, spans) {
   const { answers } = await decideRaw(text, questions);
   return spans.map((_, i) => ({ label: answers[`s${i}`].choice, p: answers[`s${i}`].probabilities[answers[`s${i}`].choice] }));
 }
+
+// Did the meaning survive? Compares what was typed with what a listener wrote down.
+export async function kept(typed, heard) {
+  const { answers: { q } } = await decideRaw(`Typed: ${typed}\nHeard: ${heard}`, { q: { type: 'choice', instructions: 'A voice read the typed message aloud and a listener wrote down what they heard. Numbers and short forms may be spelled out, and names may be spelled differently. Did the meaning survive?',
+    criteria: { same: 'The heard words carry the same meaning as the typed message', lost: 'A word, symbol, number or "not" is missing or changed, so the meaning is different or unclear' } } });
+  return q.choice === 'same' && q.probabilities.same >= 0.65;
+}

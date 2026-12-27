@@ -69,6 +69,8 @@ const FINDERS = [
   [/\bw\/o\b/gi, () => ({ text: 'without', label: 'without' })],
   [/\band\/or\b/gi, () => ({ text: 'and or', label: 'or' })],
   [/(?<![A-Za-z0-9])([+\-−–])ve\b/gi, (m, hi) => { const k = m[1] === '+' ? 'positive' : 'negative'; return { text: WORDS[k][+hi], label: k }; }],
+  // O-ve, AB +ve : a blood group
+  [/(?<=(?:^|[^A-Za-z\u0900-\u097f])(?:AB|A|B|O|एबी|ए|बी|ओ))\s?([+\-−–])\s?ve\b/g, (m, hi) => { const k = m[1] === '+' ? 'positive' : 'negative'; return { text: ` ${WORDS[k][+hi]}`, label: k }; }],
   [new RegExp(`([${N}]+)?\\s?([½¼¾⅓⅔])`, 'g'), (m, hi) => ({ text: (m[0].startsWith(' ') ? ' ' : '') + fraction(m[1], m[2], hi), label: 'fraction' })],
   [new RegExp(`(?<![${N}${L}.])\\.(?=[${N}])`, 'g'), () => ({ text: '0.', label: 'decimal' })],
   [/(?<![A-Za-z\u0900-\u097f])(mc|[µμ])(g|l|m|s)(?![A-Za-z])/gi, (m, hi) => /^mc$/i.test(m[1]) && !/g/i.test(m[2]) ? null :
@@ -139,7 +141,7 @@ export function find(text, mood = false) {
 
 // decide(text, spans) -> one { label, p } per unclear span. Below `minP`, the symbol is reported, not guessed.
 // With `mood`, a mood emoji also becomes a stage direction for voices that can act.
-export async function repair(input, decide = rules, minP = 0, { mood = false } = {}) {
+export async function repair(input, decide = rules, minP = 0, { mood = false, parts = false } = {}) {
   const text = plainLetters(input), spans = find(text, mood), open = spans.filter(s => s.options);
   const picks = open.length ? await decide(text, open) : [];
   open.forEach((s, i) => { s.p = picks[i].p ?? 1; s.label = picks[i].label; s.unsure = s.p < minP; s.text = s.unsure ? null : s.write(s.label); });
@@ -151,7 +153,23 @@ export async function repair(input, decide = rules, minP = 0, { mood = false } =
   const acted = spans.find(s => s.mood && s.text != null);
   if (changes.length) out = out.replace(/ {2,}/g, ' ').replace(/ ([,.;:!?।])/g, '$1').trim();
   if (acted) out = TAGS[acted.label] + out;
-  return { text: out, changes, ...(mood && { mood: acted?.label }), unsure: spans.filter(s => s.unsure).map(s => ({ symbol: s.raw.trim(), options: s.options, guess: s.label, p: s.p })) };
+  return { text: out, changes, ...(mood && { mood: acted?.label }), ...(parts && { parts: split(input, text, spans) }), unsure: spans.filter(s => s.unsure).map(s => ({ symbol: s.raw.trim(), options: s.options, guess: s.label, p: s.p })) };
+}
+
+// The message cut into pieces for showing: plain strings, { from, to }, { from, mood } and { unsure }.
+function split(input, text, spans) {
+  const a = input.split(/(\s+)/), b = text.split(/(\s+)/), same = a.length === b.length, out = [];
+  let p = 0; const words = b.map((w, i) => { const s = p; p += w.length; return { s, e: p, was: same ? a[i] : w, now: w }; });
+  const add = x => { const last = out.at(-1), gap = out.at(-2);
+    if (typeof x === 'string') { if (x) typeof last === 'string' ? out[out.length - 1] += x : out.push(x); }
+    else if (x.letters && last === ' ' && gap?.letters) { out.pop(); gap.from += ' ' + x.from; gap.to += ' ' + x.to; } else out.push(x); };
+  const plain = (s, e) => words.forEach(w => { if (w.e <= s || w.s >= e) return; if (w.was !== w.now && w.s >= s && w.e <= e) add({ from: w.was, to: w.now, letters: true }); else add(text.slice(Math.max(s, w.s), Math.min(e, w.e))); });
+  let at = 0;
+  for (const s of spans) {
+    plain(at, s.start); at = s.end; const raw = s.raw.trim(), whole = words.find(w => w.s === s.start && w.e === s.end), from = whole?.was ?? raw, lead = s.raw.match(/^\s*/)[0], tail = s.raw.slice(lead.length + raw.length);
+    add(lead); if (s.unsure) add({ unsure: from }); else if (s.mood && s.label !== 'plain') add({ from, mood: s.label }); else if (s.mood || s.text == null || s.text.trim() === from) add(from); else add({ from, to: s.text.trim() }); add(tail);
+  }
+  plain(at, text.length); return out.map(({ letters, ...x }, i) => typeof out[i] === 'string' ? out[i] : x);
 }
 
 // The no-AI option: the best guess ordinary code can make from nearby words.

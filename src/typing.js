@@ -50,6 +50,8 @@ export const TYPING = [
     if (!raw.startsWith('0') && !m[0].includes(':') && !/(?:\b(?:at|by|from|till|until|around)|@|:)\s*$/i.test(s.slice(0, m.index)) && !m[5] && !/^\s+(?:से|तक|पर)/.test(s.slice(m.index + m[0].length)) && m[1]) return null;
     return { text: m[3] ? `${h % 12 || 12}:${min}` : clock(h, min, hi, s), label: 'time' }; }],
   [/\b(Mon|Tues?|Wed|Thu(?:rs?)?|Fri|Sat|Sun)\.(?=(\s+[a-z0-9(\u0900-\u097f]|,|\s*$|\s+(?:and|to)\b|\s*[-–]))/g, (m, hi, s) => ({ text: DAYS[m[1]] + (/^\s*$/.test(s.slice(m.index + m[0].length)) ? '.' : ''), label: 'day' })],
+  // Dont, wasnt : the voice can lose the "not"
+  [/\b(do|does|did|is|are|was|were|has|have|had|could|should|would|must|ca|wo)nt\b/gi, m => ({ text: `${m[1]}n't`, label: 'short' })],
   // Money and measures
   [new RegExp(`((?:₹|Rs\\.?|INR)\\s?[${N}][${N},.]*)\\s?(L|lacs?|Cr|cr)\\b(?!\\s?per)`, 'g'), (m, hi) => ({ text: `${m[1]} ${/^c/i.test(m[2]) ? ['crore', 'करोड़'][+hi] : ['lakh', 'लाख'][+hi]}`, label: 'unit' })],
   [new RegExp(`(₹|Rs\\.?)\\s?[-−–](?=[${N}])`, 'g'), (m, hi) => ({ text: `${['minus', 'माइनस'][+hi]} ${m[1]}`, label: 'minus' })],

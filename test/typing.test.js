@@ -9,7 +9,7 @@ test('everyday typing with one clear reading', async () => {
     ['Turn ⬅️ at the temple.', 'Turn left at the temple.'], ['🔵 गोली लेना, 🔴 नहीं।', 'नीली गोली लेना, लाल नहीं।'], ['Sharma family had a baby 👦', 'Sharma family had a baby boy'], ['Rating: ★★★★☆', 'Rating: 4 out of 5 stars'],
     ['Meet at 7.05 pm.', 'Meet at 7:05 pm.'], ['Bus at 0010 hrs.', 'Bus at 12:10 am.'], ['Bus at 1730 hrs', 'Bus at 5:30 pm'], ['The flat costs ₹10L.', 'The flat costs ₹10 lakh.'], ['Balance: ₹-1,200', 'Balance: minus ₹1,200'],
     ['The pipe is 5" wide.', 'The pipe is 5 inches wide.'], ["Order a 5' rod.", 'Order a 5 feet rod.'], ['Add 1 tsp chilli.', 'Add 1 teaspoon chilli.'], ['Closed on Tue.', 'Closed on Tuesday.'], ['Closed Sat. and Sun.', 'Closed Saturday and Sunday.'],
-    ['Ravi S/o Mohan', 'Ravi son of Mohan'], ['Rina W/o Mohan', 'Rina wife of Mohan'], ['tea w/o sugar', 'tea without sugar'], ['Symptoms: fever [cough]', 'Symptoms: fever (cough)'], ['OTP IS NOT 5 JAN', 'OTP is not 5 January'], ['মন্দিরে ⬅️ যাও', 'মন্দিরে ⬅️ যাও']]) await eq(a, b);
+    ['Ravi S/o Mohan', 'Ravi son of Mohan'], ['Need O-ve blood', 'Need O negative blood'], ['He is AB+ve', 'He is AB positive'], ['Dont be late', "Don't be late"], ['I cant come', "I can't come"], ['Rina W/o Mohan', 'Rina wife of Mohan'], ['tea w/o sugar', 'tea without sugar'], ['Symptoms: fever [cough]', 'Symptoms: fever (cough)'], ['OTP IS NOT 5 JAN', 'OTP is not 5 January'], ['মন্দিরে ⬅️ যাও', 'মন্দিরে ⬅️ যাও']]) await eq(a, b);
 });
 test('ordinary typing stays untouched', async () => {
   for (const s of ['She is 5\'6" tall.', 'She said "I am 5" and left.', 'The score is 7.05.', 'The tank holds 10L.', 'He sat. We left.', 'Do *not* call him.', 'World War II', 'Your OTP is 4521.', 'Vehicle WB02AB1001', 'Class of \'99', 'Temperature 38°C', 'Your order is ready 📦 box']) await eq(s, s);
@@ -31,4 +31,13 @@ test('mood is added only when asked for and only when sure', async () => {
   await eq('कल मत आना 😂', '[LAUGH] कल मत आना', pick('laughing'), { mood: true }); await eq('कल मत आना 😡', '<angry>कल मत आना', pick('angry'), { mood: true }); await eq('Thank you 🙏', 'Thank you', pick('plain'), { mood: true });
   await eq('कल मत आना 😂', 'कल मत आना 😂');
   const r = await repair('Late again 👏', async (t, s) => s.map(() => ({ label: 'happy', p: 0.4 })), 0.65, { mood: true }); assert.equal(r.text, 'Late again 👏'); assert.equal(r.unsure.length, 1);
+});
+test('the message can be shown in pieces: what was lost and what replaces it', async () => {
+  const parts = async (t, d, mood) => (await repair(t, d ?? never, 0, { parts: true, mood })).parts;
+  assert.deepEqual(await parts('𝓓𝓸 𝓷𝓸𝓽 pay online.'), [{ from: '𝓓𝓸 𝓷𝓸𝓽', to: 'Do not' }, ' pay online.']);
+  assert.deepEqual(await parts('Need O- blood', pick('negative')), ['Need O', { from: '-', to: 'negative' }, ' blood']);
+  assert.deepEqual(await parts('PAYMENT FAILED'), [{ from: 'PAYMENT', to: 'Payment' }, ' ', { from: 'FAILED', to: 'failed' }]);
+  assert.deepEqual(await parts('Do 𝗡𝗢𝗧 go'), ['Do ', { from: '𝗡𝗢𝗧', to: 'not' }, ' go']);
+  assert.deepEqual(await parts('कल मत आना 😡', pick('angry'), true), ['कल मत आना ', { from: '😡', mood: 'angry' }]);
+  assert.deepEqual(await parts('Thanks 🙏', pick('plain'), true), ['Thanks 🙏']); assert.deepEqual(await parts('See you at 5.'), ['See you at 5.']);
 });
