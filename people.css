@@ -31,13 +31,18 @@
 .bubble::after { content: ""; position: absolute; left: 50%; bottom: -22px; border: 14px solid transparent; border-top: 24px solid #fff; border-bottom: 0; transform: translateX(-50%); }
 .bubble span { opacity: .16; transition: opacity .12s; } .bubble span.said { opacity: 1; } .bubble .fine { font-weight: 500; margin: 6px auto 0; line-height: 1.3; }
 .act[data-phase=explain] .bubble, .act[data-phase=explain] .scene { display: none; }
-.story { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 16px; padding: 0 22px min(30vh, 290px); }
-.act .msg { font-size: clamp(34px, 8.4vw, 68px); } .act .ring.small { width: min(34vw, 17vh, 150px); } .act #note { min-height: 0; } .act .go.wait { visibility: hidden; }
+.story { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: safe center; text-align: center; gap: 16px; padding: 0 22px min(30vh, 290px); }
+.act .msg { font-size: clamp(34px, min(8.4vw, 7vh), 68px); } .act .ring.small { width: min(34vw, 17vh, 150px); } .act #note { min-height: 0; } .act .go.wait { visibility: hidden; }
 .act[data-phase=talk] .story { visibility: hidden; }
 .skip { position: absolute; z-index: 3; right: 14px; bottom: 10px; min-height: 44px; padding: 8px 14px 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; border-radius: 12px; background: #fff; color: #17193d; }
 @keyframes rise { from { transform: translate(-50%, 60px); opacity: 0; } }
+/* The repair: the old symbol is crossed out and the new word is written under it */
+.pair { display: inline-grid; justify-items: center; row-gap: .12em; } .pair .sym { position: relative; }
+.new { width: 0; display: flex; justify-content: center; white-space: nowrap; line-height: 1; } .new b { font-weight: 800; background: #fff; color: #17193d; border-radius: .2em; padding: .2em .24em .04em; clip-path: inset(0 100% 0 0); } .mend .new b { clip-path: inset(0); transition: clip-path .6s .6s steps(14); }
+.mood .new { font-size: .55em; }
+.cross { position: absolute; inset: -14%; width: 128%; height: 128%; overflow: visible; clip-path: inset(-20% -20% -20% 120%); } .cross path { fill: none; stroke: #17193d; stroke-width: 7; stroke-linecap: round; vector-effect: non-scaling-stroke; } .mend .cross { clip-path: inset(-20%); transition: clip-path .35s .05s linear; } .pair .sym { transition: background .4s; } .mend .pair .sym:not(.emo) { background: #a50f50; }
 
-.heart { position: absolute; left: 0; top: 30%; width: 100%; height: 22%; } .heart path { fill: none; stroke: #fff; stroke-width: 5; vector-effect: non-scaling-stroke; stroke-dasharray: 1; animation: trace 2.6s linear; } @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.heart { position: absolute; left: 0; top: 30%; width: 100%; height: 22%; } .heart path { fill: none; stroke: #fff; stroke-width: 5; vector-effect: non-scaling-stroke; } .heart { animation: trace 2.6s linear; } @keyframes trace { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 .scene i { position: absolute; top: -20px; width: 11px; height: 18px; background: var(--c); transform: rotate(var(--r)); animation: fall 2.4s var(--d) cubic-bezier(.3, .1, .7, 1) forwards; } @keyframes fall { to { top: 105%; transform: rotate(calc(var(--r) + 620deg)); } }
 /* Power cut: only the eyes are left */
 body:has(.dark) { --bg: #06071a; transition: none; } .act.dark { animation: cut .5s steps(1); } @keyframes cut { 0%, 40% { background: var(--two); } 20%, 60% { background: #06071a; } }
@@ -47,8 +52,9 @@ body:has(.dark) { --bg: #06071a; transition: none; } .act.dark { animation: cut 
 @keyframes slipper { 0% { opacity: 1; transform: translate(60%, -20%) scale(.12) rotate(-200deg); } 48% { opacity: 1; transform: translate(-50%, -50%) scale(1.5) rotate(20deg); } 80% { opacity: 1; transform: translate(-50%, -46%) scale(1.45) rotate(16deg); } 100% { opacity: 1; transform: translate(-50%, 130%) scale(1.4) rotate(30deg); } }
 @keyframes thump { 20% { transform: translate(-12px, 8px); } 45% { transform: translate(10px, -8px); } 70% { transform: translate(-6px, 4px); } }
 
-/* Listening: the sender peeks over the edge. End: everyone is happy. */
+/* Listening: the sender peeks over the edge */
 .listening main { overflow: hidden; } .listening .mid { padding-bottom: 17vh; } .peek { position: fixed; left: 50%; bottom: 0; height: 36vh; transform: translate(-50%, 57%); animation: peek .6s cubic-bezier(.3, 1.4, .5, 1); pointer-events: none; } @keyframes peek { from { transform: translate(-50%, 110%); } }
 .listening .ring { width: min(72vw, 40vh, 380px); }
-.mid:has(.crowd) { gap: 16px; padding-bottom: 8px; } .mid:has(.crowd) h1 { font-size: clamp(33px, 5vw, 48px); } .mid:has(.crowd) .fine { max-width: 40em; } .crowd { display: flex; justify-content: center; gap: 6px; height: 76px; margin-top: 8px; } .crowd .person { width: 62px; } .crowd .person:nth-child(even) .head { animation-delay: .3s; }
-@media (max-height: 640px) { .act[data-phase=explain] .who { height: 21vh; } .story { padding-bottom: 21vh; gap: 10px; } .crowd { display: none; } .listening .ring { width: 36vh; } }
+.crowd { display: flex; justify-content: center; } .crowd .person:nth-child(even) .head { animation-delay: .3s; }
+@media (min-aspect-ratio: 1/1) { .act[data-phase=explain] .who { height: 25vh; } .story { padding-bottom: 25vh; gap: 12px; } }
+@media (max-height: 640px) { .act[data-phase=explain] .who { height: 21vh; } .story { padding-bottom: 21vh; gap: 10px; } .listening .ring { width: 36vh; } }

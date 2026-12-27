@@ -11,6 +11,7 @@ const FX = {
   mood: () => noise(0, .7, 3000, 6000, .12),                                                                    // steam
   off: () => { noise(0, .06, 2500, 1500, .3); tone(300, 40, .03, .7, 'sawtooth', .07); },                       // power cut
   throw: () => { noise(0, .55, 400, 2600, .25); noise(.56, .16, 260, 90, .9); tone(130, 50, .56, .18, 'sine', .3); },   // slipper
+  write: () => { noise(.05, .3, 2600, 1700, .16); for (let i = 0; i < 5; i++) noise(.62 + i * .1, .08, 3200, 2300, .1); },   // pen
   win: () => { tone(660, 660, 0, .12, 'triangle', .14); tone(880, 880, .12, .12, 'triangle', .14); tone(1320, 1320, .24, .3, 'triangle', .14); },
 };
 export const sound = name => { if (ctx) FX[name]?.(); };

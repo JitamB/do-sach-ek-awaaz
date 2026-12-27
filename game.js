@@ -2,6 +2,8 @@ import clips from './rounds.js';
 import lines from './lines.js';
 import people from './people.js';
 import { sound, wake } from './sounds.js';
+import wall from './wall.js';
+import { results } from './results.js';
 
 const art = (w, inner) => `<svg class="art" viewBox="-3 -3 ${w + 6} 86" aria-hidden="true">${inner}</svg>`;
 const coins = cls => art(154, [0, 54, 108].map((x, i) => Array.from({ length: i + 2 }, (_, k) => `<rect class="${cls}" x="${x}" y="${64 - k * 19}" width="46" height="13" rx="6"/>`).join('')).join(''));
@@ -18,11 +20,11 @@ const ROUNDS = [
     text: ['Patient needs O', '-', '\u00a0blood.'], fixed: ['Patient needs O ', 'negative', ' blood.'], with: ['O negative', bag('−')], without: ['O positive', bag('+')] },
   { id: 'bank', from: 'From your bank.', ask: 'Have it, or owe it?', at: 0, why: 'the voice skipped the minus.', fix: 'The fix: write it as a word.', text: ['Your account balance is ', '-', '₹1,200.'], fixed: ['Your account balance is ', 'minus', ' ₹1,200.'],
     with: ['You owe ₹1,200', coins('d')], without: ['You have ₹1,200', coins('f')] },
-  { id: 'pay', from: 'From your electricity office.', ask: 'Pay online?', at: 1, why: 'the voice can’t read fancy letters.', fix: 'The fix: use plain letters.', text: ['', '𝗗𝗼 𝗻𝗼𝘁', ' pay online.'], fixed: ['', 'Do not', ' pay online.'],
+  { id: 'pay', from: 'From your electricity office.', ask: 'Pay online?', at: 1, why: 'the voice can’t read fancy letters.', fix: 'The fix: use plain letters.', text: ['', '𝓓𝓸 𝓷𝓸𝓽', ' pay online.'], fixed: ['', 'Do not', ' pay online.'],
     with: ['Don’t pay online', phone(true)], without: ['Pay online', phone()] },
-  { id: 'milk', from: 'From your mom, in Hindi.', ask: 'How much milk?', at: 0, why: 'the voice skipped the half.', fix: 'The fix: write it as a word.', text: ['दूध 1', '½', ' लीटर लाना।'], fixed: ['दूध ', 'डेढ़', ' लीटर लाना।'],
+  { id: 'milk', from: 'From your mom, in Hindi.', ask: 'How much milk?', at: 0, why: 'the voice skipped the half.', fix: 'The fix: write it as a word.', text: ['दूध ', '1½', ' लीटर लाना।'], fixed: ['दूध ', 'डेढ़', ' लीटर लाना।'],
     with: ['1½ litres', art(118, bottle(0, true) + bottle(64))], without: ['1 litre', art(54, bottle(0, true))] },
-  { id: 'mood', from: 'From your friend.', ask: 'How do they feel?', at: 1, why: 'the voice skipped the emoji.', fix: 'The fix: let the voice act it.', other: '😂', text: ['You forgot my birthday ', '😡', ''], fixed: ['You forgot my birthday ', '😡', ''],
+  { id: 'mood', from: 'From your friend.', ask: 'How do they feel?', at: 1, why: 'the voice skipped the emoji.', fix: 'The fix: let the voice act it.', other: '😂', acts: ['angry voice', 'laughing voice'], text: ['You forgot my birthday ', '😡', ''], fixed: ['You forgot my birthday ', '😡', ''],
     with: ['Angry', face('😡')], without: ['Joking', face('😂')], extra: [['Sad', face('😢')], ['Neutral', face('😐')]] },
 ];
 
@@ -31,6 +33,7 @@ const $ = s => stage.querySelector(s), $$ = s => [...stage.querySelectorAll(s)];
 const say = t => { const n = $('#note'); if (n) n.textContent = t; };
 
 const player = new Audio();   // one element, unlocked by the first tap, so the automatic part also plays on phones
+const log = [];   // right, wrong or cant, for the last page
 let stop = () => {}, timers = [];
 const later = (f, ms) => timers.push(setTimeout(f, ms));
 function play(clip, el, onTime = () => {}) {
@@ -81,19 +84,20 @@ function choose(n) {
 // The person who sent the message reacts out loud. Then the twist, then the fix. It runs by itself; a tap skips ahead.
 const HEART = 'M0 60h60l12-14 12 14h22l10 14 16-70 16 84 12-28h40l12-14 12 14h22l10 14 16-70 16 84 12-28h40';
 const SCENE = {
-  blood: k => `<svg class="heart" viewBox="0 0 ${k === 'right' ? 380 : 800} 120" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="${HEART}${k === 'right' ? '' : 'h440'}"/></svg>`,
+  blood: k => `<svg class="heart" viewBox="0 0 ${k === 'right' ? 380 : 800} 120" preserveAspectRatio="none" aria-hidden="true"><path d="${HEART}${k === 'right' ? '' : 'h440'}"/></svg>`,
   milk: k => k === 'right' ? '' : '<svg class="slipper" viewBox="0 0 90 200" aria-hidden="true"><path d="M45 4c34 0 40 36 36 74-3 26-8 34-6 62 2 34-10 56-32 56S10 176 14 142c3-28-4-38-6-64C5 40 11 4 45 4z" fill="#2a2f9e"/><path d="M45 14c26 0 31 30 28 62-3 26-8 36-6 64 1 28-8 46-24 46s-24-16-21-44c3-28-4-40-6-66-2-32 3-62 29-62z" fill="#6c72d6"/><path d="M16 96c4-34 20-46 29-60 9 14 25 26 29 60" fill="none" stroke="#dc1268" stroke-width="11" stroke-linecap="round"/></svg>',
 };
 const confetti = () => Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;--c:${['#ffb31a', '#dc1268', '#fff', '#6c72d6'][i % 4]};--d:${(i * 13 % 20) / 20}s;--r:${i * 47 % 360}deg"></i>`).join('');
 
 function react(n, kind) {
+  log[n] = kind;
   const r = ROUNDS[n], line = lines[r.id][kind], good = kind === 'right', words = line.text.split(' ');
   show(`<div class="act ${r.id}" id="act" data-phase="talk"><div class="scene" aria-hidden="true">${SCENE[r.id]?.(kind) || ''}${good ? confetti() : ''}</div>
     <div class="bubble" role="status" aria-label="${line.text}"><p aria-hidden="true">${words.map(w => `<span>${w}</span>`).join(' ')}</p>${line.english ? `<p class="fine">${line.english}</p>` : ''}</div>
     <div class="story" id="story"></div><div class="who" id="who">${people[r.id]()}</div><button class="skip" id="skip">Skip</button></div>`, side(r.at), n);
   const act = $('#act'), who = $('.person'), spans = $$('.bubble span'); let over = false;
   who.classList.add(good ? 'happy' : 'angry'); sound(good ? 'win' : r.id);
-  const next = () => { if (over) return; over = true; stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
+  const next = () => { if (over) return; over = true; timers.forEach(clearTimeout); stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
   $('#skip').onclick = next;
   later(() => { who.classList.add('talking');
     play(line, who, (t, all) => { who.style.setProperty('--m', line.loud[Math.floor(t * 20)] ?? 0); spans.forEach((w, i) => w.classList.toggle('said', i / words.length < t / all * 1.1));
@@ -103,27 +107,32 @@ function react(n, kind) {
   }, r.id === 'blood' && !good ? 1500 : 350);
 }
 
+// The narrator sets the pace: why it went wrong, then the cross-out and the new word, then the repaired voice. Skip jumps one step.
+const CROSS = '<svg class="cross" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M97 8C70 34 34 62 3 92"/></svg>';
 function explain(n, good) {
-  const r = ROUNDS[n], c = clips[r.id], last = n === ROUNDS.length - 1, act = $('#act'), who = $('.person'); let on = true, fixed = false;
+  const r = ROUNDS[n], c = clips[r.id], told = lines.narrator, last = n === ROUNDS.length - 1, act = $('#act'), who = $('.person'); let on = true, step = 0;
   act.dataset.phase = 'explain'; if (!good) { who.classList.remove('angry'); who.classList.add('sorry'); }
-  $('#story').innerHTML = `<p class="means" id="means" role="status">${good ? 'Lucky guess!' : 'It’s not your fault.'} ${cap(r.why)}</p><p class="msg" id="msg">${message(r.text, chip)}</p>${ring(c.a, 'small')}<p id="note" role="status"></p><button class="go wait" id="go">${last ? 'Finish' : 'Next message'}</button>`;
+  const old = r.other ? m => `<button class="sym emo" id="sym" disabled aria-label="Switch the mood">${m}</button>` : m => chip(m).replace('</span>', CROSS + '</span>');
+  $('#story').innerHTML = `<p class="means" id="means" role="status">${good ? 'Lucky guess!' : 'It’s not your fault.'} ${cap(r.why)}</p><p class="msg" id="msg">${message(r.text, m => `<span class="pair">${old(m)}<span class="new"><b>${r.acts ? r.acts[0] : r.fixed[1]}</b></span></span>`)}</p>${ring(c.a, 'small')}<p id="note" role="status"></p><button class="go wait" id="go">${last ? 'Finish' : 'Next message'}</button>`;
   $('#ring').disabled = true; $('#go').onclick = () => last ? end() : listen(n + 1);
   const mood = m => { who.classList.remove('sorry', 'angry', 'happy'); who.classList.add(m); };
+  // If the narrator cannot play, the words still stay up long enough to read.
+  const tell = async (names, least) => { const read = new Promise(z => later(z, least)); for (const k of names) if (!await play(told[k], act)) break; await read; };
   // The friend says the repaired line in person, so their mouth moves too.
   const speak = () => { const f = on ? c.fixed : c.fixedb; if (!r.other) return play(f, $('#ring')); mood(on ? 'angry' : 'happy'); who.classList.add('talking'); play(f, $('#ring'), (t, all) => who.style.setProperty('--m', f.peaks[Math.floor(t / all * f.peaks.length)] ?? 0)).then(() => who.classList.remove('talking')); };
-  const fix = () => { if (fixed) return; fixed = true; $('#skip').remove(); mood('happy');
-    $('#means').textContent = r.fix; $('#msg').innerHTML = message(r.fixed, r.other ? m => `<button class="sym emo new" id="sym" aria-label="Switch the mood">${m}</button>` : m => chip(m).replace('sym', 'sym new'));
+  const why = async () => { await tell([good ? 'right' : 'wrong', `${r.id}-why`], 2600); if (step === 0) mend(); };
+  const mend = async () => { step = 1; stop(); $('#means').textContent = r.fix; act.classList.add('mend'); sound('write'); await tell([`${r.id}-fix`], 1800); if (step === 1) listenAgain(); };
+  const listenAgain = () => { step = 2; stop(); $('#skip').remove(); if (!r.other) mood('happy');
     $('#ring svg').innerHTML = rays(c.fixed.peaks); $('#ring').disabled = false; $('#ring').onclick = speak; $('#go').classList.remove('wait'); speak();
     if (!r.other) return;
-    say('Tap the emoji to switch the mood.');
-    $('#sym').onclick = () => { on = !on; $('#sym').textContent = on ? r.text[1] : r.other; document.body.className = side(on ? r.at : 1 - r.at); $('#ring svg').innerHTML = rays((on ? c.fixed : c.fixedb).peaks); speak(); }; };
-  $('#skip').onclick = fix; later(fix, 3600);
+    say('Tap the emoji to switch the mood.'); $('#sym').disabled = false;
+    $('#sym').onclick = () => { on = !on; $('#sym').textContent = on ? r.text[1] : r.other; $('.new b').textContent = r.acts[+!on]; document.body.className = side(on ? r.at : 1 - r.at); $('#ring svg').innerHTML = rays((on ? c.fixed : c.fixedb).peaks); speak(); }; };
+  $('#skip').onclick = () => step ? listenAgain() : mend(); why();
 }
 
 function end() {
-  show(`<div class="mid"><h1>One tiny symbol. A different truth.</h1>
-    <ul class="recap">${ROUNDS.map((r, i) => `<li><button class="${side(r.at)}" data-i="${i}" aria-label="Play: ${r.text.join("")}"><span>${message(r.text, chip)}</span></button></li>`).join('')}</ul>
-    <p class="fine" id="note" role="status">Every voice is Sarvam’s latest TTS model. The messages and people are made up.</p><button class="go" id="go">Play again</button><div class="crowd">${ROUNDS.map(r => people[r.id]()).join('')}</div></div>`, '', null);
-  $$('.person').forEach(x => x.classList.add('happy')); $$('.recap button').forEach(b => b.onclick = () => play(clips[ROUNDS[b.dataset.i].id].a, b)); $('#go').onclick = () => listen(0);
+  show(results(ROUNDS.map(r => r.id), ROUNDS.map((_, i) => log[i] || 'cant')), 'done', null); $('#go').onclick = () => { log.length = 0; listen(0); };
+  $$('.bubbles button').forEach(b => b.onclick = () => play(wall[b.dataset.i], b));
+  const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('seen')), { threshold: .35 }); $$('.test').forEach(t => seen.observe(t));
 }
 listen(0);
