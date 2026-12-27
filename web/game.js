@@ -69,7 +69,7 @@ function choose(n) {
     <div class="seam"><h2>${r.ask}</h2><div><button class="link" id="again">Hear it again</button><button class="link" id="cant">Can’t tell</button></div></div>`, 'choosing' + (r.extra ? ' top' : ''), n);
   let done = false;
   const pick = i => { if (done) return; done = true; stop();
-    $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove();
+    $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove(); document.body.classList.add(side(r.at));
     timer = setTimeout(() => result(n, i < 0 ? null : opts[i] === r.with), 460); };
   $$('.half').forEach(h => h.onclick = () => pick(+h.dataset.i)); $('#cant').onclick = () => pick(-1); $('#again').onclick = e => play(c.a, e.target);
 }
