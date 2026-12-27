@@ -93,7 +93,7 @@ function react(n, kind) {
     <div class="story" id="story"></div><div class="who" id="who">${people[r.id]()}</div><button class="skip" id="skip">Skip</button></div>`, side(r.at), n);
   const act = $('#act'), who = $('.person'), spans = $$('.bubble span'); let over = false;
   who.classList.add(good ? 'happy' : 'angry'); sound(good ? 'win' : r.id);
-  const next = () => { if (over) return; over = true; stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
+  const next = () => { if (over) return; over = true; timers.forEach(clearTimeout); stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
   $('#skip').onclick = next;
   later(() => { who.classList.add('talking');
     play(line, who, (t, all) => { who.style.setProperty('--m', line.loud[Math.floor(t * 20)] ?? 0); spans.forEach((w, i) => w.classList.toggle('said', i / words.length < t / all * 1.1));
