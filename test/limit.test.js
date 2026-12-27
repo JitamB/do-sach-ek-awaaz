@@ -14,6 +14,12 @@ test('one person stops at their own limit without using up the rest', async () =
 test('the counts survive a restart of our code', async () => {
   setup({ ...DB, TRIES_PER_PERSON: '1' }, store()); assert.equal(await (await fresh()).limit('a'), undefined); assert.match(await (await fresh()).limit('a'), /your 1 tries/);
 });
+test('a prefix in front of the database names is fine, and the read-only key is never used', async () => {
+  const seen = []; const db = store(); setup({ VERCEL: '1', TRIES_PER_PERSON: '1' }, (url, o) => { seen.push(url, o.headers.Authorization); return db(url, o); });
+  const names = { SARVAM_SACH_KV_REST_API_READ_ONLY_TOKEN: 'read', SARVAM_SACH_KV_REST_API_TOKEN: 'write', SARVAM_SACH_KV_REST_API_URL: 'https://mine.test', SARVAM_SACH_KV_URL: 'redis://x' }; Object.assign(process.env, names);
+  const { limit } = await fresh(); assert.equal(await limit('a'), undefined); assert.match(await limit('a'), /your 1 tries/); for (const k in names) delete process.env[k];
+  assert.deepEqual([...new Set(seen)], ['https://mine.test/pipeline', 'Bearer write']);
+});
 test('if the counter is missing or broken online, nobody gets through', async () => {
   setup({ VERCEL: '1' }, real); await assert.rejects((await fresh()).limit('a'), /no database/);
   setup(DB, async () => new Response('no', { status: 500 })); await assert.rejects((await fresh()).limit('a'), /500/);
