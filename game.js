@@ -1,92 +1,129 @@
 import clips from './rounds.js';
+import lines from './lines.js';
+import people from './people.js';
+import { sound, wake } from './sounds.js';
 
 const art = (w, inner) => `<svg class="art" viewBox="-3 -3 ${w + 6} 86" aria-hidden="true">${inner}</svg>`;
 const coins = cls => art(154, [0, 54, 108].map((x, i) => Array.from({ length: i + 2 }, (_, k) => `<rect class="${cls}" x="${x}" y="${64 - k * 19}" width="46" height="13" rx="6"/>`).join('')).join(''));
-const pill = '<circle cx="40" cy="40" r="38"/><path d="M40 2v76"/>', half = '<path d="M130 2a38 38 0 0 0 0 76z"/>';
 const bottle = (x, full) => `<path d="M${x + 16} 2h22v14c0 8 14 10 14 22v34q0 6-6 6h-38q-6 0-6-6V38c0-12 14-14 14-22z"/><path class="f" d="M${x + 9} ${full ? 38 : 56}h36V71h-36z"/>`;
 
+const phone = cross => art(80, `<rect x="18" y="2" width="44" height="76" rx="8"/><path class="f" d="M27 14h26v44H27z"/><path d="M35 68h10"/>${cross ? '<path class="x" d="M4 4l72 72"/>' : ''}`), face = e => `<span class="face" aria-hidden="true">${e}</span>`;
+const bag = sign => art(60, `<path d="M8 12h44v46q0 12-12 12H20q-12 0-12-12z"/><path d="M24 12V2h12v10M30 70v10"/><path class="f" d="M11 36h38v21q0 10-10 10H21q-10 0-10-10z"/><text x="30" y="31" text-anchor="middle">O${sign}</text>`);
+
 // `with` is the written message. `without` is the one that sounds the same. `at` is where the true answer sits: first or second.
+// `other` is a second symbol that swaps in, for a round where neither message is without one.
+// `extra` holds more wrong answers. `why` is what the voice did, `fix` is what we changed.
 const ROUNDS = [
-  { id: 'bank', from: 'From your bank.', ask: 'Have it, or owe it?', at: 1, text: ['Your account balance is ', '-', '₹1,200.'], fixed: ['Your account balance is ', 'minus', ' ₹1,200.'],
+  { id: 'blood', from: 'From a hospital.', ask: 'Which blood do you send?', at: 1, why: 'the voice skipped the minus.', fix: 'The fix: write it as a word.',
+    text: ['Patient needs O', '-', '\u00a0blood.'], fixed: ['Patient needs O ', 'negative', ' blood.'], with: ['O negative', bag('−')], without: ['O positive', bag('+')] },
+  { id: 'bank', from: 'From your bank.', ask: 'Have it, or owe it?', at: 0, why: 'the voice skipped the minus.', fix: 'The fix: write it as a word.', text: ['Your account balance is ', '-', '₹1,200.'], fixed: ['Your account balance is ', 'minus', ' ₹1,200.'],
     with: ['You owe ₹1,200', coins('d')], without: ['You have ₹1,200', coins('f')] },
-  { id: 'tablet', from: 'From your chemist.', ask: 'How much do you take?', at: 0, text: ['Take 1', '½', ' tablet at night.'], fixed: ['Take 1 ', 'and a half', ' tablet at night.'],
-    with: ['1½ tablets', art(132, pill + half)], without: ['1 tablet', art(80, pill)] },
-  { id: 'milk', from: 'From home, in Hindi.', ask: 'How much milk?', at: 1, text: ['दूध 1', '½', ' लीटर लाना।'], fixed: ['दूध ', 'डेढ़', ' लीटर लाना।'],
+  { id: 'pay', from: 'From your electricity office.', ask: 'Pay online?', at: 1, why: 'the voice can’t read fancy letters.', fix: 'The fix: use plain letters.', text: ['', '𝗗𝗼 𝗻𝗼𝘁', ' pay online.'], fixed: ['', 'Do not', ' pay online.'],
+    with: ['Don’t pay online', phone(true)], without: ['Pay online', phone()] },
+  { id: 'milk', from: 'From your mom, in Hindi.', ask: 'How much milk?', at: 0, why: 'the voice skipped the half.', fix: 'The fix: write it as a word.', text: ['दूध 1', '½', ' लीटर लाना।'], fixed: ['दूध ', 'डेढ़', ' लीटर लाना।'],
     with: ['1½ litres', art(118, bottle(0, true) + bottle(64))], without: ['1 litre', art(54, bottle(0, true))] },
+  { id: 'mood', from: 'From your friend.', ask: 'How do they feel?', at: 1, why: 'the voice skipped the emoji.', fix: 'The fix: let the voice act it.', other: '😂', text: ['You forgot my birthday ', '😡', ''], fixed: ['You forgot my birthday ', '😡', ''],
+    with: ['Angry', face('😡')], without: ['Joking', face('😂')], extra: [['Sad', face('😢')], ['Neutral', face('😐')]] },
 ];
 
 const stage = document.getElementById('stage'), steps = document.getElementById('steps');
 const $ = s => stage.querySelector(s), $$ = s => [...stage.querySelectorAll(s)];
 const say = t => { const n = $('#note'); if (n) n.textContent = t; };
 
-let stop = () => {};
-function play(clip, el) {
+const player = new Audio();   // one element, unlocked by the first tap, so the automatic part also plays on phones
+let stop = () => {}, timers = [];
+const later = (f, ms) => timers.push(setTimeout(f, ms));
+function play(clip, el, onTime = () => {}) {
   stop();
   return new Promise(res => {
-    const a = new Audio(clip.clip), bars = [...el.querySelectorAll('line')]; let raf;
+    const a = player, bars = [...el.querySelectorAll('line')]; let raf;
     const paint = f => bars.forEach((b, i) => b.classList.toggle('p', i / bars.length < f));
     const end = ok => { cancelAnimationFrame(raf); a.onended = a.onerror = null; a.pause(); el.classList.remove('on'); paint(1); stop = () => {}; res(ok); };
-    const tick = () => { paint(a.currentTime / (a.duration || 1)); raf = requestAnimationFrame(tick); };
+    const tick = () => { paint(a.currentTime / (a.duration || 1)); onTime(a.currentTime, a.duration || 1); raf = requestAnimationFrame(tick); };
     stop = () => end(false); a.onended = () => end(true);
     a.onerror = () => { end(false); say('The recording did not load. Check your connection and tap again.'); };
-    el.classList.add('on'); a.play().then(tick, () => {});
+    el.classList.add('on'); a.src = clip.clip; a.play().then(tick, e => { if (e.name === 'NotAllowedError') { end(false); say('Tap to listen.'); } });
   });
 }
-const lines = peaks => peaks.map((p, i) => { const t = i / peaks.length * 2 * Math.PI, r = 112 + Math.max(3, p * 74), [s, c] = [Math.sin(t), -Math.cos(t)];
+const rays = peaks => peaks.map((p, i) => { const t = i / peaks.length * 2 * Math.PI, r = 112 + Math.max(3, p * 74), [s, c] = [Math.sin(t), -Math.cos(t)];
   return `<line x1="${200 + 104 * s}" y1="${200 + 104 * c}" x2="${200 + r * s}" y2="${200 + r * c}"/>`; }).join('');
-const ring = (clip, small = '', label = 'Play the message') => `<button class="ring ${small}" id="ring" aria-label="${label}"><svg viewBox="0 0 400 400" aria-hidden="true">${lines(clip.peaks)}</svg></button>`;
-// The symbol never wraps away from the number it belongs to.
-const message = ([x, m, y], sym) => { const i = x.lastIndexOf(' ') + 1, j = y.search(/ |$/); return `${x.slice(0, i)}<span class="keep">${x.slice(i)}${sym(m)}${y.slice(0, j)}</span>${y.slice(j)}`; };
-const chip = m => `<span class="sym">${m === '-' ? '−' : m}</span>`;
+const ring = (clip, small = '', label = 'Play the message') => `<button class="ring ${small}" id="ring" aria-label="${label}"><svg viewBox="0 0 400 400" aria-hidden="true">${rays(clip.peaks)}</svg></button>`;
+// The symbol never wraps away from the word or number it belongs to.
+const message = ([x, m, y], sym) => { const i = (y ? x : x.trimEnd()).lastIndexOf(' ') + 1, j = y.search(/ |$/); return `${x.slice(0, i)}<span class="keep">${x.slice(i)}${sym(m)}${y.slice(0, j)}</span>${y.slice(j)}`; };
+const emo = m => /\p{Extended_Pictographic}/u.test(m) ? ' emo' : '';
+const chip = m => `<span class="sym${emo(m)}">${m === '-' ? '−' : m}</span>`;
 
 function show(html, cls, round) {
-  stop(); document.body.className = cls;
+  stop(); timers.forEach(clearTimeout); timers = []; document.body.className = cls;
   steps.innerHTML = round == null ? '' : ROUNDS.map((_, i) => `<li class="${i < round ? 'done' : i === round ? 'now' : ''}"${i === round ? ' aria-current="step"' : ''} aria-label="Message ${i + 1}"></li>`).join('');
   stage.innerHTML = html; scrollTo(0, 0); stage.focus({ preventScroll: true });
 }
+const cap = t => t[0].toUpperCase() + t.slice(1);
 const side = i => i ? 'two' : 'one';
 
 function listen(n) {
   const r = ROUNDS[n], c = clips[r.id];
-  show(`<div class="mid"><h1>${n ? r.from : 'A message you can only hear.'}</h1>${ring(c.a)}<p id="note" role="status">${n ? 'Tap to listen.' : `${r.from} Tap to listen.`}</p></div>`, '', n);
+  show(`<div class="mid"><h1>${n ? r.from : 'A message you can only hear.'}</h1>${ring(c.a)}<p id="note" role="status">${n ? 'Tap to listen.' : `${r.from} Tap to listen.`}</p></div><div class="peek">${people[r.id]()}</div>`, 'listening', n);
   $('#ring').onclick = async () => { say(''); if (await play(c.a, $('#ring'))) choose(n); };
 }
 
 function choose(n) {
-  const r = ROUNDS[n], c = clips[r.id], opts = r.at ? [r.without, r.with] : [r.with, r.without];
-  show(`<div class="halves">${opts.map(([t, pic], i) => `<button class="half" data-i="${i}">${pic}<span>${t}</span></button>`).join('')}</div>
-    <div class="seam"><h2>${r.ask}</h2><div><button class="link" id="again">Hear it again</button><button class="link" id="cant">Can’t tell</button></div></div>`, 'choosing', n);
+  const r = ROUNDS[n], c = clips[r.id], opts = [r.with, ...(r.extra || []), r.without]; if (r.at) opts.reverse();
+  show(`<div class="halves${r.extra ? ' four' : ''}">${opts.map(([t, pic], i) => `<button class="half" data-i="${i}">${pic}<span>${t}</span></button>`).join('')}</div>
+    <div class="seam"><h2>${r.ask}</h2><div><button class="link" id="again">Hear it again</button><button class="link" id="cant">Can’t tell</button></div></div>`, 'choosing' + (r.extra ? ' top' : ''), n);
   let done = false;
   const pick = i => { if (done) return; done = true; stop();
-    $$('.half').forEach((h, k) => h.classList.add(k === r.at ? 'win' : 'gone')); $('.seam').remove();
-    setTimeout(() => reveal(n, i === r.at), 460); };
+    $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove(); document.body.classList.add(side(r.at));
+    wake(); later(() => react(n, i < 0 ? 'cant' : opts[i] === r.with ? 'right' : 'wrong'), 460); };
   $$('.half').forEach(h => h.onclick = () => pick(+h.dataset.i)); $('#cant').onclick = () => pick(-1); $('#again').onclick = e => play(c.a, e.target);
 }
 
-function reveal(n, right) {
-  const r = ROUNDS[n], c = clips[r.id]; let on = true;
-  show(`<div class="mid"><p class="means" id="means" role="status">${right ? 'Right! But the voice never said it.' : 'The voice skipped something.'}</p>
-    <p class="msg">${message(r.text, m => `<button class="sym" id="sym" aria-pressed="true" aria-label="${m === '-' ? 'minus sign' : 'half'}">${m === '-' ? '−' : m}</button>`)}</p>
-    ${ring(c.a, 'small')}<p id="note" role="status">Tap the pink symbol.</p><button class="go" id="go">Fix it</button></div>`, side(r.at), n);
-  const speak = () => play(on ? c.a : c.b, $('#ring'));
-  $('#ring').onclick = speak; $('#go').onclick = () => fixed(n);
-  $('#sym').onclick = () => {
-    on = !on; const s = $('#sym'); s.classList.toggle('out', !on); s.setAttribute('aria-pressed', on);
-    document.body.className = side(on ? r.at : 1 - r.at); $('#means').textContent = (on ? r.with : r.without)[0];
-    $('#ring svg').innerHTML = lines((on ? c.a : c.b).peaks); say('New meaning. Same words.'); speak();
-  };
+// The person who sent the message reacts out loud. Then the twist, then the fix. It runs by itself; a tap skips ahead.
+const HEART = 'M0 60h60l12-14 12 14h22l10 14 16-70 16 84 12-28h40l12-14 12 14h22l10 14 16-70 16 84 12-28h40';
+const SCENE = {
+  blood: k => `<svg class="heart" viewBox="0 0 ${k === 'right' ? 380 : 800} 120" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="${HEART}${k === 'right' ? '' : 'h440'}"/></svg>`,
+  milk: k => k === 'right' ? '' : '<svg class="slipper" viewBox="0 0 90 200" aria-hidden="true"><path d="M45 4c34 0 40 36 36 74-3 26-8 34-6 62 2 34-10 56-32 56S10 176 14 142c3-28-4-38-6-64C5 40 11 4 45 4z" fill="#2a2f9e"/><path d="M45 14c26 0 31 30 28 62-3 26-8 36-6 64 1 28-8 46-24 46s-24-16-21-44c3-28-4-40-6-66-2-32 3-62 29-62z" fill="#6c72d6"/><path d="M16 96c4-34 20-46 29-60 9 14 25 26 29 60" fill="none" stroke="#dc1268" stroke-width="11" stroke-linecap="round"/></svg>',
+};
+const confetti = () => Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;--c:${['#ffb31a', '#dc1268', '#fff', '#6c72d6'][i % 4]};--d:${(i * 13 % 20) / 20}s;--r:${i * 47 % 360}deg"></i>`).join('');
+
+function react(n, kind) {
+  const r = ROUNDS[n], line = lines[r.id][kind], good = kind === 'right', words = line.text.split(' ');
+  show(`<div class="act ${r.id}" id="act" data-phase="talk"><div class="scene" aria-hidden="true">${SCENE[r.id]?.(kind) || ''}${good ? confetti() : ''}</div>
+    <div class="bubble" role="status" aria-label="${line.text}"><p aria-hidden="true">${words.map(w => `<span>${w}</span>`).join(' ')}</p>${line.english ? `<p class="fine">${line.english}</p>` : ''}</div>
+    <div class="story" id="story"></div><div class="who" id="who">${people[r.id]()}</div><button class="skip" id="skip">Skip</button></div>`, side(r.at), n);
+  const act = $('#act'), who = $('.person'), spans = $$('.bubble span'); let over = false;
+  who.classList.add(good ? 'happy' : 'angry'); sound(good ? 'win' : r.id);
+  const next = () => { if (over) return; over = true; stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
+  $('#skip').onclick = next;
+  later(() => { who.classList.add('talking');
+    play(line, who, (t, all) => { who.style.setProperty('--m', line.loud[Math.floor(t * 20)] ?? 0); spans.forEach((w, i) => w.classList.toggle('said', i / words.length < t / all * 1.1));
+      if (!good && r.id === 'pay' && t / all > .72 && !act.classList.contains('dark')) { act.classList.add('dark'); sound('off'); } })
+      .then(ok => { if (over || !ok) return; who.classList.remove('talking'); spans.forEach(w => w.classList.add('said'));
+        if (!good && r.id === 'milk') { act.classList.add('throw'); sound('throw'); later(next, 1250); } else later(next, act.classList.contains('dark') ? 1500 : 700); });
+  }, r.id === 'blood' && !good ? 1500 : 350);
 }
 
-function fixed(n) {
-  const r = ROUNDS[n], c = clips[r.id], last = n === ROUNDS.length - 1;
-  show(`<div class="mid"><p class="means">${r.with[0]}. Now you can hear it.</p><p class="msg">${message(r.fixed, chip)}</p>${ring(c.fixed, 'small')}<p id="note" role="status"></p><button class="go" id="go">${last ? 'Finish' : 'Next message'}</button></div>`, side(r.at), n);
-  $('#ring').onclick = () => play(c.fixed, $('#ring')); $('#go').onclick = () => last ? end() : listen(n + 1); $('#ring').onclick();
+function explain(n, good) {
+  const r = ROUNDS[n], c = clips[r.id], last = n === ROUNDS.length - 1, act = $('#act'), who = $('.person'); let on = true, fixed = false;
+  act.dataset.phase = 'explain'; if (!good) { who.classList.remove('angry'); who.classList.add('sorry'); }
+  $('#story').innerHTML = `<p class="means" id="means" role="status">${good ? 'Lucky guess!' : 'It’s not your fault.'} ${cap(r.why)}</p><p class="msg" id="msg">${message(r.text, chip)}</p>${ring(c.a, 'small')}<p id="note" role="status"></p><button class="go wait" id="go">${last ? 'Finish' : 'Next message'}</button>`;
+  $('#ring').disabled = true; $('#go').onclick = () => last ? end() : listen(n + 1);
+  const mood = m => { who.classList.remove('sorry', 'angry', 'happy'); who.classList.add(m); };
+  // The friend says the repaired line in person, so their mouth moves too.
+  const speak = () => { const f = on ? c.fixed : c.fixedb; if (!r.other) return play(f, $('#ring')); mood(on ? 'angry' : 'happy'); who.classList.add('talking'); play(f, $('#ring'), (t, all) => who.style.setProperty('--m', f.peaks[Math.floor(t / all * f.peaks.length)] ?? 0)).then(() => who.classList.remove('talking')); };
+  const fix = () => { if (fixed) return; fixed = true; $('#skip').remove(); mood('happy');
+    $('#means').textContent = r.fix; $('#msg').innerHTML = message(r.fixed, r.other ? m => `<button class="sym emo new" id="sym" aria-label="Switch the mood">${m}</button>` : m => chip(m).replace('sym', 'sym new'));
+    $('#ring svg').innerHTML = rays(c.fixed.peaks); $('#ring').disabled = false; $('#ring').onclick = speak; $('#go').classList.remove('wait'); speak();
+    if (!r.other) return;
+    say('Tap the emoji to switch the mood.');
+    $('#sym').onclick = () => { on = !on; $('#sym').textContent = on ? r.text[1] : r.other; document.body.className = side(on ? r.at : 1 - r.at); $('#ring svg').innerHTML = rays((on ? c.fixed : c.fixedb).peaks); speak(); }; };
+  $('#skip').onclick = fix; later(fix, 3600);
 }
 
 function end() {
   show(`<div class="mid"><h1>One tiny symbol. A different truth.</h1>
     <ul class="recap">${ROUNDS.map((r, i) => `<li><button class="${side(r.at)}" data-i="${i}" aria-label="Play: ${r.text.join("")}"><span>${message(r.text, chip)}</span></button></li>`).join('')}</ul>
-    <p class="fine" id="note" role="status">The voice is Sarvam’s latest TTS model. The messages are made up.</p><button class="go" id="go">Play again</button></div>`, '', null);
-  $$('.recap button').forEach(b => b.onclick = () => play(clips[ROUNDS[b.dataset.i].id].a, b)); $('#go').onclick = () => listen(0);
+    <p class="fine" id="note" role="status">Every voice is Sarvam’s latest TTS model. The messages and people are made up.</p><button class="go" id="go">Play again</button><div class="crowd">${ROUNDS.map(r => people[r.id]()).join('')}</div></div>`, '', null);
+  $$('.person').forEach(x => x.classList.add('happy')); $$('.recap button').forEach(b => b.onclick = () => play(clips[ROUNDS[b.dataset.i].id].a, b)); $('#go').onclick = () => listen(0);
 }
 listen(0);

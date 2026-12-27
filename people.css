@@ -1,0 +1,54 @@
+/* Moods and movement of the five people. The mouth opens by --m, set from the real recording. */
+.person { display: block; height: 100%; width: auto; overflow: visible; --m: 0; font-family: "Anek Devanagari", sans-serif; }
+.person g:not([transform]), .person path, .person circle, .person ellipse { transform-box: fill-box; }
+.person .head { transform-origin: 50% 90%; animation: sway 3.2s ease-in-out infinite; } .person .body { transform-origin: 50% 100%; animation: breathe 3.2s ease-in-out infinite; }
+.person .eyes { transform-origin: 50% 50%; animation: blink 3.7s infinite; } .person .bl, .person .br { transform-origin: 50% 50%; transition: transform .2s; }
+.person .open { transform-origin: 50% 20%; transform: scale(calc(.55 + var(--m) * .5), var(--m)); opacity: 0; } .talking .open { opacity: 1; } .talking .smile, .talking .frown { opacity: 0 !important; }
+.person .cheeks { opacity: 0; transition: opacity .4s; } .person .frown { opacity: 0; } .person .skin { transition: fill .5s; }
+.person .arm { transform-origin: 80% 100%; } .person .steam, .person .smoke { opacity: 0; } .person .paid { opacity: 0; }
+
+.angry .bl { transform: translate(3px, 9px) rotate(24deg); } .angry .br { transform: translate(-3px, 9px) rotate(-24deg); } .angry .smile { opacity: 0; } .angry .frown { opacity: 1; } .angry .cheeks { opacity: .4; }
+.angry .head { animation: fume .5s ease-in-out infinite; } .angry .arm { animation: wag .42s ease-in-out infinite alternate; } .angry .look { transform: translateY(2px); }
+.happy .bl, .happy .br { transform: translateY(-7px); } .happy .cheeks { opacity: .35; } .happy .head { animation: nod .7s ease-in-out infinite alternate; } .happy .arm { animation: wag .8s ease-in-out infinite alternate; }
+.sorry .bl { transform: translateY(-3px) rotate(-20deg); } .sorry .br { transform: translateY(-3px) rotate(20deg); } .sorry .smile { opacity: 0; } .sorry .frown { opacity: 1; } .sorry .look { transform: translateY(4px); transition: transform .3s; }
+
+/* Each one's own trick */
+.happy .stamp { stroke: #1f8a5b; } .happy .stamp rect { stroke: #1f8a5b; } .happy .paid { opacity: 1; } .happy .unpaid { opacity: 0; }
+.angry .stamp { transform-origin: 50% 50%; animation: stamp .45s cubic-bezier(.5, 0, .9, .5) .5s backwards; } .mood.angry .skin { fill: #cf4f3c; }
+.mood.angry .steam { opacity: 1; } .mood.angry .steam circle { animation: puff 1s ease-out infinite; } .mood.angry .steam circle:nth-child(even) { animation-delay: .25s; }
+.person .flame { transform-origin: 50% 100%; animation: flicker .3s ease-in-out infinite alternate; } .mood.angry .flame { opacity: 0; transition: opacity .2s; } .mood.angry .smoke { animation: smoke 1.6s ease-out infinite; }
+
+@keyframes sway { 50% { transform: rotate(1.5deg) translateY(2px); } } @keyframes breathe { 50% { transform: scaleY(1.012); } } @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.08); } }
+@keyframes fume { 0%, 100% { transform: rotate(-3deg) translateX(-3px); } 50% { transform: rotate(3deg) translateX(3px); } } @keyframes nod { to { transform: translateY(7px) rotate(2deg); } }
+@keyframes wag { from { transform: rotate(-9deg); } to { transform: rotate(11deg); } } @keyframes stamp { from { transform: scale(4) rotate(-20deg); opacity: 0; } }
+@keyframes puff { from { transform: translateY(8px) scale(.4); opacity: 1; } to { transform: translateY(-34px) scale(1.5); opacity: 0; } } @keyframes flicker { from { transform: scale(1, .85); } to { transform: scale(.9, 1.12); } } @keyframes smoke { from { opacity: .9; transform: none; } to { opacity: 0; transform: translateY(-26px); } }
+
+/* The stage: someone talks, then the story of what went wrong */
+.act { flex: 1; position: relative; overflow: hidden; } .scene { position: absolute; inset: 0; pointer-events: none; }
+.who { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); height: min(56vh, 540px); transition: height .55s cubic-bezier(.5, 0, .2, 1); animation: rise .5s cubic-bezier(.3, 1.4, .5, 1); }
+.act[data-phase=explain] .who { height: min(30vh, 290px); }
+.bubble { position: absolute; z-index: 2; left: 50%; top: 10px; transform: translateX(-50%); width: min(calc(100% - 36px), 620px); background: #fff; color: #17193d; border-radius: 28px; padding: 22px 24px 14px; text-align: center; font-weight: 800; font-size: clamp(25px, 5.4vw, 38px); line-height: 1.2; animation: rise .4s .1s cubic-bezier(.3, 1.4, .5, 1) backwards; }
+.bubble::after { content: ""; position: absolute; left: 50%; bottom: -22px; border: 14px solid transparent; border-top: 24px solid #fff; border-bottom: 0; transform: translateX(-50%); }
+.bubble span { opacity: .16; transition: opacity .12s; } .bubble span.said { opacity: 1; } .bubble .fine { font-weight: 500; margin: 6px auto 0; line-height: 1.3; }
+.act[data-phase=explain] .bubble, .act[data-phase=explain] .scene { display: none; }
+.story { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 16px; padding: 0 22px min(30vh, 290px); }
+.act .msg { font-size: clamp(34px, 8.4vw, 68px); } .act .ring.small { width: min(34vw, 17vh, 150px); } .act #note { min-height: 0; } .act .go.wait { visibility: hidden; }
+.act[data-phase=talk] .story { visibility: hidden; }
+.skip { position: absolute; z-index: 3; right: 14px; bottom: 10px; min-height: 44px; padding: 8px 14px 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; border-radius: 12px; background: #fff; color: #17193d; }
+@keyframes rise { from { transform: translate(-50%, 60px); opacity: 0; } }
+
+.heart { position: absolute; left: 0; top: 30%; width: 100%; height: 22%; } .heart path { fill: none; stroke: #fff; stroke-width: 5; vector-effect: non-scaling-stroke; stroke-dasharray: 1; animation: trace 2.6s linear; } @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.scene i { position: absolute; top: -20px; width: 11px; height: 18px; background: var(--c); transform: rotate(var(--r)); animation: fall 2.4s var(--d) cubic-bezier(.3, .1, .7, 1) forwards; } @keyframes fall { to { top: 105%; transform: rotate(calc(var(--r) + 620deg)); } }
+/* Power cut: only the eyes are left */
+body:has(.dark) { --bg: #06071a; transition: none; } .act.dark { animation: cut .5s steps(1); } @keyframes cut { 0%, 40% { background: var(--two); } 20%, 60% { background: #06071a; } }
+.dark .person *:not(.white):not(.look):not(circle) { fill: #0d0f2b; stroke: none; } .dark .person .open *, .dark .person .cheeks * { fill: #0d0f2b; } .dark .person .white { fill: #fff; }
+/* Mom's slipper comes at you */
+.slipper { position: absolute; z-index: 4; left: 50%; top: 50%; height: 60vh; opacity: 0; } .throw .scene { z-index: 5; } .throw .slipper { animation: slipper 1.15s cubic-bezier(.5, 0, .9, .6) forwards; } .throw { animation: thump .35s .56s; }
+@keyframes slipper { 0% { opacity: 1; transform: translate(60%, -20%) scale(.12) rotate(-200deg); } 48% { opacity: 1; transform: translate(-50%, -50%) scale(1.5) rotate(20deg); } 80% { opacity: 1; transform: translate(-50%, -46%) scale(1.45) rotate(16deg); } 100% { opacity: 1; transform: translate(-50%, 130%) scale(1.4) rotate(30deg); } }
+@keyframes thump { 20% { transform: translate(-12px, 8px); } 45% { transform: translate(10px, -8px); } 70% { transform: translate(-6px, 4px); } }
+
+/* Listening: the sender peeks over the edge. End: everyone is happy. */
+.listening main { overflow: hidden; } .listening .mid { padding-bottom: 17vh; } .peek { position: fixed; left: 50%; bottom: 0; height: 36vh; transform: translate(-50%, 57%); animation: peek .6s cubic-bezier(.3, 1.4, .5, 1); pointer-events: none; } @keyframes peek { from { transform: translate(-50%, 110%); } }
+.listening .ring { width: min(72vw, 40vh, 380px); }
+.mid:has(.crowd) { gap: 16px; padding-bottom: 8px; } .mid:has(.crowd) h1 { font-size: clamp(33px, 5vw, 48px); } .mid:has(.crowd) .fine { max-width: 40em; } .crowd { display: flex; justify-content: center; gap: 6px; height: 76px; margin-top: 8px; } .crowd .person { width: 62px; } .crowd .person:nth-child(even) .head { animation-delay: .3s; }
+@media (max-height: 640px) { .act[data-phase=explain] .who { height: 21vh; } .story { padding-bottom: 21vh; gap: 10px; } .crowd { display: none; } .listening .ring { width: 36vh; } }
