@@ -27,6 +27,16 @@ python3 -m http.server 4173 --directory web
 
 Then open http://localhost:4173.
 
+## Try your own message
+
+The page at `/#try` reads what you type, and shows and reads the fix if something was lost. It needs a small server, so the key never reaches the browser:
+
+```bash
+node --env-file=.env server.js
+```
+
+Then open http://localhost:4173/#try. Online it runs on Vercel (`api/try.js`). There, tries are counted in a small Redis database, and without one nobody gets through.
+
 ## Use the fix
 
 Needs Node 20.6 or newer and a Sarvam API key. There is nothing to install.
