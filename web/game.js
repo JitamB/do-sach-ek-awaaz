@@ -41,6 +41,14 @@ function play(clip, el) {
     el.classList.add('on'); a.src = clip.clip; a.play().then(tick, e => { if (e.name === 'NotAllowedError') { end(false); say('Tap to listen.'); } });
   });
 }
+// The losing sound: three falling notes and a sad slide.
+let ctx;
+function lose() {
+  ctx ??= new (window.AudioContext || window.webkitAudioContext)(); ctx.resume();
+  const t0 = ctx.currentTime + .02, out = ctx.createGain(), low = ctx.createBiquadFilter(); low.type = 'lowpass'; low.frequency.value = 1100; low.connect(out); out.connect(ctx.destination); out.gain.value = .22;
+  [[311, 0, .24], [294, .27, .24], [277, .54, .24], [262, .81, .75]].forEach(([f, at, d], i) => { const o = ctx.createOscillator(), g = ctx.createGain(), a = t0 + at; o.type = 'sawtooth'; o.frequency.setValueAtTime(f, a); if (i === 3) o.frequency.linearRampToValueAtTime(f * .84, a + d);
+    g.gain.setValueAtTime(0, a); g.gain.linearRampToValueAtTime(1, a + .03); g.gain.setValueAtTime(1, a + d - .09); g.gain.linearRampToValueAtTime(0, a + d); o.connect(g); g.connect(low); o.start(a); o.stop(a + d); });
+}
 const lines = peaks => peaks.map((p, i) => { const t = i / peaks.length * 2 * Math.PI, r = 112 + Math.max(3, p * 74), [s, c] = [Math.sin(t), -Math.cos(t)];
   return `<line x1="${200 + 104 * s}" y1="${200 + 104 * c}" x2="${200 + r * s}" y2="${200 + r * c}"/>`; }).join('');
 const ring = (clip, small = '', label = 'Play the message') => `<button class="ring ${small}" id="ring" aria-label="${label}"><svg viewBox="0 0 400 400" aria-hidden="true">${lines(clip.peaks)}</svg></button>`;
@@ -70,7 +78,7 @@ function choose(n) {
   let done = false;
   const pick = i => { if (done) return; done = true; stop();
     $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove(); document.body.classList.add(side(r.at));
-    timer = setTimeout(() => result(n, i < 0 ? null : opts[i] === r.with), 460); };
+    if (i >= 0 && opts[i] !== r.with) lose(); timer = setTimeout(() => result(n, i < 0 ? null : opts[i] === r.with), 460); };
   $$('.half').forEach(h => h.onclick = () => pick(+h.dataset.i)); $('#cant').onclick = () => pick(-1); $('#again').onclick = e => play(c.a, e.target);
 }
 
