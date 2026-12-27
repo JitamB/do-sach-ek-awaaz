@@ -1,51 +1,132 @@
-# दो सच, एक आवाज़ (Do Sach, Ek Awaaz)
+<div align="center">
 
-**Two truths, one voice.** Some messages mean different things but sound exactly the same when an AI voice reads them aloud.
+<a href="https://do-sach.jitam.in/film.mp4"><img src="docs/images/film.png" alt="A radio named “Sarvam’s latest AI voice” gets the message “Patient needs O- blood” and says “Patient needs O blood”. The little pink minus sign stands beside it, left out. Press to watch the film with sound." width="82%"></a>
 
-| Written | What the voice says |
-|---|---|
-| Your account balance is **-**₹1,200. | "Your account balance is one thousand two hundred rupees." |
-| Your account balance is ₹1,200. | "Your account balance is one thousand two hundred rupees." |
+**[▶ Watch the film](https://do-sach.jitam.in/film.mp4)** (1 min 52 s, sound on)<br>How we test an AI voice for every kind of mistake, and help fix them.
 
-The voice skips the small minus sign without any warning. Someone reading sees a debt. Someone listening hears money in the bank.
+# दो सच, एक आवाज़
 
-Made for the Beta Testers track of Sarvam's Year-End Hackathon. This repo has:
+### Do Sach, Ek Awaaz: two truths, one voice
 
-1. **A game.** Five short messages. You listen, you decide, and the sender reacts out loud. Then you see what the voice left out, and hear it fixed.
-2. **A fix.** It writes the risky symbols as words before the voice reads them.
-3. **The evidence.** What breaks, which fix works best, and what we could not prove: [docs/REPORT.md](docs/REPORT.md).
+An AI voice can skip one tiny symbol and change what a message means.<br>**This is a game that lets you feel it, and a fix that stops it.**
 
-## Play the game
+### [▶ Play the game](https://do-sach.jitam.in) &nbsp;&nbsp;·&nbsp;&nbsp; [✍️ Try your own message](https://do-sach.jitam.in/#try) &nbsp;&nbsp;·&nbsp;&nbsp; [📄 Read the findings](docs/REPORT.md)
 
-**https://jitamb.github.io/do-sach-ek-awaaz/**
+Made for the Beta Testers track of Sarvam's Year-End Hackathon
 
-To run it on your own computer (it uses recorded clips, so it needs no key):
+</div>
+
+---
+
+The message said **O-**. The voice said **"O"**, with no warning. Nobody listening could have known.
+
+## What you can do
+
+| 🎮 Play | ✍️ Try | 🔍 Read |
+|:---|:---|:---|
+| Five messages, from a hospital, a bank and even your mom. You listen and decide, and they react **out loud**. | Type anything. The voice reads it as typed. If something got lost, you see and hear the fix. | What breaks, what works, and what we could not prove. |
+
+<p align="center">
+<img src="docs/images/slipper.png" width="23%" alt="Mom throws her slipper because you brought too little milk">
+<img src="docs/images/dark.png" width="23%" alt="The electricity officer leaves you in the dark, with only his eyes showing">
+<img src="docs/images/crossed-out.png" width="23%" alt="Fancy letters are crossed out and written again in plain letters">
+<img src="docs/images/try.png" width="23%" alt="An angry emoji becomes an angry voice">
+</p>
+
+## What gets lost
+
+Every one of these is a real recording of Sarvam's latest TTS model.
+
+| You type | You hear | What is lost |
+|:---|:---|:---|
+| Patient needs O- blood | "Patient needs O blood" | which blood |
+| Your account balance is -₹1,200 | "…one thousand two hundred rupees" | that you owe it |
+| 𝓓𝓸 𝓷𝓸𝓽 pay online | "Pay online" | the warning |
+| दूध 1½ लीटर लाना | "दूध एक लीटर लाना" | half a litre |
+| Turn ⬅️ at the temple | "Turn at the temple" | the direction |
+| PAYMENT FAILED | "Payment was" | the bad news |
+
+**The capital letters are worth a look, Sarvam.** On ten notices in capitals, the new voice got every word right in 5 of 30 recordings. The public voice managed 25.
+
+## How the fix works
+
+```mermaid
+flowchart LR
+    A["Need O- blood"] --> B["Code finds<br>the risky part"]
+    B --> C{"Is the meaning<br>certain?"}
+    C -- yes --> E["Code writes<br>the word"]
+    C -- no --> D["Sarvam Prism picks<br>from a short list"]
+    D -- sure --> E
+    D -- unsure --> F["Ask,<br>don't guess"]
+    E --> G["Need O negative blood"]
+```
+
+**The AI never rewrites your message.** It only picks a meaning from a short list, so it can't change anything else.
+
+**It can also bring back a feeling.** The voice drops the emoji in "कल मत आना 😡". Prism reads the mood from the words and the emoji together, and the voice acts it out.
+
+## Does it work?
+
+Each time, we locked the fix first. Then a different AI wrote messages it had never seen.
+
+| Risky messages read correctly | Before | After |
+|:---|:---:|:---:|
+| Symbols, like `O-` and `1½` | 18 of 48 | **45 of 48** |
+| Everyday typing, like CAPITALS and ⬅️ | 6 of 48 | **40 of 48** |
+| An independent check | 7 of 40 | **32 of 40** |
+
+- **It broke 1 of 104 ordinary messages.**
+- **Moods:** Prism got 21 of 24 right. A plain emoji list got 12.
+- **AI isn't always needed.** For everyday typing, plain code did slightly better (42 of 48) than code with Prism. We say so in [the report](docs/REPORT.md).
+
+### What we can't claim
+
+- The messages were made up to be risky, so this does not show how often it happens in real life.
+- Software judged most of it. Only two friends have done our listening test.
+- We improved the fix after these tests, and the newest version has not had a fresh one.
+- **Please don't rely on it for real medical or bank messages.**
+
+## Sarvam inside
+
+| Product | What it does here |
+|:---|:---|
+| **Sarvam's latest TTS model** | Every voice in the game, acted with real emotions |
+| **Saaras v4** | Listens to the voice and writes down what was really said |
+| **Sarvam Prism** | Picks the meaning of unclear symbols, reads moods, and checks if the meaning survived |
+| **Bulbul v4 Flash** | The public voice we compared with, and the backup |
+| **Sarvam 105B** | The rewrite option we tested, and decided not to use |
+
+---
+
+<details>
+<summary><b>Run it on your own computer</b></summary>
+
+<br>
+
+You need Node 20.6 or newer. There is nothing to install.
+
+**Only the game** (no key needed):
 
 ```bash
 python3 -m http.server 4173 --directory web
 ```
 
-Then open http://localhost:4173.
-
-## Try your own message
-
-The page at `/#try` reads what you type, and shows and reads the fix if something was lost. It needs a small server, so the key never reaches the browser:
+**With "Try your own message":** copy `.env.example` to `.env`, put your Sarvam key in it, then:
 
 ```bash
 node --env-file=.env server.js
 ```
 
-Then open http://localhost:4173/#try. Online it runs on Vercel (`api/try.js`). There, tries are counted in a small Redis database, and without one nobody gets through.
+Open http://localhost:4173. The example settings use Bulbul v4 Flash, which skips the same symbols but cannot act out moods.
 
-## Use the fix
+The key stays on the server and never reaches the browser. Online, `api/try.js` does the same job on Vercel. There, each person gets 20 tries a day and everyone together 200, counted in a small Redis database. If the counter stops working, nobody gets through.
 
-Needs Node 20.6 or newer and a Sarvam API key. There is nothing to install.
+</details>
 
-```bash
-cp .env.example .env
-```
+<details>
+<summary><b>Use the fix in your own code</b></summary>
 
-Put your key in `.env`, then:
+<br>
 
 ```js
 // try.mjs, run with: node --env-file=.env try.mjs
@@ -57,55 +138,40 @@ r.text    // "Patient needs O negative blood."
 r.unsure  // symbols it would not guess, for a person to check
 ```
 
-`repair(text)` without `prism` uses plain code rules and needs no key.
+- `repair(text)` alone uses plain code rules and needs no key.
+- 0.65 is how sure Prism must be. Below that, the symbol is reported instead of guessed.
+- `{ mood: true }` as the fourth argument adds stage directions such as `<angry>`. Use it only with a voice that can act.
 
-The example settings use Bulbul v4 Flash, the public voice. It skips the same symbols.
+</details>
 
-## How the fix works
+<details>
+<summary><b>Check our numbers</b></summary>
 
-1. **Code finds** the risky parts: symbols, fractions, styled letters, capitals, arrows, emoji, crossed-out text and short forms.
-2. **Code settles** the certain ones. A minus before ₹ is always "minus".
-3. **[Sarvam Prism](https://docs.sarvam.ai/api/token-factory/models/sarvam-prism) picks** the meaning of the unclear ones from a short fixed list. The dash in "O-" could be negative, minus, or only a joiner.
-4. **If Prism's probability is below 0.65**, the symbol is reported as unsure. It is not guessed.
-5. **Mood is optional.** With `{ mood: true }`, Prism reads the mood behind an emoji, and the fix adds it as a stage direction such as `<angry>`. Use this only with a voice that can act.
-6. **Code writes the words.** The AI never rewrites the sentence, so it cannot change the rest of the message.
+<br>
 
-## Does it work?
+| Command | What it does | Key? |
+|:---|:---|:---:|
+| `npm test` | Tests the fix, the game's words and the limits | No |
+| `python3 eval/heldout-1/score.py` | Works out the symbols result, with every hand correction and its reason | No |
+| `python3 eval/heldout-2/score.py` | The same for everyday typing | No |
+| `node --env-file=.env eval/findings.js mine` | Records the first 40 findings again, about 150 clips | Yes |
+| `node --env-file=.env eval/run.js eval/heldout-1/cases.json out.json` | Runs a whole comparison again | Yes |
 
-**Test 1, symbols.** 88 new messages, half English and half Hindi, written after the fix was locked. Each version was spoken by Sarvam's latest TTS model and written down by Saaras.
+</details>
 
-| | Risky messages read correctly (48) | Ordinary messages still fine (32) | Ordinary messages it broke |
-|---|---|---|---|
-| No fix | 18 | 29 | 0 |
-| Plain code rules | 45 | 28 | 3 |
-| Sarvam 105B rewrites the message | 44 | 27 | 4 |
-| **Code + Prism (this repo)** | **45** | **30** | **1** |
+<details>
+<summary><b>What is in each folder</b></summary>
 
-**Test 2, everyday typing** such as "𝗗𝗼 𝗻𝗼𝘁 pay", "PAYMENT FAILED" and "Turn ⬅️". 80 more new messages: no fix 6 of 48 risky ones right, plain code rules 42, 105B rewrite 33, code + Prism 40. Here plain code was enough.
-
-**Test 3, moods.** 24 new messages with an emoji: Prism picked the sender's mood 21 times, a plain emoji list 12.
-
-In test 1, the lead over plain rules is small. The other 8 messages were unclear on purpose; Prism flagged 3 of them. The messages were invented and the judge was software. Do not rely on this for real medical or bank messages. [The report](docs/REPORT.md) has the details.
-
-## Check it yourself
-
-| Command | What it does |
-|---|---|
-| `npm test` | Tests the fix. No key needed |
-| `python3 eval/heldout-1/score.py` | Works out the first table from the saved results. No key needed |
-| `python3 eval/heldout-2/score.py` | The same for test 2 |
-| `node --env-file=.env eval/findings.js mine` | Records every finding again, about 150 clips, using your key |
-| `node --env-file=.env eval/run.js eval/heldout-1/cases.json out.json` | Runs the whole comparison again, using your key |
-
-## What is where
+<br>
 
 | Folder | Contents |
-|---|---|
-| `web/` | The game |
-| `src/` | The fix (`repair.js`), the Prism step (`prism.js`) and the Sarvam calls (`sarvam.js`) |
-| `data/` | Every finding, and what was heard in each recording |
-| `eval/` | The comparison: messages, results and scoring |
-| `listening-test/` | A 12-message test for people: `build.mjs` makes the two pages, `score.mjs` counts the answers |
-| `docs/` | The report |
+|:---|:---|
+| `web/` | The game, the results page and "Try your own message" |
+| `src/` | The fix, the Prism step, the Sarvam calls and the limits |
+| `api/` | The small server that hides the key |
+| `data/` | Findings, and what was heard in each recording |
+| `eval/` | The comparisons: messages, results and scoring |
+| `listening-test/` | A 12-message test for people |
+| `docs/` | The report and pictures |
 
-**Sarvam products used:** Sarvam's latest TTS model, Bulbul v4 Flash, Saaras v4, Sarvam Prism, Sarvam 105B.
+</details>
