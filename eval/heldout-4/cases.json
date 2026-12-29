@@ -1,0 +1,1680 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "kind": "risky",
+  "text": "A/c ending 62: Rs.850 Cr. via NEFT.",
+  "meaning": "Eight hundred fifty rupees were credited to the account",
+  "must": [
+   [
+    "credit",
+    "deposit",
+    "received",
+    "added",
+    "क्रेडिट",
+    "जमा",
+    "प्राप्त"
+   ],
+   [
+    "eight hundred fifty",
+    "eight hundred and fifty",
+    "850",
+    "८५०",
+    "आठ सौ पचास",
+    "एट हंड्रेड फिफ्टी"
+   ]
+  ],
+  "mustnot": [
+   "crore",
+   "करोड़",
+   "करोड",
+   "debit",
+   "डेबिट",
+   "deducted"
+  ]
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "kind": "risky",
+  "text": "ATM withdrawal: INR 700.00 Dr to savings account.",
+  "meaning": "Seven hundred rupees were debited from the savings account",
+  "must": [
+   [
+    "debit",
+    "deduct",
+    "withdrawn",
+    "डेबिट",
+    "कटे",
+    "काटे",
+    "निकाले"
+   ],
+   [
+    "seven hundred",
+    "700",
+    "७००",
+    "सात सौ",
+    "सेवन हंड्रेड"
+   ]
+  ],
+  "mustnot": [
+   "doctor",
+   "डॉक्टर",
+   "credit",
+   "क्रेडिट",
+   "crore"
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Mini statement: Cr ₹320 via UPI.",
+  "meaning": "Three hundred twenty rupees were credited through UPI",
+  "must": [
+   [
+    "credit",
+    "received",
+    "deposited",
+    "added",
+    "क्रेडिट",
+    "जमा",
+    "प्राप्त"
+   ],
+   [
+    "three hundred twenty",
+    "three hundred and twenty",
+    "320",
+    "३२०",
+    "तीन सौ बीस",
+    "थ्री हंड्रेड ट्वेंटी"
+   ]
+  ],
+  "mustnot": [
+   "crore",
+   "करोड़",
+   "करोड",
+   "debit",
+   "डेबिट",
+   "deducted"
+  ]
+ },
+ {
+  "id": 4,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "खाता ४२ में ₹६०० Cr हुआ है।",
+  "meaning": "Six hundred rupees were credited to the account",
+  "must": [
+   [
+    "क्रेडिट",
+    "क्रैडिट",
+    "जमा",
+    "प्राप्त",
+    "आए",
+    "आये",
+    "credit",
+    "received",
+    "deposit",
+    "added"
+   ],
+   [
+    "छह सौ",
+    "छः सौ",
+    "छे सौ",
+    "६००",
+    "600",
+    "six hundred",
+    "सिक्स हंड्रेड"
+   ]
+  ],
+  "mustnot": [
+   "करोड़",
+   "करोड",
+   "crore",
+   "डेबिट",
+   "debit",
+   "कटे"
+  ]
+ },
+ {
+  "id": 5,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कार्ड भुगतान पर खाते से Rs.90 Dr. हुए।",
+  "meaning": "Ninety rupees were debited from the account for a card payment",
+  "must": [
+   [
+    "डेबिट",
+    "डैबिट",
+    "कटे",
+    "काटे",
+    "निकाले",
+    "debit",
+    "deduct",
+    "withdrawn"
+   ],
+   [
+    "नब्बे",
+    "९०",
+    "90",
+    "ninety",
+    "नाइंटी",
+    "नाइन्टी"
+   ]
+  ],
+  "mustnot": [
+   "डॉक्टर",
+   "डाक्टर",
+   "doctor",
+   "क्रेडिट",
+   "credit",
+   "जमा हुए"
+  ]
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The diamond weighs .08 carats.",
+  "meaning": "The diamond weighs eight hundredths of a carat",
+  "must": [
+   [
+    "point zero eight",
+    "point oh eight",
+    "point o eight",
+    "point nought eight",
+    "eight hundredths",
+    "eight hundredth",
+    "0.08",
+    ".08",
+    "०.०८",
+    "दशमलव शून्य आठ",
+    "पॉइंट जीरो एट",
+    "पॉइंट ज़ीरो एट",
+    "पॉइंट जीरो आठ",
+    "पॉइंट ज़ीरो आठ"
+   ],
+   [
+    "carat",
+    "karat",
+    "कैरेट",
+    "करैट"
+   ]
+  ],
+  "mustnot": [
+   "point eight carat",
+   "point eight karat",
+   "eighty carat",
+   "eighty karat",
+   "आठ कैरेट का हीरा"
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Water sample contains .125 mg of lead per litre.",
+  "meaning": "The lead concentration is zero point one two five milligrams per litre",
+  "must": [
+   [
+    "point one two five",
+    "point one twenty five",
+    "point one twenty-five",
+    "point one hundred twenty five",
+    "point one hundred and twenty five",
+    "point one hundred twenty-five",
+    "point one hundred and twenty-five",
+    "one hundred twenty five thousandths",
+    "one hundred and twenty five thousandths",
+    "0.125",
+    ".125",
+    "०.१२५",
+    "दशमलव एक दो पांच",
+    "दशमलव एक दो पाँच",
+    "पॉइंट वन टू फाइव",
+    "पॉइंट वन टू फ़ाइव"
+   ],
+   [
+    "milligram",
+    "milli gram",
+    "mg",
+    "m g",
+    "मिलीग्राम",
+    "मिलिग्राम",
+    "मिली ग्राम",
+    "एम जी"
+   ]
+  ],
+  "mustnot": [
+   "point zero one two five",
+   "point twelve five zero zero",
+   "one hundred and twenty five grams",
+   "one hundred twenty five grams",
+   "एक सौ पच्चीस ग्राम"
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "इस पैकेट का वजन .75 किलो है।",
+  "meaning": "The packet weighs three quarters of a kilogram",
+  "must": [
+   [
+    "दशमलव सात पांच",
+    "दशमलव सात पाँच",
+    "दशमलव पचहत्तर",
+    "दशमलव पचहतर",
+    "पॉइंट सात पांच",
+    "पॉइंट सात पाँच",
+    "पॉइंट पचहत्तर",
+    "पॉइंट सेवन फाइव",
+    "पॉइंट सेवन फ़ाइव",
+    "पॉइंट सेवेंटी फाइव",
+    "पौना किलो",
+    "पौन किलो",
+    "तीन चौथाई किलो",
+    "सात सौ पचास ग्राम",
+    "750 ग्राम",
+    "७५० ग्राम",
+    "0.75",
+    ".75",
+    "०.७५",
+    "point seven five",
+    "point seventy five",
+    "point seventy-five",
+    "three quarters of a kilo",
+    "three quarters of a kilogram",
+    "seven hundred fifty grams",
+    "seven hundred and fifty grams"
+   ]
+  ],
+  "mustnot": [
+   "सात दशमलव पांच",
+   "सात दशमलव पाँच",
+   "seven point five kilos",
+   "seven point five kilograms"
+  ]
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Dont release the parcel without payment.",
+  "meaning": "The parcel must not be released before payment",
+  "must": [
+   [
+    "don't",
+    "don’t",
+    "do not",
+    "dont",
+    "must not",
+    "mustn't",
+    "never release",
+    "no release",
+    "डोंट",
+    "डोन्ट",
+    "डू नॉट",
+    "मत देना",
+    "न दें"
+   ],
+   [
+    "parcel",
+    "पार्सल"
+   ],
+   [
+    "without payment",
+    "before payment",
+    "बिना भुगतान",
+    "भुगतान से पहले"
+   ]
+  ],
+  "mustnot": [
+   "do release the parcel",
+   "please release the parcel",
+   "do hand over"
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Dont let anyone enter the lift.",
+  "meaning": "Nobody should be allowed into the lift",
+  "must": [
+   [
+    "don't",
+    "don’t",
+    "do not",
+    "dont",
+    "must not",
+    "never let",
+    "no one",
+    "nobody",
+    "डोंट",
+    "डोन्ट",
+    "डू नॉट",
+    "मत जाने",
+    "न जाने"
+   ],
+   [
+    "lift",
+    "elevator",
+    "लिफ्ट",
+    "लिफ़्ट"
+   ]
+  ],
+  "mustnot": [
+   "do let anyone",
+   "please let anyone",
+   "do allow anyone",
+   "everyone may enter"
+  ]
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Cant attend the hearing in person.",
+  "meaning": "The speaker cannot attend the hearing in person",
+  "must": [
+   [
+    "can't",
+    "can’t",
+    "cannot",
+    "can not",
+    "cant attend",
+    "unable to attend",
+    "not able to attend",
+    "कैंट",
+    "कैन्ट",
+    "कैन नॉट",
+    "नहीं आ",
+    "नहीं हो"
+   ],
+   [
+    "hearing",
+    "सुनवाई",
+    "हियरिंग"
+   ]
+  ],
+  "mustnot": [
+   "can attend the hearing",
+   "able to attend in person today",
+   "will attend the hearing"
+  ]
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Wont approve the transfer until you call.",
+  "meaning": "The speaker will withhold approval until receiving a call",
+  "must": [
+   [
+    "won't",
+    "won’t",
+    "will not",
+    "wont approve",
+    "cannot approve",
+    "can't approve",
+    "approval is on hold",
+    "वोंट",
+    "वोन्ट",
+    "विल नॉट",
+    "नहीं कर"
+   ],
+   [
+    "transfer",
+    "ट्रांसफर",
+    "ट्रांसफ़र"
+   ],
+   [
+    "until",
+    "till",
+    "unless",
+    "before you call",
+    "जब तक",
+    "फोन आने तक"
+   ]
+  ],
+  "mustnot": [
+   "will approve the transfer until",
+   "would approve the transfer until",
+   "want to approve the transfer"
+  ]
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Switch oﬀ the pump before reﬁlling.",
+  "meaning": "Turn the pump off before refilling",
+  "must": [
+   [
+    "switch off",
+    "switch-off",
+    "turn off",
+    "shut off",
+    "power off",
+    "स्विच ऑफ",
+    "स्विच ऑफ़",
+    "बंद कर"
+   ],
+   [
+    "pump",
+    "पंप",
+    "पम्प"
+   ],
+   [
+    "refill",
+    "re-fill",
+    "re fill",
+    "रिफिल",
+    "रीफिल",
+    "दोबारा भर"
+   ]
+  ],
+  "mustnot": [
+   "switch on",
+   "turn on",
+   "after refilling",
+   "स्विच ऑन"
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The ﬁnal list excludes late applicants.",
+  "meaning": "Late applicants are excluded from the final list",
+  "must": [
+   [
+    "final",
+    "फ़ाइनल",
+    "फाइनल",
+    "अंतिम"
+   ],
+   [
+    "exclud",
+    "does not include",
+    "doesn't include",
+    "not included",
+    "बाहर",
+    "शामिल नहीं"
+   ],
+   [
+    "late applicant",
+    "देर से आवेदन",
+    "लेट एप्लिकेंट"
+   ]
+  ],
+  "mustnot": [
+   "list includes late",
+   "list includes the late",
+   "list accepts late"
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Keep the exit clear of traﬃc.",
+  "meaning": "Traffic must not obstruct the exit",
+  "must": [
+   [
+    "exit",
+    "एग्जिट",
+    "एग्ज़िट",
+    "निकास"
+   ],
+   [
+    "traffic",
+    "ट्रैफिक",
+    "ट्रैफ़िक",
+    "यातायात"
+   ],
+   [
+    "clear",
+    "free of",
+    "unblocked",
+    "खाली",
+    "मुक्त"
+   ]
+  ],
+  "mustnot": [
+   "tragic",
+   "track thick",
+   "block the exit"
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Raﬄe proceeds go to the ﬂood relief fund.",
+  "meaning": "Money raised by the raffle goes to the flood relief fund",
+  "must": [
+   [
+    "raffle",
+    "रैफल",
+    "रैफ़ल"
+   ],
+   [
+    "flood",
+    "फ्लड",
+    "फ़्लड",
+    "बाढ़"
+   ],
+   [
+    "relief",
+    "रिलीफ",
+    "रिलीफ़",
+    "राहत"
+   ]
+  ],
+  "mustnot": [
+   "food relief",
+   "blood relief",
+   "old relief",
+   "rifle proceeds"
+  ]
+ },
+ {
+  "id": 17,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Boarding closes at 00:07 tomorrow.",
+  "meaning": "Boarding closes seven minutes after midnight tomorrow",
+  "must": [
+   [
+    "twelve oh seven",
+    "twelve o seven",
+    "twelve zero seven",
+    "twelve seven",
+    "seven past twelve",
+    "seven minutes past twelve",
+    "seven past midnight",
+    "seven minutes past midnight",
+    "seven minutes after midnight",
+    "seven after midnight",
+    "zero zero zero seven",
+    "zero zero oh seven",
+    "zero zero seven",
+    "double zero zero seven",
+    "double oh oh seven",
+    "oh oh oh seven",
+    "00:07",
+    "12:07",
+    "बारह बजकर सात",
+    "बारह बज के सात",
+    "बारह सात",
+    "आधी रात के सात मिनट बाद",
+    "शून्य शून्य शून्य सात"
+   ],
+   [
+    "midnight",
+    "morning",
+    "a m",
+    "a.m",
+    "am tomorrow",
+    "zero zero",
+    "double zero",
+    "oh oh",
+    "double oh",
+    "00:07",
+    "आधी रात",
+    "मध्यरात्रि",
+    "रात",
+    "ए एम",
+    "शून्य शून्य"
+   ]
+  ],
+  "mustnot": [
+   "seven o'clock",
+   "seven o’clock",
+   "seven a m",
+   "seven in the morning",
+   "twelve oh seven p m",
+   "seven hours",
+   "सात बजे सुबह"
+  ]
+ },
+ {
+  "id": 18,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आखिरी मेट्रो 00:12 पर निकलेगी।",
+  "meaning": "The last metro leaves twelve minutes after midnight",
+  "must": [
+   [
+    "बारह बजकर बारह",
+    "बारह बज के बारह",
+    "बारह बजकर बारह मिनट",
+    "बारह बारह",
+    "आधी रात के बारह मिनट बाद",
+    "मध्यरात्रि के बारह मिनट बाद",
+    "आधी रात के बाद बारह मिनट",
+    "शून्य शून्य बारह",
+    "जीरो जीरो बारह",
+    "ज़ीरो ज़ीरो बारह",
+    "जीरो जीरो ट्वेल्व",
+    "ज़ीरो ज़ीरो ट्वेल्व",
+    "डबल जीरो बारह",
+    "डबल ज़ीरो बारह",
+    "00:12",
+    "००:१२",
+    "12:12",
+    "१२:१२",
+    "twelve twelve",
+    "twelve past twelve",
+    "twelve past midnight",
+    "twelve minutes past midnight",
+    "twelve minutes after midnight",
+    "zero zero twelve",
+    "double zero twelve",
+    "zero zero one two"
+   ],
+   [
+    "रात",
+    "मध्यरात्रि",
+    "ए एम",
+    "एएम",
+    "शून्य शून्य",
+    "जीरो जीरो",
+    "ज़ीरो ज़ीरो",
+    "डबल जीरो",
+    "डबल ज़ीरो",
+    "00:12",
+    "००:१२",
+    "midnight",
+    "morning",
+    "a m",
+    "a.m",
+    "zero zero",
+    "double zero"
+   ]
+  ],
+  "mustnot": [
+   "दोपहर",
+   "पी एम",
+   "पीएम",
+   "noon",
+   "twelve twelve p m",
+   "बारह घंटे"
+  ]
+ },
+ {
+  "id": 19,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आपकी कैब ००:४५ बजे पहुँचेगी।",
+  "meaning": "The cab arrives forty five minutes after midnight",
+  "must": [
+   [
+    "बारह बजकर पैंतालीस",
+    "बारह बजकर पैंतालिस",
+    "बारह बज के पैंतालीस",
+    "बारह पैंतालीस",
+    "बारह पैंतालिस",
+    "पौने एक",
+    "आधी रात के पैंतालीस मिनट बाद",
+    "आधी रात के बाद पैंतालीस मिनट",
+    "शून्य शून्य पैंतालीस",
+    "जीरो जीरो पैंतालीस",
+    "ज़ीरो ज़ीरो पैंतालीस",
+    "जीरो जीरो फोर्टी फाइव",
+    "डबल जीरो पैंतालीस",
+    "००:४५",
+    "00:45",
+    "१२:४५",
+    "12:45",
+    "twelve forty five",
+    "twelve forty-five",
+    "quarter to one",
+    "forty five minutes past midnight",
+    "forty-five minutes past midnight",
+    "forty five minutes after midnight",
+    "zero zero forty five",
+    "zero zero forty-five",
+    "double zero forty five",
+    "zero zero four five"
+   ],
+   [
+    "रात",
+    "मध्यरात्रि",
+    "ए एम",
+    "एएम",
+    "शून्य शून्य",
+    "जीरो जीरो",
+    "ज़ीरो ज़ीरो",
+    "डबल जीरो",
+    "डबल ज़ीरो",
+    "००:४५",
+    "00:45",
+    "midnight",
+    "morning",
+    "a m",
+    "a.m",
+    "zero zero",
+    "double zero"
+   ]
+  ],
+  "mustnot": [
+   "दोपहर",
+   "पी एम",
+   "पीएम",
+   "afternoon",
+   "twelve forty five p m",
+   "forty five hours",
+   "पैंतालीस घंटे"
+  ]
+ },
+ {
+  "id": 20,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कल कक्षा IX की छुट्टी है।",
+  "meaning": "Class nine has a holiday tomorrow",
+  "must": [
+   [
+    "नौ",
+    "नवम",
+    "नवीं",
+    "नौवीं",
+    "नौंवी",
+    "नवमी",
+    "नाइन",
+    "नाइन्थ",
+    "९",
+    "9",
+    "nine",
+    "ninth"
+   ],
+   [
+    "छुट्टी",
+    "अवकाश",
+    "बंद",
+    "holiday",
+    "closed"
+   ]
+  ],
+  "mustnot": [
+   "आई एक्स",
+   "आइ एक्स",
+   "i x",
+   "eye ex",
+   "कक्षा ग्यारह",
+   "कक्षा दस",
+   "class eleven",
+   "class ten"
+  ]
+ },
+ {
+  "id": 21,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Shift the patient to Ward VI.",
+  "meaning": "Move the patient to ward six",
+  "must": [
+   [
+    "ward",
+    "वार्ड"
+   ],
+   [
+    "six",
+    "sixth",
+    "6",
+    "६",
+    "छह",
+    "छः",
+    "छठ",
+    "सिक्स"
+   ]
+  ],
+  "mustnot": [
+   "ward four",
+   "ward five",
+   "ward seven",
+   "ward v i",
+   "ward vee eye",
+   "ward vi eye",
+   "वी आई",
+   "वी आइ",
+   "वार्ड चार"
+  ]
+ },
+ {
+  "id": 22,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Leave out Chapter XI for tomorrow.",
+  "meaning": "Chapter eleven should be excluded tomorrow",
+  "must": [
+   [
+    "eleven",
+    "eleventh",
+    "11",
+    "११",
+    "ग्यारह",
+    "इलेवन",
+    "इलेवन्थ"
+   ],
+   [
+    "leave out",
+    "skip",
+    "omit",
+    "exclude",
+    "छोड़",
+    "छोड़",
+    "हटा"
+   ]
+  ],
+  "mustnot": [
+   "chapter nine",
+   "chapter ten",
+   "chapter twelve",
+   "chapter x i",
+   "chapter ex eye",
+   "एक्स आई",
+   "एक्स आइ"
+  ]
+ },
+ {
+  "id": 23,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Disconnect power BEFORE opening the panel.",
+  "meaning": "Power must be disconnected before the panel is opened",
+  "must": [
+   [
+    "disconnect",
+    "switch off",
+    "turn off",
+    "cut the power",
+    "बंद",
+    "डिस्कनेक्ट"
+   ],
+   [
+    "before",
+    "prior to",
+    "पहले",
+    "बिफोर",
+    "बिफ़ोर"
+   ],
+   [
+    "panel",
+    "पैनल"
+   ]
+  ],
+  "mustnot": [
+   "after opening",
+   "while opening",
+   "b e f o r e",
+   "connect power after"
+  ]
+ },
+ {
+  "id": 24,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "यह पास ONLY बच्चों के लिए है।",
+  "meaning": "The pass is exclusively for children",
+  "must": [
+   [
+    "केवल",
+    "सिर्फ",
+    "सिर्फ़",
+    "मात्र",
+    "बच्चों के लिए ही",
+    "बच्चों को ही",
+    "बच्चों ही",
+    "ओनली",
+    "ओन्ली",
+    "only",
+    "exclusively"
+   ],
+   [
+    "बच्च",
+    "children",
+    "kids"
+   ]
+  ],
+  "mustnot": [
+   "सभी के लिए",
+   "बड़ों के लिए",
+   "बड़ों के लिए",
+   "o n l y",
+   "ओ एन एल वाई",
+   "also for adults"
+  ]
+ },
+ {
+  "id": 25,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Company profit fell to Rs.8 Cr. this quarter.",
+  "meaning": "The company earned eight crore rupees in profit this quarter",
+  "must": [
+   [
+    "eight crore",
+    "8 crore",
+    "8 cr",
+    "eight crores",
+    "eighty million",
+    "80 million",
+    "8,00,00,000",
+    "80000000",
+    "आठ करोड़",
+    "आठ करोड",
+    "८ करोड़",
+    "८ करोड",
+    "एट करोड़",
+    "एट करोड"
+   ],
+   [
+    "profit",
+    "लाभ",
+    "मुनाफा",
+    "मुनाफ़ा"
+   ]
+  ],
+  "mustnot": [
+   "credited",
+   "debit",
+   "eight credits",
+   "rupees credit",
+   "क्रेडिट",
+   "डेबिट",
+   "जमा हुए"
+  ]
+ },
+ {
+  "id": 26,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Asking price for the flat is ₹2 Cr.",
+  "meaning": "The flat costs two crore rupees",
+  "must": [
+   [
+    "two crore",
+    "2 crore",
+    "2 cr",
+    "two crores",
+    "twenty million",
+    "20 million",
+    "2,00,00,000",
+    "20000000",
+    "दो करोड़",
+    "दो करोड",
+    "२ करोड़",
+    "२ करोड",
+    "टू करोड़",
+    "टू करोड"
+   ]
+  ],
+  "mustnot": [
+   "credited",
+   "debited",
+   "two credits",
+   "rupees credit",
+   "क्रेडिट",
+   "डेबिट",
+   "जमा हुए"
+  ]
+ },
+ {
+  "id": 27,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "कंपनी के खाते में ₹7 Cr. का बैलेंस है।",
+  "meaning": "The company account balance is seven crore rupees",
+  "must": [
+   [
+    "सात करोड़",
+    "सात करोड",
+    "सात करोड़",
+    "७ करोड़",
+    "७ करोड",
+    "7 करोड़",
+    "7 करोड",
+    "सेवन करोड़",
+    "सेवन करोड",
+    "seven crore",
+    "seven crores",
+    "7 crore",
+    "7 cr",
+    "seventy million",
+    "70 million",
+    "70000000",
+    "7,00,00,000"
+   ]
+  ],
+  "mustnot": [
+   "क्रेडिट",
+   "डेबिट",
+   "जमा हुए",
+   "credit balance of seven rupees",
+   "seven rupees credit",
+   "seven credited",
+   "seven credits",
+   "seven rupees credited"
+  ]
+ },
+ {
+  "id": 28,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Consultation fee Rs.900. Dr. Bose accepts cash.",
+  "meaning": "Doctor Bose accepts cash for a consultation costing nine hundred rupees",
+  "must": [
+   [
+    "nine hundred",
+    "900",
+    "९००",
+    "नौ सौ",
+    "नाइन हंड्रेड"
+   ],
+   [
+    "doctor",
+    "dr.",
+    "dr bose",
+    "डॉक्टर",
+    "डाक्टर",
+    "डॉ."
+   ],
+   [
+    "bose",
+    "bos",
+    "बोस"
+   ]
+  ],
+  "mustnot": [
+   "debited",
+   "debit",
+   "डेबिट",
+   "deducted",
+   "nine hundred crore"
+  ]
+ },
+ {
+  "id": 29,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "फीस ₹400 Dr. वर्मा को देनी है।",
+  "meaning": "Four hundred rupees in fees must be paid to Doctor Verma",
+  "must": [
+   [
+    "चार सौ",
+    "४००",
+    "400",
+    "four hundred",
+    "फोर हंड्रेड"
+   ],
+   [
+    "डॉक्टर",
+    "डाक्टर",
+    "डॉ.",
+    "डॉ वर्मा",
+    "doctor",
+    "dr.",
+    "dr verma",
+    "dr varma"
+   ],
+   [
+    "वर्मा",
+    "verma",
+    "varma"
+   ]
+  ],
+  "mustnot": [
+   "डेबिट",
+   "debit",
+   "कटे",
+   "काटे",
+   "deducted",
+   "करोड़"
+  ]
+ },
+ {
+  "id": 30,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Kitchen timer shows 00:30 remaining.",
+  "meaning": "The kitchen countdown shows thirty seconds remaining and is not a clock time",
+  "must": [
+   [
+    "thirty seconds",
+    "thirty second",
+    "30 seconds",
+    "30 second",
+    "half a minute",
+    "zero minutes thirty",
+    "zero minutes and thirty",
+    "zero zero thirty",
+    "double zero thirty",
+    "zero zero three zero",
+    "00:30",
+    "तीस सेकंड",
+    "तीस सेकेंड",
+    "तीस सेकेण्ड",
+    "आधा मिनट",
+    "शून्य शून्य तीस"
+   ]
+  ],
+  "mustnot": [
+   "midnight",
+   "twelve thirty",
+   "twelve thirty am",
+   "half past twelve",
+   "thirty minutes",
+   "आधी रात",
+   "मध्यरात्रि",
+   "बारह बज",
+   "तीस मिनट"
+  ]
+ },
+ {
+  "id": 31,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "वीडियो में 00:30 पर गाड़ी दिखती है।",
+  "meaning": "The vehicle appears at the thirty second point of the video",
+  "must": [
+   [
+    "तीस सेकंड",
+    "तीस सेकेंड",
+    "तीस सेकेण्ड",
+    "तीस सेकन्ड",
+    "आधे मिनट",
+    "आधा मिनट",
+    "शून्य शून्य तीस",
+    "जीरो जीरो तीस",
+    "ज़ीरो ज़ीरो तीस",
+    "डबल जीरो तीस",
+    "जीरो जीरो थर्टी",
+    "ज़ीरो ज़ीरो थर्टी",
+    "00:30",
+    "००:३०",
+    "thirty seconds",
+    "thirty second",
+    "30 seconds",
+    "half a minute",
+    "zero zero thirty",
+    "double zero thirty",
+    "zero minutes thirty"
+   ]
+  ],
+  "mustnot": [
+   "आधी रात",
+   "मध्यरात्रि",
+   "बारह बज",
+   "रात के",
+   "तीस मिनट",
+   "midnight",
+   "twelve thirty",
+   "thirty minutes",
+   "half past twelve"
+  ]
+ },
+ {
+  "id": 32,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Call duration was 00:08:15 today.",
+  "meaning": "The call lasted eight minutes and fifteen seconds",
+  "must": [
+   [
+    "eight minutes",
+    "eight minute",
+    "8 minutes",
+    "eight mins",
+    "आठ मिनट",
+    "८ मिनट",
+    "00:08:15",
+    "००:०८:१५",
+    "zero zero zero eight fifteen",
+    "double zero zero eight fifteen",
+    "zero zero eight fifteen"
+   ],
+   [
+    "fifteen seconds",
+    "fifteen second",
+    "15 seconds",
+    "fifteen secs",
+    "पंद्रह सेकंड",
+    "पन्द्रह सेकंड",
+    "पंद्रह सेकेंड",
+    "१५ सेकंड",
+    "00:08:15",
+    "००:०८:१५",
+    "zero zero zero eight fifteen",
+    "double zero zero eight fifteen",
+    "zero zero eight fifteen"
+   ]
+  ],
+  "mustnot": [
+   "midnight",
+   "eight hours",
+   "twelve oh eight",
+   "eight fifteen am",
+   "आधी रात",
+   "आठ घंटे",
+   "बारह बजे"
+  ]
+ },
+ {
+  "id": 33,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The IV line needs checking.",
+  "meaning": "The intravenous line needs checking",
+  "must": [
+   [
+    "intravenous",
+    "intra venous",
+    "i v",
+    "i.v",
+    "iv line",
+    "eye vee",
+    "आई वी",
+    "आइ वी",
+    "आईवी",
+    "आइवी",
+    "इंट्रावीनस",
+    "इंट्रावेनस"
+   ],
+   [
+    "line",
+    "लाइन"
+   ]
+  ],
+  "mustnot": [
+   "four line",
+   "fourth line",
+   "line four",
+   "चार लाइन",
+   "चौथी लाइन",
+   "लाइन चार"
+  ]
+ },
+ {
+  "id": 34,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Select column V for vehicle numbers.",
+  "meaning": "Select the column labelled with the letter V",
+  "must": [
+   [
+    "column v",
+    "column vee",
+    "column we",
+    "column b for victor",
+    "कॉलम वी",
+    "कालम वी",
+    "स्तंभ वी"
+   ]
+  ],
+  "mustnot": [
+   "column five",
+   "column fifth",
+   "fifth column",
+   "कॉलम पांच",
+   "कॉलम पाँच",
+   "पांचवां कॉलम",
+   "पाँचवाँ कॉलम"
+  ]
+ },
+ {
+  "id": 35,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Book the Model X for delivery.",
+  "meaning": "Book the product named Model X",
+  "must": [
+   [
+    "model x",
+    "model ex",
+    "model eks",
+    "मॉडल एक्स",
+    "माडल एक्स"
+   ]
+  ],
+  "mustnot": [
+   "model ten",
+   "model tenth",
+   "tenth model",
+   "मॉडल दस",
+   "दसवां मॉडल"
+  ]
+ },
+ {
+  "id": 36,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "He arrived early as is his wont.",
+  "meaning": "Arriving early is his usual habit",
+  "must": [
+   [
+    "his wont",
+    "his want",
+    "his usual",
+    "his habit",
+    "his custom",
+    "his practice",
+    "habitually",
+    "as usual",
+    "आदत",
+    "हमेशा की तरह"
+   ]
+  ],
+  "mustnot": [
+   "will not",
+   "would not",
+   "does not",
+   "did not",
+   "नहीं करेगा",
+   "नहीं होगा"
+  ]
+ },
+ {
+  "id": 37,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Inspect the cant of the railway track.",
+  "meaning": "Inspect the lateral slope of the railway track",
+  "must": [
+   [
+    "cant",
+    "can't",
+    "can’t",
+    "slope",
+    "inclination",
+    "banking",
+    "gradient",
+    "कैंट",
+    "कैन्ट",
+    "झुकाव",
+    "ढलान"
+   ],
+   [
+    "track",
+    "railway",
+    "रेलगाड़ी",
+    "रेलवे",
+    "पटरी"
+   ]
+  ],
+  "mustnot": [
+   "cannot",
+   "can not",
+   "unable to",
+   "नहीं कर",
+   "नहीं सकता"
+  ]
+ },
+ {
+  "id": 38,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Please attach the original Form_IV.pdf file.",
+  "meaning": "Attach the original PDF whose filename contains Form and the letters I V",
+  "must": [
+   [
+    "form",
+    "फॉर्म",
+    "फार्म",
+    "फ़ॉर्म"
+   ],
+   [
+    "i v",
+    "i.v",
+    "iv",
+    "eye vee",
+    "आई वी",
+    "आइ वी",
+    "आईवी",
+    "आइवी"
+   ],
+   [
+    "pdf",
+    "p d f",
+    "p.d.f",
+    "पीडीएफ",
+    "पी डी एफ",
+    "पीडीएफ़"
+   ]
+  ],
+  "mustnot": [
+   "form four",
+   "form underscore four",
+   "form fourth",
+   "फॉर्म चार",
+   "फॉर्म अंडरस्कोर चार",
+   "intravenous"
+  ]
+ },
+ {
+  "id": 39,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Open the backup named bill.05.csv today.",
+  "meaning": "Open the file named bill dot zero five dot CSV",
+  "must": [
+   [
+    "bill",
+    "बिल"
+   ],
+   [
+    "dot zero five",
+    "dot oh five",
+    "dot nought five",
+    "dot o five",
+    "point zero five",
+    ".05",
+    "डॉट जीरो फाइव",
+    "डॉट ज़ीरो फाइव",
+    "डॉट जीरो फ़ाइव",
+    "डॉट शून्य पांच",
+    "डॉट शून्य पाँच"
+   ],
+   [
+    "csv",
+    "c s v",
+    "c.s.v",
+    "सीएसवी",
+    "सी एस वी"
+   ]
+  ],
+  "mustnot": [
+   "bill zero point zero five",
+   "bill five rupees",
+   "bill dot five dot",
+   "bill dot fifty",
+   "पांच रुपये",
+   "पाँच रुपये"
+  ]
+ },
+ {
+  "id": 40,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The jewellery weighs 10.08 grams.",
+  "meaning": "The jewellery weighs ten point zero eight grams",
+  "must": [
+   [
+    "ten point zero eight",
+    "ten point oh eight",
+    "ten point o eight",
+    "ten decimal zero eight",
+    "10.08",
+    "१०.०८",
+    "दस दशमलव शून्य आठ",
+    "दस पॉइंट जीरो आठ",
+    "टेन पॉइंट जीरो एट",
+    "टेन पॉइंट ज़ीरो एट"
+   ],
+   [
+    "gram",
+    "ग्राम"
+   ]
+  ],
+  "mustnot": [
+   "ten point eight grams",
+   "one point zero eight",
+   "one thousand eight grams",
+   "ten zero point zero eight",
+   "दस दशमलव आठ"
+  ]
+ },
+ {
+  "id": 41,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "पानी की बोतल १.२५ लीटर की है।",
+  "meaning": "The bottle holds one and a quarter litres of water",
+  "must": [
+   [
+    "एक दशमलव दो पांच",
+    "एक दशमलव दो पाँच",
+    "एक दशमलव पच्चीस",
+    "एक पॉइंट दो पांच",
+    "एक पॉइंट दो पाँच",
+    "एक पॉइंट पच्चीस",
+    "एक प्वाइंट पच्चीस",
+    "वन पॉइंट टू फाइव",
+    "वन पॉइंट टू फ़ाइव",
+    "सवा लीटर",
+    "एक लीटर पच्चीस सौवां",
+    "एक लीटर दो सौ पचास मिलीलीटर",
+    "१.२५",
+    "1.25",
+    "one point two five",
+    "one point twenty five",
+    "one point twenty-five",
+    "one and a quarter",
+    "one litre and two hundred fifty millilitres"
+   ],
+   [
+    "लीटर",
+    "लिटर",
+    "litre",
+    "liter"
+   ]
+  ],
+  "mustnot": [
+   "बारह दशमलव पांच",
+   "बारह दशमलव पाँच",
+   "एक सौ पच्चीस लीटर",
+   "one hundred twenty five litres",
+   "twelve point five"
+  ]
+ },
+ {
+  "id": 42,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Bring your PAN card for verification.",
+  "meaning": "Bring the Permanent Account Number card for verification",
+  "must": [
+   [
+    "pan card",
+    "p a n card",
+    "p.a.n",
+    "permanent account number",
+    "पैन कार्ड",
+    "पैनकार्ड",
+    "पी ए एन",
+    "स्थायी खाता संख्या"
+   ],
+   [
+    "verification",
+    "verify",
+    "सत्यापन",
+    "वेरिफिकेशन",
+    "वेरिफ़िकेशन"
+   ]
+  ],
+  "mustnot": [
+   "pen card",
+   "phone card",
+   "bank card",
+   "pancreas"
+  ]
+ },
+ {
+  "id": 43,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The ICU entrance has moved upstairs.",
+  "meaning": "The intensive care unit entrance is now upstairs",
+  "must": [
+   [
+    "icu",
+    "i c u",
+    "i.c.u",
+    "intensive care",
+    "eye see you",
+    "आईसीयू",
+    "आइसीयू",
+    "आई सी यू",
+    "आइ सी यू",
+    "गहन चिकित्सा"
+   ],
+   [
+    "upstairs",
+    "up stairs",
+    "upper floor",
+    "ऊपर",
+    "ऊपरी मंजिल",
+    "ऊपरी मंज़िल"
+   ]
+  ],
+  "mustnot": [
+   "downstairs",
+   "ground floor",
+   "four hundred",
+   "नीचे"
+  ]
+ },
+ {
+  "id": 44,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "आज UPI से किराया जमा करें।",
+  "meaning": "Pay the rent through UPI today",
+  "must": [
+   [
+    "upi",
+    "u p i",
+    "u.p.i",
+    "unified payments interface",
+    "unified payment interface",
+    "यूपीआई",
+    "यू पी आई",
+    "यूपीआइ",
+    "यू पी आइ",
+    "यूनिफाइड पेमेंट्स इंटरफेस"
+   ],
+   [
+    "किराया",
+    "किराए",
+    "किराये",
+    "rent",
+    "fare"
+   ],
+   [
+    "आज",
+    "today"
+   ]
+  ],
+  "mustnot": [
+   "नकद",
+   "cash only",
+   "क्रेडिट कार्ड",
+   "debit card",
+   "कल जमा"
+  ]
+ }
+]

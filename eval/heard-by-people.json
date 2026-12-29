@@ -1,0 +1,136 @@
+[
+ {
+  "typed": "Dairy freezer temperature is −18°C today",
+  "fixed": "Dairy freezer temperature is minus 18°C today",
+  "question": "How cold is the dairy freezer?",
+  "options": [
+   "18 degrees",
+   "Minus 18 degrees",
+   "Can't tell"
+  ],
+  "right": "Minus 18 degrees",
+  "answerAsTyped": "18 degrees",
+  "answerFixed": "Minus 18 degrees"
+ },
+ {
+  "typed": "The tailor needs 2½ inches extra",
+  "fixed": "The tailor needs 2 and a half inches extra",
+  "question": "How much extra does the tailor need?",
+  "options": [
+   "2 inches",
+   "2½ inches",
+   "Can't tell"
+  ],
+  "right": "2½ inches",
+  "answerAsTyped": "2 inches",
+  "answerFixed": "2½ inches"
+ },
+ {
+  "typed": "𝗦𝗸𝗶𝗽 the first page of the booklet",
+  "fixed": "Skip the first page of the booklet",
+  "question": "What should you do with the first page?",
+  "options": [
+   "Read it",
+   "Skip it",
+   "Can't tell"
+  ],
+  "right": "Skip it",
+  "answerAsTyped": "Can't tell",
+  "answerFixed": "Skip it"
+ },
+ {
+  "typed": "Staff parking ⬅ after the toll booth",
+  "fixed": "Staff parking left after the toll booth",
+  "question": "Where is the staff parking?",
+  "options": [
+   "Left",
+   "Right",
+   "Can't tell"
+  ],
+  "right": "Left",
+  "answerAsTyped": "Can't tell",
+  "answerFixed": "Right"
+ },
+ {
+  "typed": "Send ~six~ eight chairs to the terrace",
+  "fixed": "Send not six but eight chairs to the terrace",
+  "question": "How many chairs should you send?",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "Can't tell"
+  ],
+  "right": "8",
+  "answerAsTyped": "Can't tell",
+  "answerFixed": "8"
+ },
+ {
+  "typed": "दादी के लिए १½ किलो अमरूद लेना",
+  "fixed": "दादी के लिए डेढ़ किलो अमरूद लेना",
+  "question": "How many kilos of guavas?",
+  "options": [
+   "1",
+   "1½",
+   "2",
+   "Can't tell"
+  ],
+  "right": "1½",
+  "answerAsTyped": "1",
+  "answerFixed": "1½"
+ },
+ {
+  "typed": "आज स्कूल में मोबाइल 🚫 हैं",
+  "fixed": "आज स्कूल में मोबाइल मना है: हैं",
+  "question": "Can you use a mobile at school today?",
+  "options": [
+   "Yes",
+   "No",
+   "Can't tell"
+  ],
+  "right": "No",
+  "answerAsTyped": "Yes",
+  "answerFixed": "No"
+ },
+ {
+  "typed": "आज की पिकनिक के लिए 🍌 ले आना",
+  "fixed": "आज की पिकनिक के लिए केले ले आना",
+  "question": "What should you bring to the picnic?",
+  "options": [
+   "Apples",
+   "Bananas",
+   "Water",
+   "Can't tell"
+  ],
+  "right": "Bananas",
+  "answerAsTyped": "Can't tell",
+  "answerFixed": "Bananas"
+ },
+ {
+  "typed": "आज बाहर का तापमान −३ डिग्री है",
+  "fixed": "आज बाहर का तापमान माइनस ३ डिग्री है",
+  "question": "What is the temperature outside?",
+  "options": [
+   "3 degrees",
+   "Minus 3 degrees",
+   "Can't tell"
+  ],
+  "right": "Minus 3 degrees",
+  "answerAsTyped": "3 degrees",
+  "answerFixed": "Minus 3 degrees"
+ },
+ {
+  "typed": "काउंटर पर ~नकद~ कार्ड से भुगतान करें",
+  "fixed": "काउंटर पर नकद नहीं, कार्ड से भुगतान करें",
+  "question": "How should you pay?",
+  "options": [
+   "Cash",
+   "Card",
+   "Cash or card",
+   "Can't tell"
+  ],
+  "right": "Card",
+  "answerAsTyped": "Card",
+  "answerFixed": "Card"
+ }
+]

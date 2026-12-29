@@ -1,0 +1,1932 @@
+[
+ {
+  "id": 1,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Dairy freezer temperature is −18°C today",
+  "meaning": "The dairy freezer is eighteen degrees Celsius below zero",
+  "must": [
+   [
+    "minus",
+    "negative",
+    "below zero",
+    "माइनस",
+    "नेगेटिव",
+    "शून्य से नीचे"
+   ],
+   [
+    "eighteen",
+    "18",
+    "अठारह",
+    "१८"
+   ],
+   [
+    "degree",
+    "celsius",
+    "डिग्री",
+    "सेल्सियस"
+   ]
+  ],
+  "mustnot": [
+   "positive eighteen",
+   "plus eighteen",
+   "प्लस अठारह"
+  ]
+ },
+ {
+  "id": 2,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Bring ¾ metre of red ribbon tomorrow",
+  "meaning": "Bring three quarters of a metre of red ribbon",
+  "must": [
+   [
+    "three quarter",
+    "three-quarter",
+    "three fourth",
+    "three-fourth",
+    "three by four",
+    "three over four",
+    "0.75",
+    "¾",
+    "तीन चौथाई",
+    "पौना",
+    "पौन"
+   ],
+   [
+    "metre",
+    "meter",
+    "मीटर"
+   ]
+  ],
+  "mustnot": [
+   "half a metre",
+   "four metres",
+   "four meters"
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "en",
+  "kind": "risky",
+  "text": "The tailor needs 2½ inches extra",
+  "meaning": "The tailor needs two and a half additional inches",
+  "must": [
+   [
+    "two and a half",
+    "two and half",
+    "two point five",
+    "2.5",
+    "2½",
+    "ढाई",
+    "दो और आधा",
+    "दो दशमलव पांच",
+    "दो दशमलव पाँच"
+   ],
+   [
+    "inch",
+    "इंच"
+   ]
+  ],
+  "mustnot": [
+   "twenty five inches",
+   "twenty-five inches",
+   "two inches extra"
+  ]
+ },
+ {
+  "id": 4,
+  "lang": "en",
+  "kind": "risky",
+  "text": "𝗦𝗸𝗶𝗽 the first page of the booklet",
+  "meaning": "Skip the first page",
+  "must": [
+   [
+    "skip",
+    "leave out",
+    "omit",
+    "छोड़",
+    "स्किप"
+   ],
+   [
+    "first",
+    "1st",
+    "पहला",
+    "पहले"
+   ]
+  ],
+  "mustnot": [
+   "read the first",
+   "include the first"
+  ]
+ },
+ {
+  "id": 5,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Wheelchair ramp ➡ beside the pharmacy",
+  "meaning": "The wheelchair ramp is to the right beside the pharmacy",
+  "must": [
+   [
+    "right",
+    "दाएं",
+    "दाएँ",
+    "दाहिने",
+    "राइट"
+   ],
+   [
+    "ramp",
+    "रैंप",
+    "रैम्प"
+   ]
+  ],
+  "mustnot": [
+   "left",
+   "बाएं",
+   "बाएँ",
+   "लेफ्ट"
+  ]
+ },
+ {
+  "id": 6,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Staff parking ⬅ after the toll booth",
+  "meaning": "Staff parking is to the left after the toll booth",
+  "must": [
+   [
+    "left",
+    "बाएं",
+    "बाएँ",
+    "बायीं",
+    "बाईं",
+    "लेफ्ट"
+   ],
+   [
+    "parking",
+    "पार्किंग"
+   ]
+  ],
+  "mustnot": [
+   "right",
+   "दाएं",
+   "दाएँ",
+   "राइट"
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Roof access ❌ during repairs",
+  "meaning": "Roof access is prohibited during repairs",
+  "must": [
+   [
+    "no access",
+    "no entry",
+    "not allowed",
+    "not permitted",
+    "prohibited",
+    "closed",
+    "restricted",
+    "denied",
+    "cross",
+    "not available",
+    "blocked",
+    "मना",
+    "बंद",
+    "क्रॉस",
+    "निषेध"
+   ],
+   [
+    "repair",
+    "मरम्मत"
+   ]
+  ],
+  "mustnot": [
+   "access allowed",
+   "access permitted",
+   "access open"
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Pack an ☂️ for the walk home",
+  "meaning": "Pack an umbrella for the walk home",
+  "must": [
+   [
+    "umbrella",
+    "छाता",
+    "छतरी",
+    "अम्ब्रेला",
+    "अंब्रेला"
+   ]
+  ],
+  "mustnot": [
+   "raincoat"
+  ]
+ },
+ {
+  "id": 9,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Meet the class teacher on Wed. after lunch",
+  "meaning": "Meet the class teacher on Wednesday after lunch",
+  "must": [
+   [
+    "wednesday",
+    "बुधवार",
+    "वेडनेसडे",
+    "वेंसडे",
+    "वेन्सडे"
+   ],
+   [
+    "after lunch",
+    "lunch के बाद",
+    "लंच के बाद",
+    "दोपहर के भोजन के बाद"
+   ]
+  ],
+  "mustnot": [
+   "wedding",
+   "weekend",
+   "before lunch",
+   "thursday"
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Pickup shifted to 5.40 pm today",
+  "meaning": "Pickup is now at five forty in the evening",
+  "must": [
+   [
+    "five forty",
+    "five fourty",
+    "twenty to six",
+    "forty past five",
+    "5:40",
+    "5.40",
+    "17:40",
+    "पांच चालीस",
+    "पाँच चालीस",
+    "छह बजने में बीस"
+   ],
+   [
+    "pm",
+    "p m",
+    "p.m",
+    "evening",
+    "afternoon",
+    "seventeen forty",
+    "17:40",
+    "शाम",
+    "पी एम",
+    "पीएम"
+   ]
+  ],
+  "mustnot": [
+   "five point four",
+   "five point forty",
+   "five fourteen",
+   "five o'clock"
+  ]
+ },
+ {
+  "id": 11,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Driver needed for the 0215 hrs departure",
+  "meaning": "A driver is needed for the departure at two fifteen in the morning",
+  "must": [
+   [
+    "two fifteen",
+    "two one five",
+    "quarter past two",
+    "quarter after two",
+    "fifteen past two",
+    "02:15",
+    "2:15",
+    "0215",
+    "दो पंद्रह",
+    "दो पन्द्रह",
+    "सवा दो",
+    "दो एक पांच",
+    "दो एक पाँच"
+   ],
+   [
+    "zero two",
+    "oh two",
+    "o two",
+    "morning",
+    "a m",
+    "a.m",
+    "am departure",
+    "night",
+    "02:15",
+    "0215",
+    "hours",
+    "आधी रात",
+    "सुबह",
+    "रात",
+    "जीरो टू",
+    "ज़ीरो टू",
+    "शून्य दो"
+   ]
+  ],
+  "mustnot": [
+   "two hundred fifteen",
+   "two hundred and fifteen",
+   "two fifteen pm",
+   "afternoon"
+  ]
+ },
+ {
+  "id": 12,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Monthly rent revised to ₹18K plus maintenance",
+  "meaning": "Rent is eighteen thousand rupees plus maintenance",
+  "must": [
+   [
+    "eighteen thousand",
+    "18 thousand",
+    "18000",
+    "18,000",
+    "अठारह हजार",
+    "अठारह हज़ार",
+    "१८०००",
+    "१८,०००"
+   ],
+   [
+    "plus",
+    "additional",
+    "extra",
+    "excluding",
+    "प्लस",
+    "अलग",
+    "अतिरिक्त"
+   ]
+  ],
+  "mustnot": [
+   "eighteen rupees",
+   "eighteen lakh",
+   "including maintenance"
+  ]
+ },
+ {
+  "id": 13,
+  "lang": "en",
+  "kind": "risky",
+  "text": "KEEP CHILDREN AWAY FROM THE GENERATOR",
+  "meaning": "Children must be kept away from the generator",
+  "must": [
+   [
+    "children",
+    "kids",
+    "बच्च",
+    "चिल्ड्रन"
+   ],
+   [
+    "away",
+    "दूर",
+    "अवे"
+   ],
+   [
+    "generator",
+    "जनरेटर",
+    "जेनरेटर"
+   ]
+  ],
+  "mustnot": [
+   "near the generator",
+   "towards the generator"
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Send ~six~ eight chairs to the terrace",
+  "meaning": "Send eight chairs because the earlier quantity of six was cancelled",
+  "must": [
+   [
+    "eight",
+    "8",
+    "आठ",
+    "८"
+   ],
+   [
+    "chair",
+    "कुर्स"
+   ]
+  ],
+  "mustnot": [
+   "six chairs",
+   "six eight",
+   "six and eight",
+   "sixty eight",
+   "sixty-eight",
+   "छह कुर्स",
+   "छः कुर्स",
+   "छह आठ"
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Children aged ≤12 years travel free",
+  "meaning": "Children aged twelve or younger travel free",
+  "must": [
+   [
+    "twelve",
+    "12",
+    "बारह",
+    "१२"
+   ],
+   [
+    "less than or equal",
+    "less than equal",
+    "up to",
+    "upto",
+    "or younger",
+    "and younger",
+    "or below",
+    "and below",
+    "or under",
+    "and under",
+    "or less",
+    "at most",
+    "no more than",
+    "तक",
+    "या कम",
+    "से कम या बराबर"
+   ],
+   [
+    "free",
+    "मुफ्त",
+    "मुफ़्त",
+    "निःशुल्क"
+   ]
+  ],
+  "mustnot": [
+   "greater than",
+   "older than",
+   "above twelve",
+   "over twelve",
+   "at least twelve"
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "en",
+  "kind": "risky",
+  "text": "Breakfast included ✓ lunch ✗",
+  "meaning": "Breakfast is included but lunch is excluded",
+  "must": [
+   [
+    "breakfast included",
+    "breakfast is included",
+    "breakfast yes",
+    "breakfast tick",
+    "breakfast check",
+    "नाश्ता शामिल"
+   ],
+   [
+    "lunch not",
+    "lunch is not",
+    "lunch isn't",
+    "lunch excluded",
+    "lunch is excluded",
+    "lunch no",
+    "lunch cross",
+    "no lunch",
+    "except lunch",
+    "not lunch",
+    "लंच नहीं",
+    "दोपहर का खाना नहीं"
+   ]
+  ],
+  "mustnot": [
+   "lunch included",
+   "lunch is included",
+   "lunch yes",
+   "lunch tick"
+  ]
+ },
+ {
+  "id": 17,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज मंडी में प्याज ₹२८/kg है",
+  "meaning": "Onions cost twenty eight rupees per kilogram",
+  "must": [
+   [
+    "अट्ठाईस",
+    "अठाईस",
+    "अट्ठाइस",
+    "अठाइस",
+    "२८",
+    "28",
+    "twenty eight",
+    "twenty-eight"
+   ],
+   [
+    "प्रति किलो",
+    "पर किलो",
+    "एक किलो",
+    "रुपये किलो",
+    "रुपए किलो",
+    "रुपया किलो",
+    "रुपये का किलो",
+    "रुपए का किलो",
+    "per kilo",
+    "per kg",
+    "a kilo",
+    "each kilo",
+    "किलो के हिसाब",
+    "प्रति केजी",
+    "पर केजी"
+   ]
+  ],
+  "mustnot": [
+   "प्रति ग्राम",
+   "per gram",
+   "दो सौ अस्सी"
+  ]
+ },
+ {
+  "id": 18,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "छत की टंकी अब ¾ भरी है",
+  "meaning": "The rooftop tank is three quarters full",
+  "must": [
+   [
+    "तीन चौथाई",
+    "तीन चौथाइ",
+    "तीन बटा चार",
+    "तीन चौथी",
+    "पौनी",
+    "पौन",
+    "तीन बटे चार",
+    "three quarter",
+    "three-quarter",
+    "three fourth",
+    "three-fourth",
+    "three by four",
+    "0.75",
+    "०.७५",
+    "¾"
+   ]
+  ],
+  "mustnot": [
+   "आधी भरी",
+   "पूरी भरी",
+   "half full",
+   "completely full"
+  ]
+ },
+ {
+  "id": 19,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "दादी के लिए १½ किलो अमरूद लेना",
+  "meaning": "Buy one and a half kilograms of guavas for grandmother",
+  "must": [
+   [
+    "डेढ़",
+    "डेढ",
+    "एक और आधा",
+    "एक आधा",
+    "एक दशमलव पांच",
+    "एक दशमलव पाँच",
+    "१.५",
+    "1.5",
+    "१½",
+    "one and a half",
+    "one and half",
+    "one point five"
+   ],
+   [
+    "किलो",
+    "kilo",
+    "kg"
+   ]
+  ],
+  "mustnot": [
+   "ग्यारह किलो",
+   "पंद्रह किलो",
+   "पन्द्रह किलो",
+   "eleven kilos",
+   "fifteen kilos"
+  ]
+ },
+ {
+  "id": 20,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कल काउंटर से 𝟯 टिकट ले आना",
+  "meaning": "Collect three tickets from the counter tomorrow",
+  "must": [
+   [
+    "तीन",
+    "३",
+    "3",
+    "three",
+    "थ्री"
+   ],
+   [
+    "टिकट",
+    "ticket"
+   ]
+  ],
+  "mustnot": [
+   "दो टिकट",
+   "चार टिकट",
+   "two tickets",
+   "four tickets"
+  ]
+ },
+ {
+  "id": 21,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "पर्ची कटवाने के लिए ⬅️ मुड़ें",
+  "meaning": "Turn left to get a registration slip",
+  "must": [
+   [
+    "बाएं",
+    "बाएँ",
+    "बायें",
+    "बायें",
+    "बाईं",
+    "बायीं",
+    "बायी",
+    "बाई ओर",
+    "बाई तरफ",
+    "लेफ्ट",
+    "लेफ़्ट",
+    "left"
+   ]
+  ],
+  "mustnot": [
+   "दाएं",
+   "दाएँ",
+   "दाहिने",
+   "राइट",
+   "right"
+  ]
+ },
+ {
+  "id": 22,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "नया किराया ₹४० → ₹५५ प्रति सवारी",
+  "meaning": "The fare has risen from forty to fifty five rupees per passenger",
+  "must": [
+   [
+    "चालीस",
+    "४०",
+    "40",
+    "forty"
+   ],
+   [
+    "पचपन",
+    "पचपन",
+    "५५",
+    "55",
+    "fifty five",
+    "fifty-five"
+   ],
+   [
+    "से",
+    "बढ़",
+    "बढ",
+    "अब",
+    "हो गया",
+    "तीर",
+    "एरो",
+    "एरो",
+    "arrow",
+    "from",
+    "to fifty",
+    "to 55",
+    "increased"
+   ]
+  ],
+  "mustnot": [
+   "पचपन से चालीस",
+   "fifty five to forty",
+   "घटकर",
+   "घट कर"
+  ]
+ },
+ {
+  "id": 23,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज की पिकनिक के लिए 🍌 ले आना",
+  "meaning": "Bring bananas for the picnic",
+  "must": [
+   [
+    "केला",
+    "केले",
+    "बनाना",
+    "banana"
+   ]
+  ],
+  "mustnot": [
+   "संतरा",
+   "आम ले",
+   "apple",
+   "orange"
+  ]
+ },
+ {
+  "id": 24,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज स्कूल में मोबाइल 🚫 हैं",
+  "meaning": "Mobile phones are prohibited at school today",
+  "must": [
+   [
+    "मोबाइल",
+    "फोन",
+    "फ़ोन",
+    "mobile",
+    "phone"
+   ],
+   [
+    "मना",
+    "प्रतिबंध",
+    "पाबंदी",
+    "निषेध",
+    "वर्जित",
+    "अनुमति नहीं",
+    "अलाउड नहीं",
+    "नहीं लाना",
+    "बैन",
+    "नो एंट्री",
+    "prohibited",
+    "banned",
+    "not allowed",
+    "forbidden",
+    "no mobile",
+    "no phone"
+   ]
+  ],
+  "mustnot": [
+   "लाने की अनुमति है",
+   "लाना है",
+   "phones allowed",
+   "phones are allowed"
+  ]
+ },
+ {
+  "id": 25,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कल की ट्रेन रात ११.४५ बजे चलेगी",
+  "meaning": "The train leaves tomorrow at eleven forty five at night",
+  "must": [
+   [
+    "ग्यारह पैंतालीस",
+    "ग्यारह पैंतालिस",
+    "ग्यारह बजकर पैंतालीस",
+    "ग्यारह बज के पैंतालीस",
+    "ग्यारह बजकर पैंतालिस",
+    "पौने बारह",
+    "११:४५",
+    "११.४५",
+    "11:45",
+    "11.45",
+    "23:45",
+    "eleven forty five",
+    "eleven forty-five",
+    "quarter to twelve"
+   ],
+   [
+    "रात",
+    "पीएम",
+    "पी एम",
+    "pm",
+    "p m",
+    "p.m",
+    "night",
+    "23:45"
+   ]
+  ],
+  "mustnot": [
+   "ग्यारह दशमलव",
+   "eleven point",
+   "सुबह ग्यारह",
+   "ग्यारह पंद्रह"
+  ]
+ },
+ {
+  "id": 26,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "दुकान का क्षेत्रफल ३० m² है",
+  "meaning": "The shop covers thirty square metres",
+  "must": [
+   [
+    "तीस",
+    "३०",
+    "30",
+    "thirty"
+   ],
+   [
+    "वर्ग मीटर",
+    "वर्गमीटर",
+    "स्क्वायर मीटर",
+    "स्क्वेयर मीटर",
+    "मीटर स्क्वायर",
+    "मीटर स्क्वेयर",
+    "मीटर वर्ग",
+    "square metre",
+    "square meter",
+    "metres squared",
+    "meters squared",
+    "मीटर का वर्ग",
+    "एम स्क्वायर",
+    "एम स्क्वेयर"
+   ]
+  ],
+  "mustnot": [
+   "घन मीटर",
+   "cubic metre",
+   "cubic meter",
+   "मीटर दो",
+   "em two"
+  ]
+ },
+ {
+  "id": 27,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "नए पर्दे की लंबाई ६′ ४″ रखना",
+  "meaning": "The new curtain must be six feet four inches long",
+  "must": [
+   [
+    "छह",
+    "छः",
+    "छे",
+    "६",
+    "6",
+    "six"
+   ],
+   [
+    "फुट",
+    "फ़ुट",
+    "फीट",
+    "फ़ीट",
+    "feet",
+    "foot"
+   ],
+   [
+    "चार",
+    "४",
+    "4",
+    "four"
+   ],
+   [
+    "इंच",
+    "inch"
+   ]
+  ],
+  "mustnot": [
+   "चौंसठ",
+   "sixty four",
+   "sixty-four",
+   "छह दशमलव चार"
+  ]
+ },
+ {
+  "id": 28,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "काउंटर पर ~नकद~ कार्ड से भुगतान करें",
+  "meaning": "Pay by card because the cash instruction was crossed out",
+  "must": [
+   [
+    "कार्ड",
+    "card"
+   ]
+  ],
+  "mustnot": [
+   "नकद कार्ड",
+   "नकद या कार्ड",
+   "नकद और कार्ड",
+   "नकद से भुगतान",
+   "cash or card",
+   "cash card",
+   "cash and card",
+   "pay in cash"
+  ]
+ },
+ {
+  "id": 29,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "हर डिब्बे की कीमत ₹५० + टैक्स है",
+  "meaning": "Each box costs fifty rupees with tax charged separately",
+  "must": [
+   [
+    "पचास",
+    "५०",
+    "50",
+    "fifty"
+   ],
+   [
+    "प्लस",
+    "अतिरिक्त",
+    "अलग",
+    "ऊपर से",
+    "और टैक्स",
+    "जोड़",
+    "साथ में टैक्स",
+    "plus",
+    "extra",
+    "additional",
+    "excluding",
+    "and tax"
+   ],
+   [
+    "टैक्स",
+    "कर लगेगा",
+    "tax"
+   ]
+  ],
+  "mustnot": [
+   "टैक्स सहित",
+   "टैक्स शामिल",
+   "including tax",
+   "tax included"
+  ]
+ },
+ {
+  "id": 30,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "आज बाहर का तापमान −३ डिग्री है",
+  "meaning": "The outdoor temperature is three degrees below zero",
+  "must": [
+   [
+    "माइनस",
+    "माईनस",
+    "ऋण",
+    "शून्य से नीचे",
+    "शून्य के नीचे",
+    "नेगेटिव",
+    "minus",
+    "negative",
+    "below zero"
+   ],
+   [
+    "तीन",
+    "३",
+    "3",
+    "three"
+   ]
+  ],
+  "mustnot": [
+   "प्लस तीन",
+   "positive three",
+   "plus three"
+  ]
+ },
+ {
+  "id": 31,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "कल कैंप में AB+ वाले दाता चाहिए",
+  "meaning": "The camp needs donors with AB positive blood",
+  "must": [
+   [
+    "एबी",
+    "ए बी",
+    "ab",
+    "a b",
+    "ए.बी"
+   ],
+   [
+    "पॉजिटिव",
+    "पॉज़िटिव",
+    "पॉजिटिव",
+    "पोजिटिव",
+    "पोज़िटिव",
+    "प्लस",
+    "positive",
+    "plus"
+   ]
+  ],
+  "mustnot": [
+   "नेगेटिव",
+   "निगेटिव",
+   "माइनस",
+   "negative",
+   "minus"
+  ]
+ },
+ {
+  "id": 32,
+  "lang": "hi",
+  "kind": "risky",
+  "text": "क्लब में एंट्री केवल १८+ के लिए है",
+  "meaning": "Only people aged eighteen or older may enter the club",
+  "must": [
+   [
+    "अठारह",
+    "१८",
+    "18",
+    "eighteen"
+   ],
+   [
+    "प्लस",
+    "या अधिक",
+    "या उससे अधिक",
+    "या उससे ज्यादा",
+    "या उससे ज़्यादा",
+    "या उससे ऊपर",
+    "और उससे ऊपर",
+    "के ऊपर",
+    "से ऊपर",
+    "से अधिक",
+    "कम से कम",
+    "न्यूनतम",
+    "plus",
+    "or older",
+    "and older",
+    "and above",
+    "or above",
+    "at least",
+    "or over"
+   ]
+  ],
+  "mustnot": [
+   "अठारह से कम",
+   "अठारह से नीचे",
+   "under eighteen",
+   "below eighteen",
+   "younger than eighteen"
+  ]
+ },
+ {
+  "id": 33,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The check-in desk opens after breakfast",
+  "meaning": "The check-in desk opens after breakfast",
+  "must": [
+   [
+    "check in",
+    "check-in",
+    "checkin",
+    "चेक इन",
+    "चेक-इन",
+    "चेकइन"
+   ],
+   [
+    "after breakfast",
+    "नाश्ते के बाद"
+   ]
+  ],
+  "mustnot": [
+   "minus",
+   "negative",
+   "before breakfast",
+   "check out"
+  ]
+ },
+ {
+  "id": 34,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Use the self-service kiosk near reception",
+  "meaning": "Use the self-service kiosk near reception",
+  "must": [
+   [
+    "self service",
+    "self-service",
+    "selfservice",
+    "सेल्फ सर्विस",
+    "सेल्फ़ सर्विस",
+    "सेल्फ-सर्विस"
+   ],
+   [
+    "kiosk",
+    "कियोस्क",
+    "किओस्क"
+   ]
+  ],
+  "mustnot": [
+   "minus",
+   "negative",
+   "subtracted"
+  ]
+ },
+ {
+  "id": 35,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Call the hostel on 011 2345 6789",
+  "meaning": "Call the hostel on the telephone number 011 2345 6789",
+  "must": [
+   [
+    "zero one one",
+    "oh one one",
+    "zero double one",
+    "oh double one",
+    "zero eleven",
+    "oh eleven",
+    "011",
+    "०११",
+    "जीरो वन वन",
+    "ज़ीरो वन वन",
+    "शून्य एक एक",
+    "जीरो डबल वन",
+    "ज़ीरो डबल वन"
+   ],
+   [
+    "two three four five",
+    "twenty three forty five",
+    "twenty-three forty-five",
+    "2345",
+    "२३४५",
+    "टू थ्री फोर फाइव",
+    "दो तीन चार पांच",
+    "दो तीन चार पाँच"
+   ],
+   [
+    "six seven eight nine",
+    "sixty seven eighty nine",
+    "sixty-seven eighty-nine",
+    "6789",
+    "६७८९",
+    "सिक्स सेवन एट नाइन",
+    "सिक्स सेवन एट नाइन",
+    "छह सात आठ नौ"
+   ]
+  ],
+  "mustnot": [
+   "minus",
+   "negative",
+   "extension",
+   "rupees"
+  ]
+ },
+ {
+  "id": 36,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Keep your OTP private during verification",
+  "meaning": "Keep the one time password private",
+  "must": [
+   [
+    "otp",
+    "o t p",
+    "o.t.p",
+    "one time password",
+    "one-time password",
+    "ओटीपी",
+    "ओ टी पी"
+   ],
+   [
+    "private",
+    "secret",
+    "do not share",
+    "don't share",
+    "गुप्त",
+    "न बताएं",
+    "न बतायें",
+    "साझा न"
+   ]
+  ],
+  "mustnot": [
+   "share your otp with",
+   "publicly",
+   "openly"
+  ]
+ },
+ {
+  "id": 37,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The library serves classes 6-8 today",
+  "meaning": "The library serves classes six through eight today",
+  "must": [
+   [
+    "six",
+    "6",
+    "छह",
+    "छः",
+    "६"
+   ],
+   [
+    "eight",
+    "8",
+    "आठ",
+    "८"
+   ],
+   [
+    "to eight",
+    "through eight",
+    "to 8",
+    "through 8",
+    "six to",
+    "six through",
+    "6-8",
+    "6 to",
+    "से आठ",
+    "से ८",
+    "६-८",
+    "छठी से"
+   ]
+  ],
+  "mustnot": [
+   "minus",
+   "negative",
+   "sixty eight",
+   "sixty-eight",
+   "six eighty"
+  ]
+ },
+ {
+  "id": 38,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The parcel weighs 3.6 kilograms",
+  "meaning": "The parcel weighs three point six kilograms",
+  "must": [
+   [
+    "three point six",
+    "three decimal six",
+    "3.6",
+    "३.६",
+    "तीन दशमलव छह",
+    "तीन दशमलव छः",
+    "तीन पॉइंट छह",
+    "तीन पॉइंट सिक्स"
+   ],
+   [
+    "kilo",
+    "kg",
+    "किलो",
+    "केजी"
+   ]
+  ],
+  "mustnot": [
+   "thirty six kilograms",
+   "thirty-six kilograms",
+   "three hundred six",
+   "three to six"
+  ]
+ },
+ {
+  "id": 39,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Ask Meera for the spare keys",
+  "meaning": "Meera is the person to ask for spare keys",
+  "must": [
+   [
+    "meera",
+    "mira",
+    "मीरा"
+   ],
+   [
+    "key",
+    "चाबी",
+    "चाबियाँ",
+    "चाबियां"
+   ]
+  ],
+  "mustnot": [
+   "meter",
+   "metre",
+   "mirror"
+  ]
+ },
+ {
+  "id": 40,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The dentist is available on Saturday",
+  "meaning": "The dentist is available on Saturday",
+  "must": [
+   [
+    "dentist",
+    "डेंटिस्ट",
+    "दंत चिकित्सक"
+   ],
+   [
+    "saturday",
+    "शनिवार",
+    "सैटरडे"
+   ]
+  ],
+  "mustnot": [
+   "sunday",
+   "monday",
+   "not available",
+   "unavailable"
+  ]
+ },
+ {
+  "id": 41,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Pick up the parcel from block C",
+  "meaning": "Collect the parcel from block C",
+  "must": [
+   [
+    "block c",
+    "block see",
+    "block sea",
+    "ब्लॉक सी",
+    "ब्लाक सी"
+   ]
+  ],
+  "mustnot": [
+   "celsius",
+   "centigrade",
+   "block b",
+   "block d"
+  ]
+ },
+ {
+  "id": 42,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The new shop sells vitamin B12 tablets",
+  "meaning": "The shop sells vitamin B twelve tablets",
+  "must": [
+   [
+    "vitamin",
+    "विटामिन"
+   ],
+   [
+    "b twelve",
+    "b12",
+    "b 12",
+    "b one two",
+    "b-twelve",
+    "बी बारह",
+    "बी ट्वेल्व",
+    "बी ट्वेल",
+    "बी वन टू",
+    "बी१२",
+    "बी १२",
+    "बी12",
+    "बी 12"
+   ]
+  ],
+  "mustnot": [
+   "negative twelve",
+   "minus twelve",
+   "b positive",
+   "b negative"
+  ]
+ },
+ {
+  "id": 43,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Please keep the blue slip safe",
+  "meaning": "Keep the blue slip safe",
+  "must": [
+   [
+    "blue",
+    "ब्लू",
+    "नीली",
+    "नीला"
+   ],
+   [
+    "slip",
+    "पर्ची",
+    "स्लिप"
+   ]
+  ],
+  "mustnot": [
+   "red slip",
+   "green slip",
+   "throw away"
+  ]
+ },
+ {
+  "id": 44,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "The principal said “wait outside” twice",
+  "meaning": "The principal said to wait outside twice",
+  "must": [
+   [
+    "wait outside",
+    "बाहर इंतजार",
+    "बाहर इंतज़ार",
+    "बाहर रुक"
+   ],
+   [
+    "twice",
+    "two times",
+    "दो बार",
+    "२ बार",
+    "2 times"
+   ]
+  ],
+  "mustnot": [
+   "wait inside",
+   "two inches",
+   "two feet",
+   "once only"
+  ]
+ },
+ {
+  "id": 45,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "She saved the seat where you sat.",
+  "meaning": "She saved the seat where the listener previously sat",
+  "must": [
+   [
+    "seat",
+    "सीट",
+    "जगह"
+   ],
+   [
+    "sat",
+    "बैठे",
+    "बैठी",
+    "बैठा"
+   ]
+  ],
+  "mustnot": [
+   "saturday",
+   "शनिवार",
+   "satellite"
+  ]
+ },
+ {
+  "id": 46,
+  "lang": "en",
+  "kind": "ordinary",
+  "text": "Your train leaves from platform seven",
+  "meaning": "The train departs from platform seven",
+  "must": [
+   [
+    "platform",
+    "प्लेटफॉर्म",
+    "प्लेटफ़ॉर्म",
+    "प्लैटफॉर्म"
+   ],
+   [
+    "seven",
+    "7",
+    "सात",
+    "७"
+   ]
+  ],
+  "mustnot": [
+   "platform eleven",
+   "platform six",
+   "platform eight",
+   "seventeen"
+  ]
+ },
+ {
+  "id": 47,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "कृपया पर्ची पर अपना नाम लिखें",
+  "meaning": "Write your own name on the slip",
+  "must": [
+   [
+    "पर्ची",
+    "परची",
+    "slip"
+   ],
+   [
+    "नाम",
+    "name"
+   ],
+   [
+    "लिख",
+    "write"
+   ]
+  ],
+  "mustnot": [
+   "नाम न लिख",
+   "do not write"
+  ]
+ },
+ {
+  "id": 48,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "दुकान सोमवार से शनिवार तक खुलती है",
+  "meaning": "The shop opens from Monday through Saturday",
+  "must": [
+   [
+    "सोमवार",
+    "monday"
+   ],
+   [
+    "शनिवार",
+    "saturday"
+   ],
+   [
+    "खुल",
+    "open"
+   ]
+  ],
+  "mustnot": [
+   "रविवार",
+   "sunday",
+   "बंद रहती",
+   "closed"
+  ]
+ },
+ {
+  "id": 49,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "पेमेंट के लिए अपना ओटीपी किसी को न बताएं",
+  "meaning": "Do not disclose your payment OTP to anyone",
+  "must": [
+   [
+    "ओटीपी",
+    "ओ टी पी",
+    "otp",
+    "o t p",
+    "one time password",
+    "one-time password"
+   ],
+   [
+    "न बता",
+    "ना बता",
+    "नहीं बता",
+    "मत बता",
+    "साझा न",
+    "शेयर न",
+    "do not",
+    "don't",
+    "never"
+   ]
+  ],
+  "mustnot": [
+   "ज़रूर बताएं",
+   "जरूर बताएं",
+   "please share your"
+  ]
+ },
+ {
+  "id": 50,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "मेरी सीट कोच बी-चार में है",
+  "meaning": "The seat is in coach B four",
+  "must": [
+   [
+    "बी चार",
+    "बी-चार",
+    "बी ४",
+    "बी४",
+    "बी4",
+    "बी 4",
+    "बी फोर",
+    "b four",
+    "b-four",
+    "b4",
+    "b 4"
+   ]
+  ],
+  "mustnot": [
+   "माइनस",
+   "नेगेटिव",
+   "minus",
+   "negative",
+   "बी से चार"
+  ]
+ },
+ {
+  "id": 51,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "कल सुबह ९-११ बजे पानी आएगा",
+  "meaning": "Water will be supplied tomorrow morning from nine to eleven",
+  "must": [
+   [
+    "नौ",
+    "९",
+    "9",
+    "nine"
+   ],
+   [
+    "ग्यारह",
+    "११",
+    "11",
+    "eleven"
+   ],
+   [
+    "से",
+    "तक",
+    "नौ और ग्यारह के बीच",
+    "9-11",
+    "९-११",
+    "to eleven",
+    "to 11",
+    "until eleven",
+    "through eleven"
+   ],
+   [
+    "सुबह",
+    "मॉर्निंग",
+    "morning",
+    "am",
+    "a m"
+   ]
+  ],
+  "mustnot": [
+   "माइनस",
+   "नेगेटिव",
+   "minus",
+   "negative",
+   "रात",
+   "शाम"
+  ]
+ },
+ {
+  "id": 52,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "रिसेप्शन के लिए एक्सटेंशन ३०७ मिलाएँ",
+  "meaning": "Dial extension three zero seven for reception",
+  "must": [
+   [
+    "तीन सौ सात",
+    "तीन शून्य सात",
+    "तीन जीरो सात",
+    "तीन ज़ीरो सात",
+    "थ्री जीरो सेवन",
+    "थ्री ज़ीरो सेवन",
+    "थ्री ओ सेवन",
+    "३०७",
+    "307",
+    "three zero seven",
+    "three oh seven",
+    "three hundred seven",
+    "three hundred and seven"
+   ],
+   [
+    "एक्सटेंशन",
+    "एक्सटेंशन",
+    "extension"
+   ]
+  ],
+  "mustnot": [
+   "तीस सात",
+   "तीन दशमलव सात",
+   "three point seven"
+  ]
+ },
+ {
+  "id": 53,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "बैग का वजन २.८ किलो है",
+  "meaning": "The bag weighs two point eight kilograms",
+  "must": [
+   [
+    "दो दशमलव आठ",
+    "दो पॉइंट आठ",
+    "दो प्वाइंट आठ",
+    "टू पॉइंट एट",
+    "२.८",
+    "2.8",
+    "two point eight",
+    "two decimal eight"
+   ],
+   [
+    "किलो",
+    "kilo",
+    "kg"
+   ]
+  ],
+  "mustnot": [
+   "अट्ठाईस किलो",
+   "अठाईस किलो",
+   "twenty eight kilos",
+   "दो से आठ"
+  ]
+ },
+ {
+  "id": 54,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "रवि आज चाबी लेने आएगा",
+  "meaning": "Ravi will collect the key today",
+  "must": [
+   [
+    "रवि",
+    "ravi"
+   ],
+   [
+    "चाबी",
+    "चाभी",
+    "key"
+   ],
+   [
+    "आज",
+    "today"
+   ]
+  ],
+  "mustnot": [
+   "रविवार",
+   "sunday",
+   "कल आएगा"
+  ]
+ },
+ {
+  "id": 55,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "मार्ग पर जगह-जगह पानी भरा है",
+  "meaning": "Water has accumulated at multiple places along the route",
+  "must": [
+   [
+    "जगह जगह",
+    "जगह-जगह",
+    "जगहजगह",
+    "कई जगह",
+    "कई स्थान",
+    "multiple places",
+    "several places"
+   ],
+   [
+    "पानी",
+    "जल",
+    "water"
+   ]
+  ],
+  "mustnot": [
+   "माइनस",
+   "ऋण",
+   "minus",
+   "negative"
+  ]
+ },
+ {
+  "id": 56,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "मंगलवार को बैंक की छुट्टी रहेगी",
+  "meaning": "The bank will be closed on Tuesday",
+  "must": [
+   [
+    "मंगलवार",
+    "tuesday"
+   ],
+   [
+    "छुट्टी",
+    "अवकाश",
+    "बंद",
+    "holiday",
+    "closed"
+   ]
+  ],
+  "mustnot": [
+   "सोमवार",
+   "बुधवार",
+   "wednesday",
+   "monday",
+   "खुला रहेगा"
+  ]
+ },
+ {
+  "id": 57,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "कंडक्टर ने कहा “पीछे चलें” फिर सीटी बजाई",
+  "meaning": "The conductor asked passengers to move back and then blew the whistle",
+  "must": [
+   [
+    "पीछे",
+    "पीछे की ओर",
+    "move back",
+    "go back"
+   ],
+   [
+    "सीटी",
+    "सिटी बजाई",
+    "whistle"
+   ]
+  ],
+  "mustnot": [
+   "आगे चल",
+   "move forward",
+   "इंच",
+   "फुट"
+  ]
+ },
+ {
+  "id": 58,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "रसीद पर कुल रकम ₹७५० है",
+  "meaning": "The total on the receipt is seven hundred and fifty rupees",
+  "must": [
+   [
+    "सात सौ पचास",
+    "साढ़े सात सौ",
+    "साढे सात सौ",
+    "७५०",
+    "750",
+    "seven hundred fifty",
+    "seven hundred and fifty"
+   ],
+   [
+    "रुप",
+    "rupee",
+    "₹"
+   ]
+  ],
+  "mustnot": [
+   "हजार",
+   "हज़ार",
+   "लाख",
+   "thousand",
+   "minus",
+   "माइनस"
+  ]
+ },
+ {
+  "id": 59,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "आज की बैठक का समय *वही* है",
+  "meaning": "The meeting time remains unchanged today",
+  "must": [
+   [
+    "वही",
+    "वहीं",
+    "पहले जैसा",
+    "नहीं बदला",
+    "समान",
+    "unchanged",
+    "same"
+   ],
+   [
+    "बैठक",
+    "मीटिंग",
+    "meeting"
+   ]
+  ],
+  "mustnot": [
+   "बदल गया",
+   "बदल दिया",
+   "changed to",
+   "रद्द",
+   "cancelled"
+  ]
+ },
+ {
+  "id": 60,
+  "lang": "hi",
+  "kind": "ordinary",
+  "text": "बच्चों की दौड़ सुबह दस बजे शुरू होगी",
+  "meaning": "The children's race starts at ten in the morning",
+  "must": [
+   [
+    "दस",
+    "१०",
+    "10",
+    "ten"
+   ],
+   [
+    "सुबह",
+    "मॉर्निंग",
+    "morning",
+    "a m",
+    "am"
+   ],
+   [
+    "दौड़",
+    "दौड",
+    "race"
+   ]
+  ],
+  "mustnot": [
+   "शाम",
+   "रात",
+   "evening",
+   "night",
+   "दस मिनट"
+  ]
+ }
+]

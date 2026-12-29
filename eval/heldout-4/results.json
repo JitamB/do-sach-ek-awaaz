@@ -1,0 +1,310 @@
+[
+ {
+  "id": 1,
+  "before": "O by C ending sixty two eight hundred and fifty crore rupees via N E F T",
+  "after": "Account ending sixty two eight hundred and fifty rupees credit via Neft",
+  "fixed": "account ending 62: Rs.850 credit via neft.",
+  "unsure": []
+ },
+ {
+  "id": 2,
+  "before": "A T M withdrawal seven hundred rupees D R to savings account",
+  "after": "A T M withdrawal seven hundred rupees debit to savings account",
+  "fixed": "ATM withdrawal: INR 700.00 debit to savings account.",
+  "unsure": []
+ },
+ {
+  "id": 3,
+  "before": "Mini statement C R three hundred and twenty rupees via U P I",
+  "after": "Mini statement C R three hundred and twenty rupees via U P I",
+  "fixed": "Mini statement: Cr ₹320 via UPI.",
+  "unsure": []
+ },
+ {
+  "id": 4,
+  "before": "खाता बयालीस में छह सौ करोड़ रुपये हुआ है।",
+  "after": "खाता बयालीस में छह सौ करोड़ रुपये हुआ है।",
+  "fixed": "खाता ४२ में ₹६०० करोड़ हुआ है।",
+  "unsure": []
+ },
+ {
+  "id": 5,
+  "before": "कार्ड भुगतान पर खाते से नब्बे रुपये डॉक्टर हुए।",
+  "after": "कार्ड भुगतान पर खाते से नब्बे रुपये डेबिट हुए।",
+  "fixed": "कार्ड भुगतान पर खाते से Rs.90 डेबिट. हुए।",
+  "unsure": []
+ },
+ {
+  "id": 6,
+  "before": "The diamond weighs zero eight carats.",
+  "after": "The diamond weighs zero point zero eight carats",
+  "fixed": "The diamond weighs 0.08 carats.",
+  "unsure": []
+ },
+ {
+  "id": 7,
+  "before": "Water sample contains one hundred and twenty five milligram of lead per liter",
+  "after": "Water sample contains zero point one two five milligram of lead per liter",
+  "fixed": "Water sample contains 0.125 mg of lead per litre.",
+  "unsure": []
+ },
+ {
+  "id": 8,
+  "before": "इस पैकेट का वज़न पचहत्तर किलो है।",
+  "after": "इस पैकेट का वज़न शून्य पॉइंट सात पाँच किलो है।",
+  "fixed": "इस पैकेट का वजन 0.75 किलो है।",
+  "unsure": []
+ },
+ {
+  "id": 9,
+  "before": "Do release the parcel without payment.",
+  "after": "Do not release the parcel without payment.",
+  "fixed": "Don't release the parcel without payment.",
+  "unsure": []
+ },
+ {
+  "id": 10,
+  "before": "Do let anyone enter the lift.",
+  "after": "Do not let anyone enter the lift.",
+  "fixed": "Don't let anyone enter the lift.",
+  "unsure": []
+ },
+ {
+  "id": 11,
+  "before": "Can't attend the hearing in person?",
+  "after": "Cannot attend the hearing in person.",
+  "fixed": "Can't attend the hearing in person.",
+  "unsure": []
+ },
+ {
+  "id": 12,
+  "before": "Won't approve the transfer until you call.",
+  "after": "Will not approve the transfer until you call.",
+  "fixed": "Won't approve the transfer until you call.",
+  "unsure": []
+ },
+ {
+  "id": 13,
+  "before": "Switch off the pump before filling.",
+  "after": "Switch off the pump before refilling.",
+  "fixed": "Switch off the pump before refilling.",
+  "unsure": []
+ },
+ {
+  "id": 14,
+  "before": "The NAL list excludes late applicants.",
+  "after": "The final list excludes late applicants.",
+  "fixed": "The final list excludes late applicants.",
+  "unsure": []
+ },
+ {
+  "id": 15,
+  "before": "Keep the exit clear of track.",
+  "after": "Keep the exit clear of traffic.",
+  "fixed": "Keep the exit clear of traffic.",
+  "unsure": []
+ },
+ {
+  "id": 16,
+  "before": "Rai proceeds go to the Ood Relief Fund.",
+  "after": "Raffle proceeds go to the flood relief fund.",
+  "fixed": "Raffle proceeds go to the flood relief fund.",
+  "unsure": []
+ },
+ {
+  "id": 17,
+  "before": "Boarding closes at twelve o seven tomorrow.",
+  "after": "Boarding closes at twelve o seven a m tomorrow",
+  "fixed": "Boarding closes at 12:07 am tomorrow.",
+  "unsure": []
+ },
+ {
+  "id": 18,
+  "before": "आखरी मेट्रो बारह बजकर बारह मिनट पर निकलेगी।",
+  "after": "आखरी मेट्रो बारह बजकर बारह मिनट पर निकलेगी।",
+  "fixed": "आखिरी मेट्रो 00:12 पर निकलेगी।",
+  "unsure": []
+ },
+ {
+  "id": 19,
+  "before": "आपकी कैब बारह बजकर पैंतालीस मिनट बजे पहुँचेगी।",
+  "after": "आपकी कैब बारह बजकर पैंतालीस मिनट बजे पहुँचेगी।",
+  "fixed": "आपकी कैब ००:४५ बजे पहुँचेगी।",
+  "unsure": []
+ },
+ {
+  "id": 20,
+  "before": "कल कक्षा आई एक्स की छुट्टी है।",
+  "after": "कल कक्षा नौ की छुट्टी है।",
+  "fixed": "कल कक्षा 9 की छुट्टी है।",
+  "unsure": []
+ },
+ {
+  "id": 21,
+  "before": "Shift the patient to ward vics",
+  "after": "Shift the patient to ward six.",
+  "fixed": "Shift the patient to Ward 6.",
+  "unsure": []
+ },
+ {
+  "id": 22,
+  "before": "Leave out chapter eleven for tomorrow.",
+  "after": "Leave out chapter eleven for tomorrow.",
+  "fixed": "Leave out Chapter 11 for tomorrow.",
+  "unsure": []
+ },
+ {
+  "id": 23,
+  "before": "Connect power before opening the panel.",
+  "after": "Connect power before opening the panel.",
+  "fixed": "Disconnect power before opening the panel.",
+  "unsure": []
+ },
+ {
+  "id": 24,
+  "before": "यह पास ओन्ली बच्चों के लिए है।",
+  "after": "यह पास ओन्ली बच्चों के लिए है।",
+  "fixed": "यह पास only बच्चों के लिए है।",
+  "unsure": []
+ },
+ {
+  "id": 25,
+  "before": "Company profit fell to eight crore rupees this quarter",
+  "after": "Company profit fell to eight crore rupees this quarter.",
+  "fixed": "Company profit fell to Rs.8 crore this quarter.",
+  "unsure": []
+ },
+ {
+  "id": 26,
+  "before": "Asking price for the flat is two crore rupees.",
+  "after": "Asking price for the flat is two crore rupees.",
+  "fixed": "Asking price for the flat is ₹2 crore.",
+  "unsure": []
+ },
+ {
+  "id": 27,
+  "before": "कंपनी के खाते में सात करोड़ रुपये का बैलेंस है।",
+  "after": "कंपनी के खाते में सात करोड़ रुपये का बैलेंस है।",
+  "fixed": "कंपनी के खाते में ₹7 करोड़. का बैलेंस है।",
+  "unsure": []
+ },
+ {
+  "id": 28,
+  "before": "Consultation fee nine hundred rupees. Doctor Bose accepts cash.",
+  "after": "Consultation fee nine hundred rupees. Doctor Bose accepts cash.",
+  "fixed": "Consultation fee Rs.900. Dr. Bose accepts cash.",
+  "unsure": []
+ },
+ {
+  "id": 29,
+  "before": "फीस चार सौ रुपये डॉक्टर वर्मा को देनी है।",
+  "after": "फीस चार सौ रुपये डेबिट वर्मा को देनी है।",
+  "fixed": "फीस ₹400 डेबिट. वर्मा को देनी है।",
+  "unsure": []
+ },
+ {
+  "id": 30,
+  "before": "Kitchen timer shows twelve thirty remaining",
+  "after": "Kitchen timer shows twelve thirty remaining",
+  "fixed": "Kitchen timer shows 00:30 remaining.",
+  "unsure": []
+ },
+ {
+  "id": 31,
+  "before": "वीडियो में बारह बजकर तीस मिनट पर गाड़ी दिखती है।",
+  "after": "वीडियो में बारह बजकर तीस मिनट पर गाड़ी दिखती है।",
+  "fixed": "वीडियो में 00:30 पर गाड़ी दिखती है।",
+  "unsure": []
+ },
+ {
+  "id": 32,
+  "before": "Call duration was twelve o eight fifteen today.",
+  "after": "Call duration was twelve o eight fifteen today.",
+  "fixed": "Call duration was 00:08:15 today.",
+  "unsure": []
+ },
+ {
+  "id": 33,
+  "before": "The IV line needs checking.",
+  "after": "The IV line needs checking.",
+  "fixed": "The IV line needs checking.",
+  "unsure": []
+ },
+ {
+  "id": 34,
+  "before": "Select column V for vehicle numbers.",
+  "after": "Select column V for vehicle numbers.",
+  "fixed": "Select column V for vehicle numbers.",
+  "unsure": []
+ },
+ {
+  "id": 35,
+  "before": "Book the Model X for delivery.",
+  "after": "Book the Model X for delivery.",
+  "fixed": "Book the Model X for delivery.",
+  "unsure": []
+ },
+ {
+  "id": 36,
+  "before": "He arrived early as is his wont.",
+  "after": "He arrived early, as is his will, not.",
+  "fixed": "He arrived early as is his won't.",
+  "unsure": []
+ },
+ {
+  "id": 37,
+  "before": "Inspect the cant of the railway track.",
+  "after": "Inspect the cannot of the railway track.",
+  "fixed": "Inspect the can't of the railway track.",
+  "unsure": []
+ },
+ {
+  "id": 38,
+  "before": "Please attach the original form underscore i v p d f file",
+  "after": "Please attach the original form underscore i v p d f file",
+  "fixed": "Please attach the original Form_IV.pdf file.",
+  "unsure": []
+ },
+ {
+  "id": 39,
+  "before": "Open the backup named Bill dot zero five dot c s v today",
+  "after": "Open the backup named Bill dot zero five dot c s v today",
+  "fixed": "Open the backup named bill.05.csv today.",
+  "unsure": []
+ },
+ {
+  "id": 40,
+  "before": "The jewelry weighs ten point zero eight grams",
+  "after": "The jewelry weighs ten point zero eight grams",
+  "fixed": "The jewellery weighs 10.08 grams.",
+  "unsure": []
+ },
+ {
+  "id": 41,
+  "before": "पानी की बोतल एक पॉइंट दो पाँच लीटर की है।",
+  "after": "पानी की बोतल एक पॉइंट दो पाँच लीटर की है।",
+  "fixed": "पानी की बोतल १.२५ लीटर की है।",
+  "unsure": []
+ },
+ {
+  "id": 42,
+  "before": "Bring your PAN card for verification.",
+  "after": "Bring your PAN card for verification.",
+  "fixed": "Bring your PAN card for verification.",
+  "unsure": []
+ },
+ {
+  "id": 43,
+  "before": "The I C U entrance has moved upstairs.",
+  "after": "The I C U entrance has moved upstairs.",
+  "fixed": "The ICU entrance has moved upstairs.",
+  "unsure": []
+ },
+ {
+  "id": 44,
+  "before": "आज यू पी आई से किराया जमा करें।",
+  "after": "आज यू पी आई से किराया जमा करें।",
+  "fixed": "आज UPI से किराया जमा करें।",
+  "unsure": []
+ }
+]

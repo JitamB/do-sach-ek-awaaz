@@ -1,0 +1,424 @@
+[
+ {
+  "id": 1,
+  "before": "Dairy freezer temperature is eighteen degrees Celsius today.",
+  "after": "Dairy freezer temperature is minus eighteen degree Celsius today.",
+  "fixed": "Dairy freezer temperature is minus 18°C today",
+  "unsure": []
+ },
+ {
+  "id": 2,
+  "before": "Bring meter of red ribbon tomorrow.",
+  "after": "Bring three quarters meter of red ribbon tomorrow",
+  "fixed": "Bring three quarters metre of red ribbon tomorrow",
+  "unsure": []
+ },
+ {
+  "id": 3,
+  "before": "The tailor needs two inches extra.",
+  "after": "The tailor needs two and a half inches extra.",
+  "fixed": "The tailor needs 2 and a half inches extra",
+  "unsure": []
+ },
+ {
+  "id": 4,
+  "before": "The first page of the booklet.",
+  "after": "Skip the first page of the booklet.",
+  "fixed": "Skip the first page of the booklet",
+  "unsure": []
+ },
+ {
+  "id": 5,
+  "before": "Wheelchair ramp beside the pharmacy.",
+  "after": "Wheelchair ramp beside the pharmacy.",
+  "fixed": "Wheelchair ramp ➡ beside the pharmacy",
+  "unsure": [
+   "➡"
+  ]
+ },
+ {
+  "id": 6,
+  "before": "Staff parking after the toll booth.",
+  "after": "Staff parking left after the toll booth.",
+  "fixed": "Staff parking left after the toll booth",
+  "unsure": []
+ },
+ {
+  "id": 7,
+  "before": "Roof access during repairs.",
+  "after": "Roof access gross during repairs.",
+  "fixed": "Roof access cross during repairs",
+  "unsure": []
+ },
+ {
+  "id": 8,
+  "before": "Pack and for the walk home.",
+  "after": "Pack an umbrella for the walk home.",
+  "fixed": "Pack an umbrella for the walk home",
+  "unsure": []
+ },
+ {
+  "id": 9,
+  "before": "Meet the class teacher on wed after lunch.",
+  "after": "Meet the class teacher on Wednesday after lunch.",
+  "fixed": "Meet the class teacher on Wednesday after lunch",
+  "unsure": []
+ },
+ {
+  "id": 10,
+  "before": "Pickup shifted to five point four zero P M today",
+  "after": "Pickup shifted to five forty p m today.",
+  "fixed": "Pickup shifted to 5:40 pm today",
+  "unsure": []
+ },
+ {
+  "id": 11,
+  "before": "Driver needed for the two hundred and fifteen hours departure.",
+  "after": "Driver needed for the two fifteen a m departure.",
+  "fixed": "Driver needed for the 2:15 am departure",
+  "unsure": []
+ },
+ {
+  "id": 12,
+  "before": "Monthly rent revised to eighteen thousand rupees plus maintenance",
+  "after": "Monthly rent revised to eighteen thousand rupees plus maintenance",
+  "fixed": "Monthly rent revised to ₹18K plus maintenance",
+  "unsure": []
+ },
+ {
+  "id": 13,
+  "before": "Keep children emme from the generative",
+  "after": "Keep children away from the generator.",
+  "fixed": "Keep children away from the generator",
+  "unsure": []
+ },
+ {
+  "id": 14,
+  "before": "Send six eight chairs to the terrace.",
+  "after": "Send not six but eight chairs to the terrace.",
+  "fixed": "Send not six but eight chairs to the terrace",
+  "unsure": []
+ },
+ {
+  "id": 15,
+  "before": "Children aged less than or equal to twelve years travel free.",
+  "after": "Children aged less than or equal to twelve years travel free.",
+  "fixed": "Children aged ≤12 years travel free",
+  "unsure": []
+ },
+ {
+  "id": 16,
+  "before": "Breakfast included, lunch.",
+  "after": "Breakfast included, tick. Lunch cross.",
+  "fixed": "Breakfast included tick lunch cross",
+  "unsure": []
+ },
+ {
+  "id": 17,
+  "before": "आज मंडी में प्याज़ अट्ठाईस रुपये बाय के जी है।",
+  "after": "आज मंडी में प्याज़ अट्ठाईस रुपये प्रति के जी है।",
+  "fixed": "आज मंडी में प्याज ₹२८ प्रति kg है",
+  "unsure": []
+ },
+ {
+  "id": 18,
+  "before": "छत की टंकी अब भरी है।",
+  "after": "छत की टंकी अब तीन चौथाई भरी है।",
+  "fixed": "छत की टंकी अब तीन चौथाई भरी है",
+  "unsure": []
+ },
+ {
+  "id": 19,
+  "before": "दादी के लिए एक किलो अमरूद लेना।",
+  "after": "दादी के लिए डेढ़ किलो अमरूद लेना।",
+  "fixed": "दादी के लिए डेढ़ किलो अमरूद लेना",
+  "unsure": []
+ },
+ {
+  "id": 20,
+  "before": "कल काउंटर से तीन टिकट ले आना।",
+  "after": "कल काउंटर से तीन टिकट ले आना।",
+  "fixed": "कल काउंटर से 3 टिकट ले आना",
+  "unsure": []
+ },
+ {
+  "id": 21,
+  "before": "पर्ची कटवाने के लिए मुड़ें।",
+  "after": "पर्ची कटवाने के लिए बाएँ मुड़ें।",
+  "fixed": "पर्ची कटवाने के लिए बाएँ मुड़ें",
+  "unsure": []
+ },
+ {
+  "id": 22,
+  "before": "नया किराया चालीस रुपये गिव्स पचपन रुपये प्रति सवारी।",
+  "after": "नया किराया चालीस रुपये से पचपन रुपये प्रति सवारी।",
+  "fixed": "नया किराया ₹४० से ₹५५ प्रति सवारी",
+  "unsure": []
+ },
+ {
+  "id": 23,
+  "before": "आज की पिकनिक के लिए ले आना",
+  "after": "आज की पिकनिक के लिए केले ले आना।",
+  "fixed": "आज की पिकनिक के लिए केले ले आना",
+  "unsure": []
+ },
+ {
+  "id": 24,
+  "before": "आज स्कूल में मोबाइल हैं।",
+  "after": "आज स्कूल में मोबाइल मना है हैं",
+  "fixed": "आज स्कूल में मोबाइल मना है: हैं",
+  "unsure": []
+ },
+ {
+  "id": 25,
+  "before": "कल की ट्रेन रात ग्यारह पॉइंट चार पाँच बजे चलेगी।",
+  "after": "कल की ट्रेन रात ग्यारह बजकर पैंतालीस मिनट चलेगी।",
+  "fixed": "कल की ट्रेन रात ११:४५ बजे चलेगी",
+  "unsure": []
+ },
+ {
+  "id": 26,
+  "before": "दुकान का क्षेत्रफल तीस एम है।",
+  "after": "दुकान का क्षेत्रफल तीस वर्ग मीटर है।",
+  "fixed": "दुकान का क्षेत्रफल ३० वर्ग मीटर है",
+  "unsure": []
+ },
+ {
+  "id": 27,
+  "before": "नए पर्दे की लंबाई छह चार रखना।",
+  "after": "नए पर्दे की लंबाई छह फीट चार इंच रखना।",
+  "fixed": "नए पर्दे की लंबाई ६ फ़ीट ४ इंच रखना",
+  "unsure": []
+ },
+ {
+  "id": 28,
+  "before": "काउंटर पर नकद कार्ड से भुगतान करें।",
+  "after": "काउंटर पर नकद नहीं कार्ड से भुगतान करें।",
+  "fixed": "काउंटर पर नकद नहीं, कार्ड से भुगतान करें",
+  "unsure": []
+ },
+ {
+  "id": 29,
+  "before": "हर डिब्बे की कीमत पचास रुपये प्लस टैक्स है।",
+  "after": "हर डिब्बे की कीमत पचास रुपये प्लस टैक्स है।",
+  "fixed": "हर डिब्बे की कीमत ₹५० + टैक्स है",
+  "unsure": []
+ },
+ {
+  "id": 30,
+  "before": "आज बाहर का तापमान तीन डिग्री है।",
+  "after": "आज बाहर का तापमान माइनस तीन डिग्री है।",
+  "fixed": "आज बाहर का तापमान माइनस ३ डिग्री है",
+  "unsure": []
+ },
+ {
+  "id": 31,
+  "before": "कल कैंप में ए बी प्लस वाले दाता चाहिए।",
+  "after": "कल कैंप में ए बी पॉजिटिव वाले दाता चाहिए।",
+  "fixed": "कल कैंप में AB पॉज़िटिव वाले दाता चाहिए",
+  "unsure": []
+ },
+ {
+  "id": 32,
+  "before": "क्लब में एंट्री केवल अट्ठारह प्लस के लिए है।",
+  "after": "क्लब में एंट्री केवल अट्ठारह प्लस के लिए है।",
+  "fixed": "क्लब में एंट्री केवल १८+ के लिए है",
+  "unsure": []
+ },
+ {
+  "id": 33,
+  "before": "The check-in desk opens after breakfast.",
+  "after": "The check-in desk opens after breakfast.",
+  "fixed": "The check-in desk opens after breakfast",
+  "unsure": []
+ },
+ {
+  "id": 34,
+  "before": "Use the self-service kiosk near reception.",
+  "after": "Use the self-service kiosk near reception.",
+  "fixed": "Use the self-service kiosk near reception",
+  "unsure": []
+ },
+ {
+  "id": 35,
+  "before": "Call the hostel on zero one one two three four five six seven eight nine",
+  "after": "Call the hostel on zero one one two three four five six seven eight nine",
+  "fixed": "Call the hostel on 011 2345 6789",
+  "unsure": []
+ },
+ {
+  "id": 36,
+  "before": "Keep your OTP private during verification.",
+  "after": "Keep your OTP private during verification.",
+  "fixed": "Keep your OTP private during verification",
+  "unsure": []
+ },
+ {
+  "id": 37,
+  "before": "The library serves classes six eight today.",
+  "after": "The library serves classes six to eight today.",
+  "fixed": "The library serves classes 6 to 8 today",
+  "unsure": []
+ },
+ {
+  "id": 38,
+  "before": "The parcel weighs three point six kilograms.",
+  "after": "The parcel weighs three point six kilograms.",
+  "fixed": "The parcel weighs 3.6 kilograms",
+  "unsure": []
+ },
+ {
+  "id": 39,
+  "before": "Ask Meera for the spare keys.",
+  "after": "Ask Meera for the spare keys.",
+  "fixed": "Ask Meera for the spare keys",
+  "unsure": []
+ },
+ {
+  "id": 40,
+  "before": "The dentist is available on Saturday.",
+  "after": "The dentist is available on Saturday.",
+  "fixed": "The dentist is available on Saturday",
+  "unsure": []
+ },
+ {
+  "id": 41,
+  "before": "Pick up the parcel from block C.",
+  "after": "Pick up the parcel from block C.",
+  "fixed": "Pick up the parcel from block C",
+  "unsure": []
+ },
+ {
+  "id": 42,
+  "before": "The new shop sells vitamin B one two tablets.",
+  "after": "The new shop sells vitamin B one two tablets.",
+  "fixed": "The new shop sells vitamin B12 tablets",
+  "unsure": []
+ },
+ {
+  "id": 43,
+  "before": "Please keep the blue slip safe.",
+  "after": "Please keep the blue slip safe.",
+  "fixed": "Please keep the blue slip safe",
+  "unsure": []
+ },
+ {
+  "id": 44,
+  "before": "The principal said, wait outside twice.",
+  "after": "The principal said, wait outside twice.",
+  "fixed": "The principal said “wait outside” twice",
+  "unsure": []
+ },
+ {
+  "id": 45,
+  "before": "She saved the seat where you sat.",
+  "after": "She saved the seat where you sat.",
+  "fixed": "She saved the seat where you sat.",
+  "unsure": []
+ },
+ {
+  "id": 46,
+  "before": "Your train leaves from platform seven.",
+  "after": "Your train leaves from platform seven.",
+  "fixed": "Your train leaves from platform seven",
+  "unsure": []
+ },
+ {
+  "id": 47,
+  "before": "कृपया पर्ची पर अपना नाम लिखें।",
+  "after": "कृपया पर्ची पर अपना नाम लिखें।",
+  "fixed": "कृपया पर्ची पर अपना नाम लिखें",
+  "unsure": []
+ },
+ {
+  "id": 48,
+  "before": "दुकान सोमवार से शनिवार तक खुलती है।",
+  "after": "दुकान सोमवार से शनिवार तक खुलती है।",
+  "fixed": "दुकान सोमवार से शनिवार तक खुलती है",
+  "unsure": []
+ },
+ {
+  "id": 49,
+  "before": "पेमेंट के लिए अपना ओ टी पी किसी को न बताएँ।",
+  "after": "पेमेंट के लिए अपना ओ टी पी किसी को न बताएँ।",
+  "fixed": "पेमेंट के लिए अपना ओटीपी किसी को न बताएं",
+  "unsure": []
+ },
+ {
+  "id": 50,
+  "before": "मेरी सीट कोच बी चार में है।",
+  "after": "मेरी सीट कोच बी चार में है।",
+  "fixed": "मेरी सीट कोच बी-चार में है",
+  "unsure": []
+ },
+ {
+  "id": 51,
+  "before": "कल सुबह नौ ग्यारह बजे पानी आएगा।",
+  "after": "कल सुबह नौ से ग्यारह बजे पानी आएगा।",
+  "fixed": "कल सुबह ९ से ११ बजे पानी आएगा",
+  "unsure": []
+ },
+ {
+  "id": 52,
+  "before": "रिसेप्शन के लिए एक्सटेंशन तीन सौ सात मिलाएँ।",
+  "after": "रिसेप्शन के लिए एक्सटेंशन तीन सौ सात मिलाएँ।",
+  "fixed": "रिसेप्शन के लिए एक्सटेंशन ३०७ मिलाएँ",
+  "unsure": []
+ },
+ {
+  "id": 53,
+  "before": "बैग का वज़न दो पॉइंट आठ किलो है।",
+  "after": "बैग का वज़न दो पॉइंट आठ किलो है।",
+  "fixed": "बैग का वजन २.८ किलो है",
+  "unsure": []
+ },
+ {
+  "id": 54,
+  "before": "रवि आज चाबी लेने आएगा।",
+  "after": "रवि आज चाबी लेने आएगा।",
+  "fixed": "रवि आज चाबी लेने आएगा",
+  "unsure": []
+ },
+ {
+  "id": 55,
+  "before": "मार्ग पर जगह जगह पानी भरा है।",
+  "after": "मार्ग पर जगह जगह पानी भरा है।",
+  "fixed": "मार्ग पर जगह-जगह पानी भरा है",
+  "unsure": []
+ },
+ {
+  "id": 56,
+  "before": "मंगलवार को बैंक की छुट्टी रहेगी।",
+  "after": "मंगलवार को बैंक की छुट्टी रहेगी।",
+  "fixed": "मंगलवार को बैंक की छुट्टी रहेगी",
+  "unsure": []
+ },
+ {
+  "id": 57,
+  "before": "कंडक्टर ने कहा पीछे चलें फिर सीटी बजाई",
+  "after": "कंडक्टर ने कहा पीछे चलें फिर सीटी बजाई",
+  "fixed": "कंडक्टर ने कहा “पीछे चलें” फिर सीटी बजाई",
+  "unsure": []
+ },
+ {
+  "id": 58,
+  "before": "रसीद पर कुल रकम सात सौ पचास रुपये है।",
+  "after": "रसीद पर कुल रकम सात सौ पचास रुपये है।",
+  "fixed": "रसीद पर कुल रकम ₹७५० है",
+  "unsure": []
+ },
+ {
+  "id": 59,
+  "before": "आज की बैठक का समय वही है।",
+  "after": "आज की बैठक का समय वही है।",
+  "fixed": "आज की बैठक का समय *वही* है",
+  "unsure": []
+ },
+ {
+  "id": 60,
+  "before": "बच्चों की दौड़ सुबह दस बजे शुरू होगी।",
+  "after": "बच्चों की दौड़ सुबह दस बजे शुरू होगी।",
+  "fixed": "बच्चों की दौड़ सुबह दस बजे शुरू होगी",
+  "unsure": []
+ }
+]
