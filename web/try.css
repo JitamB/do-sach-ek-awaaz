@@ -9,3 +9,5 @@
 /* Keep the hat off the last line on shorter phones */
 @media (max-width: 700px) and (max-height: 830px) { .try ~ .peek { transform: translate(-50%, 74%); } }
 @media (max-width: 700px) and (max-height: 740px) { .try ~ .peek { display: none; } }
+.mid.try { gap: 16px; } .try .fine { font-size: 16px; line-height: 1.35; max-width: 36em; }
+@media (max-width: 699px) { .try .ideas { gap: 7px; } }

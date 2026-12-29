@@ -12,7 +12,7 @@ export function trying({ show, play, rays, cross, confetti }) {
   const $ = s => document.querySelector(s);
   function ask(text = '') {
     show(`<div class="mid try"><h1>Try your own message.</h1><form id="form"><textarea id="text" rows="2" maxlength="120" placeholder="Type a message" aria-label="Your message">${esc(text)}</textarea><button class="go">Read it aloud</button></form>
-      <div class="ideas" aria-label="Examples">${IDEAS.map(t => `<button>${t}</button>`).join('')}</div><p class="fine">It reads 11 languages. Our fix works in Hindi and English for now.</p><p id="note" role="status"></p></div><div class="peek">${people.mood()}</div>`, 'listening', null);
+      <div class="ideas" aria-label="Examples">${IDEAS.map(t => `<button>${t}</button>`).join('')}</div><p class="fine">It reads 11 languages. Our fix works in Hindi and English for now. After 30 December, you’ll hear Bulbul v4 Flash here, because our access to the latest voice ends. Flash gets “Dont” and CAPITALS right more often.</p><p id="note" role="status"></p></div><div class="peek">${people.mood()}</div>`, 'listening', null);
     const send = t => t.trim() ? read(t.trim()) : ($('#note').textContent = 'Type a message first.');
     $('#form').onsubmit = e => { e.preventDefault(); send($('#text').value); }; $('#text').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send($('#text').value); } };
     document.querySelectorAll('.ideas button').forEach(b => b.onclick = () => send(b.textContent));
@@ -34,6 +34,8 @@ export function trying({ show, play, rays, cross, confetti }) {
     await say(res.before); if (!here()) return; await wait(350); if (!here()) return;
     $('#ring').onclick = () => say(res.after || res.before);
 
+    // Right words, but a skipped emoji is still a loss
+    if (res.verdict === 'good' && /\p{Extended_Pictographic}/u.test(text)) { means(`We heard “${res.before.heard}” The words are right, but the emoji was skipped.`); face('sorry'); return finish(); }
     if (res.verdict === 'good') { means(`We heard “${res.before.heard}” Nothing was lost.`); face('happy'); sound('win'); act.querySelector('.scene').innerHTML = confetti(); await tell('try-good', 900); return here() && finish(); }
     if (res.verdict === 'unchecked') { means('We couldn’t check this one. Did it sound right to you?'); return finish(); }
     if (res.verdict === 'missed') { means(`We heard “${res.before.heard}” ${res.covered ? 'Our fix missed this one.' : 'Our fix only works in Hindi and English for now.'}`); face('sorry'); await tell('try-missed', 1800); return here() && finish(); }
