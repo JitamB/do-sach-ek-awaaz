@@ -55,6 +55,8 @@ In our test it failed only when "Dont" was the very first word. None of these re
 <img src="docs/images/try.png" width="23%" alt="An angry emoji becomes an angry voice">
 </p>
 
+> **After 30 December 2026:** our access to Sarvam's latest TTS model ends, so "Try your own message" switches to Bulbul v4 Flash. Flash gets "Dont" and CAPITALS right more often, and it can't act out moods, so results there may differ from what we report. The game, the bugs page and the film use saved recordings and stay the same.
+
 ## What gets lost
 
 Every one of these is a real recording of Sarvam's latest TTS model.
