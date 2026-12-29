@@ -12,11 +12,12 @@ async function post(path, body, form) {
   }
 }
 export const VOICES = { en: ['en-IN', 'aparna_en_companion'], hi: ['hi-IN', 'roopa_hi_narration'], bn: ['bn-IN', 'bimal_bn_suspense'], ta: ['ta-IN', 'gokul_ta_narration'], te: ['te-IN', 'kavitha_te_narration'], kn: ['kn-IN', 'suchitra_kn_narration'], ml: ['ml-IN', 'roopa_hi_narration'], mr: ['mr-IN', 'mrunal_mr_narration'], gu: ['gu-IN', 'roopa_hi_narration'], pa: ['pa-IN', 'harpreet_pa_narration'], od: ['od-IN', 'roopa_hi_narration'] };
-export async function speak(text, lang, voice, model = process.env.TTS_MODEL) {
+export async function speakWithId(text, lang, voice, model = process.env.TTS_MODEL) {
   const [language_code, speaker = voice] = voice ? [VOICES[lang][0]] : VOICES[lang];
   const r = await post('/text-to-speech', { text, language_code, speaker, model });
-  return Buffer.from(r.audios[0], 'base64');
+  return { wav: Buffer.from(r.audios[0], 'base64'), id: r.request_id, warnings: r.warnings || [] };
 }
+export const speak = async (...a) => (await speakWithId(...a)).wav;
 export async function hear(wav, lang) {
   const r = await post('/speech-to-text', () => { const f = new FormData(); f.set('model', 'saaras:v4'); f.set('mode', 'verbatim'); f.set('language_code', VOICES[lang][0]); f.set('file', new Blob([wav], { type: 'audio/wav' }), 'a.wav'); return f; }, true);
   return r.transcript;

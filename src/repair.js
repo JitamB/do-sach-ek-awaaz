@@ -67,6 +67,8 @@ const FINDERS = [
   // ₹500/- : the ending has no meaning of its own
   [new RegExp(`(?<=[${N}])\\s?/[-–−](?![${N}])`, 'g'), () => ({ text: '', label: 'drop' })],
   [/\bw\/o\b/gi, () => ({ text: 'without', label: 'without' })],
+  // Tea w/ milk, tea w/milk. Not a/w or b/w
+  [/(?<![\w/])w\/(?=(\s?)[a-z])/gi, m => ({ text: m[1] ? 'with' : 'with ', label: 'with' })],
   [/\band\/or\b/gi, () => ({ text: 'and or', label: 'or' })],
   [/(?<![A-Za-z0-9])([+\-−–])ve\b/gi, (m, hi) => { const k = m[1] === '+' ? 'positive' : 'negative'; return { text: WORDS[k][+hi], label: k }; }],
   // O-ve, AB +ve : a blood group

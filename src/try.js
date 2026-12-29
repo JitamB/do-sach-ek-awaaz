@@ -19,8 +19,12 @@ export async function tryMessage(text, model) {
   // An emoji alone never counts as lost words
   const words = text.replace(/[\p{Extended_Pictographic}\ufe0f]+/gu, ' ').trim(), check = (x, typed) => x?.heard ? kept(typed, x.heard).catch(() => null) : null;
   const pictures = r.parts.some(p => p.to && /\p{Extended_Pictographic}/u.test(p.from));
-  const [was, now] = await Promise.all([check(before, pictures ? text : words), check(after, r.text.replace(/^(?:<\w+>|\[[A-Z]+\] )/, '').replace(/\p{Extended_Pictographic}/gu, ''))]);
-  const verdict = moody && was ? 'mood' : touched ? (was && after && !moody ? 'good' : 'fix') : r.unsure.some(u => !u.options.includes('laughing')) ? 'unsure' : was === false ? 'missed' : 'good';
+  const clear = r.text.replace(/^(?:<\w+>|\[[A-Z]+\] )/, '').replace(/\p{Extended_Pictographic}/gu, '');
+  // The first reading is judged against the typed and the repaired message: either one can show a loss. Prism takes "500 Cr" for crore, so code checks the bank words.
+  const bank = r.changes.some(c => c.label === 'bank') && /crore|करोड़|doctor|डॉक्टर/i.test(before.heard);
+  const [typed, mended, now] = await Promise.all([check(before, pictures ? text : words), touched && !moody ? check(before, clear) : null, check(after, clear)]);
+  const was = bank || typed === false || mended === false ? false : typed;
+  const verdict = moody && was ? 'mood' : touched ? (was && after && !moody ? 'good' : 'fix') : r.unsure.some(u => !u.options.includes('laughing')) ? 'unsure' : was === false ? 'missed' : was ? 'good' : 'unchecked';
   const fixed = verdict === 'fix' || verdict === 'mood';
-  return { verdict, parts: r.parts, mood: r.mood, before, after: fixed ? after : null, ...(fixed && { stillWrong: now === false }) };
+  return { verdict, parts: r.parts, mood: r.mood, before, after: fixed ? after : null, covered: friend, ...(fixed && { stillWrong: now === false, checked: now !== null }) };
 }

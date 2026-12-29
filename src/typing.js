@@ -6,6 +6,7 @@ const SMALL = Object.fromEntries([...'ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘ
 // 𝗻𝗼𝘁, ⓝⓞⓣ, ｎｏｔ, ɴᴏᴛ, ① -> ordinary letters and digits. Only these ranges, so ½ and ² are left for their own rules.
 export const plainLetters = s => s.replace(/[\u{1D400}-\u{1D7FF}\u{1F130}-\u{1F149}\u{1F170}-\u{1F189}①-⑳Ⓐ-ⓩ！-～]\ufe0f?/gu, c => { const k = c.codePointAt(0);
   return k >= 0x1F170 ? String.fromCharCode(65 + k - 0x1F170) : k >= 0x1F130 && k < 0x1F14A ? String.fromCharCode(65 + k - 0x1F130) : c.replace('\ufe0f', '').normalize('NFKC'); })
+  .replace(/[\ufb00-\ufb06]/g, c => c.normalize('NFKC'))   // ﬁ, ﬂ: joined letters copied from a PDF
   .replace(/[ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘʀꜱᴛᴜᴠᴡʏᴢ]{2,}/g, w => [...w].map(c => SMALL[c]).join(''))
   .replace(/(?<=[A-Za-z])[`´′](?=[a-z])/g, "'").replace(/(?:[^\s\u0336]\u0336)+/g, w => `~${w.replace(/\u0336/g, '')}~`);
 
@@ -26,14 +27,20 @@ const SURE = { '👦': ['boy', 'लड़का'], '👧': ['girl', 'लड़�
 const THINGS = { '🔥': ['fire', 'आग'], '🥜': ['peanuts', 'मूँगफली'], '🏥': ['hospital', 'अस्पताल'], '📦': ['box', 'डिब्बा'], '🚗': ['car', 'कार'], '🚌': ['bus', 'बस'], '🚆': ['train', 'ट्रेन'], '✈': ['flight', 'फ़्लाइट'], '🏠': ['home', 'घर'], '🏫': ['school', 'स्कूल'], '📞': ['phone', 'फ़ोन'], '💊': ['medicine', 'दवा'], '🥛': ['milk', 'दूध'], '🍎': ['apples', 'सेब'], '🍌': ['bananas', 'केले'], '🥚': ['eggs', 'अंडे'], '🍞': ['bread', 'ब्रेड'], '🍚': ['rice', 'चावल'], '🐕': ['dog', 'कुत्ता'], '🐶': ['dog', 'कुत्ता'], '🐱': ['cat', 'बिल्ली'], '🌧': ['rain', 'बारिश'], '💰': ['money', 'पैसे'], '🔑': ['key', 'चाबी'], '🎂': ['cake', 'केक'], '⚠': ['warning', 'सावधान'], '☎': ['phone', 'फ़ोन'], '⏰': ['alarm', 'अलार्म'], '👶': ['baby', 'बच्चा'], '🍕': ['pizza', 'पिज़्ज़ा'], '☕': ['coffee', 'कॉफ़ी'], '🍵': ['tea', 'चाय'], '🚲': ['cycle', 'साइकिल'], '🛑': ['stop', 'रुको'], '🐍': ['snake', 'साँप'], '🌶': ['chilli', 'मिर्च'], '💧': ['water', 'पानी'], '👓': ['glasses', 'चश्मा'], '☂': ['umbrella', 'छाता'], '👟': ['shoes', 'जूते'], '📱': ['phone', 'फ़ोन'], '💻': ['laptop', 'लैपटॉप'], '📚': ['books', 'किताबें'], '🎒': ['bag', 'बैग'], '🎫': ['ticket', 'टिकट'], '🧾': ['bill', 'बिल'], '🥔': ['potatoes', 'आलू'], '🧅': ['onions', 'प्याज़'], '🍅': ['tomatoes', 'टमाटर'], '🐟': ['fish', 'मछली'] };
 const DAYS = { Mon: 'Monday', Tue: 'Tuesday', Tues: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Thur: 'Thursday', Thurs: 'Thursday', Fri: 'Friday', Sat: 'Saturday', Sun: 'Sunday' };
 // Capitals nobody needs to ask about
-const LETTERS = new Set('OTP UPI SMS ATM PIN KYC EMI GST PAN IFSC ID TV PM AM IST UPS USB PDF CCTV BP ECG MRI CT ICU OPD HR CEO MD MBBS BA BSC MA MBA IIT NIT IIM CBSE ICSE NEET JEE UPSC SSC RBI SBI HDFC ICICI LIC PNB IRCTC NASA ISRO BJP INC MLA MP IAS IPS DM SP FIR RTO DL RC AC DC KG GB MB KB TB MW KW LED LCD QR URL FAQ RSVP ASAP COD MRP PNR TT TC OK DJ VIP RO PVC AI IPL ODI BCCI ORS HB RBC WBC HIV AIDS TB BMI XL XXL XS SOS RT AED USD INR'.split(' '));
+const LETTERS = new Set('OTP UPI NEFT IMPS RTGS NACH SMS ATM PIN KYC EMI GST PAN IFSC ID TV PM AM IST UPS USB PDF CCTV BP ECG MRI CT ICU OPD HR CEO MD MBBS BA BSC MA MBA IIT NIT IIM CBSE ICSE NEET JEE UPSC SSC RBI SBI HDFC ICICI LIC PNB IRCTC NASA ISRO BJP INC MLA MP IAS IPS DM SP FIR RTO DL RC AC DC KG GB MB KB TB MW KW LED LCD QR URL FAQ RSVP ASAP COD MRP PNR TT TC OK DJ VIP RO PVC AI IPL ODI BCCI ORS HB RBC WBC HIV AIDS TB BMI XL XXL XS SOS RT AED USD INR'.split(' '));
 const PLAIN = new Set('NO NOT ON OF IS IN AT TO BY THE AND FOR ARE BE DO GO IF MY OUR OR WE YOU YOUR FROM WITH THIS THAT WILL CAN ALL ANY NEW OLD NOW DAY PAY USE KEEP ONLY'.split(' '));
 const TITLE = { DR: 'Dr', MR: 'Mr', MRS: 'Mrs', MS: 'Ms', RS: 'Rs', JAN: 'January', FEB: 'February', MAR: 'March', APR: 'April', JUN: 'June', JUL: 'July', AUG: 'August', SEP: 'September', SEPT: 'September', OCT: 'October', NOV: 'November', DEC: 'December',
-  ...Object.fromEntries('Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April June July August September October November December'.split(' ').map(d => [d.toUpperCase(), d])) };
+  ...Object.fromEntries('Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April June July August September October November December'.split(' ').map(d => [d.toUpperCase(), d])), TUE: 'Tuesday', TUES: 'Tuesday', THU: 'Thursday', THUR: 'Thursday', THURS: 'Thursday' };
 const digits = d => Number(d.replace(/[०-९]/g, c => c.charCodeAt(0) - 0x966));
 // The voice drops am and pm in Hindi, so Hindi gets सुबह, दोपहर, शाम or रात instead.
 const clock = (h, min, hi, s) => { const t = `${h % 12 || 12}:${min}`; if (!hi) return `${t} ${h < 12 ? 'am' : 'pm'}`;
   return `${/सुबह|दोपहर|शाम|रात/.test(s) ? '' : (h < 4 || h > 19 ? 'रात ' : h < 12 ? 'सुबह ' : h < 16 ? 'दोपहर ' : 'शाम ')}${t} बजे`; };
+// "Your balance is Rs.500 Cr." is credit, "a profit of ₹500 Cr" is crore. Prism got this wrong with high confidence, so code decides:
+// a message about one person's account, and an ordinary amount of three digits or more.
+const PAID = /\b(?:upi|neft|imps|rtgs)\b/i;   // these move ordinary amounts, never crores
+const OWN = /\b(?:your|my|a\/c|acct|avl|xx\w*\d+)\b|^\s*(?:closing\s|opening\s)?bal(?:ance)?\b|आपक[ाेी]|मेर[ाेी]|खात[ाे]\s+[0-9०-९]/i, BANK = /\b(?:bal|balance|a\/c|acct?|account|avl|credited|debited|txn|statement)\b|बैलेंस|खात[ाे]/i, BIG = /\b(?:firm|company|profit|loss|trust|revenue|turnover|budget|fund|grew|property)\b|कंपनी|मुनाफ़?ा|घाटा|बजट/i;
+const MEDIA = /\b(?:video|audio|clip|song|track|recording|timer|countdown|film|reel)\b|वीडियो|टाइमर|ऑडियो|क्लिप/i;   // here 00:30 is a length, not midnight
+const ROMAN = { II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12 };
 const pad = w => ` ${w} `;
 
 export const TYPING = [
@@ -51,11 +58,20 @@ export const TYPING = [
     return { text: m[3] ? `${h % 12 || 12}:${min}` : clock(h, min, hi, s), label: 'time' }; }],
   [/\b(Mon|Tues?|Wed|Thu(?:rs?)?|Fri|Sat|Sun)\.(?=(\s+[a-z0-9(\u0900-\u097f]|,|\s*$|\s+(?:and|to)\b|\s*[-–]))/g, (m, hi, s) => ({ text: DAYS[m[1]] + (/^\s*$/.test(s.slice(m.index + m[0].length)) ? '.' : ''), label: 'day' })],
   // Dont, wasnt : the voice can lose the "not"
-  [/\b(do|does|did|is|are|was|were|has|have|had|could|should|would|must|ca|wo)nt\b/gi, m => ({ text: `${m[1]}n't`, label: 'short' })],
+  [/(?<!\b(?:the|a|his|her|their|its|my|our|your)\s)\b(do|does|did|is|are|was|were|has|have|had|could|should|would|must|ca|wo)nt\b(?![.\/_-]\w)/gi, (m, hi, s) => { const w = `${m[1]}n't`; return { text: m[0] !== m[0].toUpperCase() ? w : /(^|[.!?]\s*)$/.test(s.slice(0, m.index)) ? w[0] + w.slice(1).toLowerCase() : w.toLowerCase(), label: 'short' }; }],
+  // Bank messages: Dr. is debit, and Cr. can be credit or crore
+  [/\bis (Dr|Cr)\.?(?=\s+(?:by|with)\b)/g, m => ({ text: m[1] === 'Dr' ? 'is debited' : 'is credited', label: 'bank' })],
+  [new RegExp(`(?<=(?:₹|Rs\\.?|INR)\\s?[${N}][${N},.]*\\s?)(?:Dr|DR)\\b(?!\\.?\\s+(?:[A-Z]|(?!(?:हु|कि|कट|हो|से)[\u0900-\u097f]*)[\u0900-\u097f]))(\\.(?=\\s+[a-z\u0900-\u097f]))?`, 'g'), (m, hi) => ({ text: ['debit', 'डेबिट'][+hi], label: 'bank' })],
+  [new RegExp(`(?<=[${N}]\\s?)(?:Cr|CR|cr)\\b(\\.(?=\\s+[a-z\u0900-\u097f]))?`, 'g'), (m, hi, s) => { const gap = /\s$/.test(s.slice(0, m.index)) ? '' : ' ', crore = gap + ['crore', 'करोड़'][+hi];
+    const own = BANK.test(s) && !BIG.test(s) && (PAID.test(s) || OWN.test(s) && /[0-9०-९]{3}(?:\.[0-9०-९]+)?\s?$/.test(s.slice(0, m.index))); return { text: own ? gap + ['credit', 'क्रेडिट'][+hi] : crore, label: own ? 'bank' : 'unit' }; }],
+  [/(?<![A-Za-z])(Cr|Dr)\.?(?=\s?(?:₹|Rs|INR))/g, (m, hi, s) => BANK.test(s) ? { text: (m[1] === 'Cr' ? ['credit', 'क्रेडिट'] : ['debit', 'डेबिट'])[+hi], label: 'bank' } : null],
+  // 00:30 loses its midnight, and Ward IV is read as a word
+  [/(?<=\b(?:at|by|from|till|until|before|after)\s|@\s?)00:([0-5]\d)(?![\d:])/gi, (m, hi, s) => MEDIA.test(s) ? null : ({ text: clock(0, m[1], hi, s), label: 'time' })],
+  [/(?<![\d०-९:])(?:00|००):([0-5०-५][0-9०-९])(?:\s?बजे|\s+पर(?![\u0900-\u097f]))/g, (m, hi, s) => MEDIA.test(s) ? null : ({ text: clock(0, String(digits(m[1])).padStart(2, '0'), true, s), label: 'time' })],
+  [/(?<=(?:\b(?:Class|Ward|Chapter|Platform|Schedule|Section|Unit)|कक्षा|क्लास|वार्ड)\s)(?<!(?:Section|Unit)\s(?=[VX](?![IVX])))(XII|XI|IX|X|VIII|VII|VI|IV|V|III|II)(?![A-Za-z0-9/&-]|\s+(?:drip|line|fluids?|cannula|injection|antibiotics?)\b)/g, m => ({ text: String(ROMAN[m[1]]), label: 'number' })],
   // Money and measures
-  [new RegExp(`((?:₹|Rs\\.?|INR)\\s?[${N}][${N},.]*)\\s?(L|lacs?|Cr|cr)\\b(?!\\s?per)`, 'g'), (m, hi) => ({ text: `${m[1]} ${/^c/i.test(m[2]) ? ['crore', 'करोड़'][+hi] : ['lakh', 'लाख'][+hi]}`, label: 'unit' })],
+  [new RegExp(`((?:₹|Rs\\.?|INR)\\s?[${N}][${N},.]*)\\s?(L|lacs?)\\b(?!\\s?per)`, 'g'), (m, hi) => ({ text: `${m[1]} ${['lakh', 'लाख'][+hi]}`, label: 'unit' })],
   [new RegExp(`(₹|Rs\\.?)\\s?[-−–](?=[${N}])`, 'g'), (m, hi) => ({ text: `${['minus', 'माइनस'][+hi]} ${m[1]}`, label: 'minus' })],
-  [/(?<=\d)\s?Cr\b/g, () => ({ text: ' crore', label: 'unit' })],
   [/(\d)\s?LPA\b/g, m => ({ text: `${m[1]} lakh per annum`, label: 'unit' })],
   [new RegExp(`(?<![${N}'’′.])([${N}]+(?:\\.[${N}]+)?)\\s?("|”|″|'|’|′)(?![${N}A-Za-z])`, 'g'), (m, hi, s) => { if ((s.slice(0, m.index).match(/["“”]/g) || []).length % 2 && /["”]/.test(m[2])) return null;
     return { text: `${m[1]} ${/["”″]/.test(m[2]) ? ['inches', 'इंच'][+hi] : ['feet', 'फ़ीट'][+hi]}`, label: 'unit' }; }],
