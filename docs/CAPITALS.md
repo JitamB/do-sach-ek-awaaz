@@ -7,6 +7,7 @@ Many real notices are written in capitals, so we looked closer. This page has tw
 ## In short
 
 - **It is the capitals.** The same 24 notices: 48 of 48 right in small letters, 10 of 48 in capitals.
+- **It breaks Indian-language sentences too.** DANGER and BLOCKED, inside Hindi, Bengali and Marathi sentences: 0 of 24 right.
 - **It looks like a step back.** Bulbul v4 Flash gets 45 of 48 in capitals.
 - **There is a fix for today.** Our code, run before the voice, gets 48 of 48.
 - **Training can help an open model.** Teaching it 20 hard words also improved 20 other hard words that we left out of the training.
@@ -52,6 +53,46 @@ GPT wrote 80 more messages, like "Keep the fire door closed". We recorded each o
 **There was almost no warning.** Of the 63 wrong recordings, 56 came back with no warning from the API.
 
 **Some words are riskier than others.** Before recording, we predicted which key words would break, from how they did on their own. The ones we called risky came out right 16 times in 40, the others 33 in 40. But even messages with a safer key word came out whole only 11 times in 40, so a list of bad words is not enough.
+
+### Inside Hindi, Bengali and Marathi
+
+People often put an English word in capitals inside their own language. We tried this in short sentences, with one voice for each language.
+
+| Word | In CAPITALS | In small letters |
+|---|---|---|
+| **DANGER** | **0 of 12** | 9 of 9 |
+| **BLOCKED** | **0 of 12** | 9 of 9 |
+| INSULIN | 4 of 12, all in Hindi | 9 of 9 |
+| TICKET, EMERGENCY, PAYMENT | 27 of 27 | 27 of 27 |
+
+- "यहाँ DANGER है, दूर रहें।" came out as "यहाँ डी ए जी है", as if it were spelled "D A G". The other three Hindi recordings were wrong too, each in its own way.
+- **None of the 12 DANGER recordings came with a warning.**
+- A Bengali listener wrote down "DAG" for DANGER and "blgli" for BLOCKED.
+
+We chose DANGER and BLOCKED because they had already failed in English, so this shows that the problem carries over, not how common it is.
+
+### The same words fail every time
+
+We recorded 170 ordinary words on their own in capitals, twice each: "Please say RIVER again."
+
+| Out of 170 words | |
+|---|---|
+| Right both times | 70 |
+| Right once | 17 |
+| Never right | 83 |
+
+**For 153 of the 170 words, both tries agreed** (p = 0.00005), so failing depends on the word. PASSWORD, NURSE and MIDNIGHT were never right. But the mistake itself often changes: only 24 of the 83 gave the same wrong words twice.
+
+### How many capitals does it take?
+
+Ten words that fail in capitals, two recordings each:
+
+| Typed | Right |
+|---|---|
+| Table | 20 of 20 |
+| TAble, the first half | 9 of 20 |
+| TABLe, all but the last letter | 0 of 20 |
+| TABLE | 1 of 20 |
 
 ### Did people hear it too?
 
@@ -100,7 +141,8 @@ Then we counted how often Whisper heard the right word in a sentence that was no
 - **That this training would work on Sarvam's model.** Indic-Mio is a different model, and it struggles with capitals far less.
 - **That it always works.** This was one small model and one split of 40 words.
 - **How often this happens in real life.** The messages were made up.
-- **That software hears like people do.** Apart from the two small listening tests, Saaras and Whisper did the listening.
+- **That it is the same for every voice.** We used five English voices, and only one each for Hindi, Bengali and Marathi.
+- **That software hears like people do.** Apart from the small listening tests, Saaras and Whisper did the listening.
 
 ## Check it yourself
 
@@ -109,9 +151,11 @@ The transcripts, the scoring scripts and the training code are in [`eval/capital
 ```bash
 python3 eval/capitals/strict.py
 python3 eval/capitals/score-messages.py
+python3 eval/capitals/score-more.py
 ```
 
 - `notices.jsonl`: all 496 recordings of the first study, with what Saaras heard. Here `newest` is Sarvam's latest TTS model and `public` is Bulbul v4 Flash.
 - `notices-fixed.jsonl`: the same notices after our fix.
 - `messages.jsonl`: the 80 messages, with request IDs and warnings.
+- `indian-languages.jsonl`, `words.jsonl`, `how-many-capitals.jsonl`, `dictionary.jsonl`: the smaller tests above. `score-more.py` counts them.
 - `training/`: the plan, the training code and the summary it printed. It ran on Kaggle's free GPUs in about two hours. The input file, with the model's own recordings of 1,200 words, is not included.
