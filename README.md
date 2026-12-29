@@ -68,7 +68,7 @@ Every one of these is a real recording of Sarvam's latest TTS model.
 | दूध 1½ लीटर लाना | "दूध एक लीटर लाना" | half a litre |
 | Turn ⬅️ at the temple | "Turn at the temple" | the direction |
 | Take .25 mg at night | "Take twenty five milligram" | the point: 100 times the dose |
-| Your balance is Rs.500 Cr. | "five hundred crore rupees" | the word "credit", as banks shorten it |
+| The flat costs ₹10L | "The flat costs ten rupees L" | lakh: ₹10 lakh sounds like ₹10 |
 | Your ﬂight is at ﬁve (copied from a PDF) | "Your right is at V" | the joined letters |
 | PAYMENT FAILED | "Payment was" (different each time) | the bad news |
 
@@ -84,6 +84,8 @@ Every one of these is a real recording of Sarvam's latest TTS model.
 | **Latest voice, CAPITALS** | **10 of 48** |
 | Bulbul v4 Flash, CAPITALS | 45 of 48 |
 | Latest voice, CAPITALS, after our fix | **48 of 48** |
+
+**It breaks Indian languages too.** We put DANGER into Hindi, Bengali and Marathi sentences, like "यहाँ DANGER है". It was never said right in 12 recordings, and there was no warning. In small letters it was right every time.
 
 **Can a voice learn this by itself?** We can't train Sarvam's model, so we tried a small, different, open one. We trained it on 20 words it got wrong in capitals.
 
@@ -106,7 +108,7 @@ npm run check-voice -- --model bulbul:v4-flash
 
 Each message is spoken three times as typed and twice in a safe spelling. If the safe spelling fails too, the answer is "can't tell", so the typing never gets blamed unfairly. You get the clips, the request IDs and a short report. Every transcript and request ID behind the table is in [`eval/voice-check-results/`](eval/voice-check-results/).
 
-| 28 December | Fine | Sometimes wrong | Always wrong | Wrong clips with no warning |
+| 28 and 29 December | Fine | Sometimes wrong | Always wrong | Wrong clips with no warning |
 |:---|:---:|:---:|:---:|:---:|
 | Bulbul v4 Flash | 1 | 1 | 10 | 31 of 31 |
 | Latest TTS model | 0 | 0 | 12 | 34 of 36 |
@@ -236,6 +238,7 @@ r.unsure  // symbols it would not guess, for a person to check
 | `python3 eval/heldout-2/score.py` | The same for everyday typing | No |
 | `python3 eval/heldout-3/score.py` | The fresh exam and the trick exam | No |
 | `python3 eval/capitals/strict.py` | The capital letters study | No |
+| `python3 eval/capitals/score-more.py` | Capitals in Indian languages, and 170 single words | No |
 | `npm run check-voice` | Checks any voice for the 12 bugs, 60 clips | Yes |
 | `node --env-file=.env eval/findings.js mine` | Records the first 40 findings again, about 150 clips | Yes |
 | `node --env-file=.env eval/run.js eval/heldout-1/cases.json out.json` | Runs a whole comparison again | Yes |

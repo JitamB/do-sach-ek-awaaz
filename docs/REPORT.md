@@ -96,7 +96,6 @@ We tried 292 more messages of the kinds people really paste: bank messages, pres
 |---|---|---|
 | Take .25 mg at night. | Take twenty five milligram at night | sometimes says "dot" |
 | Take .5 tablet. | Take five tablet | not tested |
-| Your balance is Rs.500 Cr. | …five hundred crore rupees | the same |
 | Rs.500 Dr. from your account. | Five hundred rupees doctor from your account | the same |
 | Your ﬂight is at ﬁve. (joined letters from a PDF) | Your right is at V | also garbled |
 | Train at 00:30. | Train at twelve thirty | the same |
@@ -104,6 +103,8 @@ We tried 292 more messages of the kinds people really paste: bank messages, pres
 | Ward IV is on the left. | Ward Ivy, Ward fire | read as letters |
 
 **What came through well:** "<90" and ">120", repeated digits in codes, lakh and crore commas, "can't" and "won't", quarter hours in Hindi and Bengali, and long notices of about 400 letters.
+
+**A Bengali word that changes.** In "আপনার ticket বাতিল হয়েছে" (your ticket is cancelled), Saaras heard বাতিল as "battle" in 3 of 3 recordings. It was fine with TICKET in capitals (3 of 3) and with the whole sentence in Bengali letters (1 of 1). A Bengali speaker on our team then heard all seven clips, shuffled and without labels, and picked out exactly the same three. They knew what we were looking for. An earlier Bengali listener had also marked the word as odd. This is one sentence and one voice, so we can't say how often it happens. The recordings are listed in [`indian-languages.jsonl`](../eval/capitals/indian-languages.jsonl).
 
 Twelve of the clearest bugs can be played on the [bug page](https://do-sach.jitam.in/bugs.html), with the request ID of each clip.
 
@@ -238,7 +239,7 @@ Each cell is script / after review. Across all the exams the fix broke 4 of 152 
 
 One pass in the trick exam is generous: Saaras wrote "before filling" for "before refilling", and the script accepts it. After these exams, a second reviewer found eight more messages that the new rules changed wrongly, such as "Send dont.pdf to me". Those are repaired too, and are now tests.
 
-**AI was the wrong tool for one of these.** Asked whether "Your balance is Rs.500 Cr." means credit or crore, Prism chose crore with 0.93 confidence. Plain code now decides it from the rest of the message.
+**Some short forms need the rest of the message.** "Rs.500 Cr." can mean credit or crore, and people may disagree too. Prism chose crore with 0.93 confidence. Plain code now decides it from the rest of the message.
 
 ## 6. Emotions
 
