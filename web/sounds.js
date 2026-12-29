@@ -7,7 +7,7 @@ function noise(at, secs, from, to, vol = .2) { const t = ctx.currentTime + at, b
   const s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.setValueAtTime(from, t); f.frequency.exponentialRampToValueAtTime(to, t + secs); g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.001, t + secs); s.connect(f).connect(g).connect(ctx.destination); s.start(t); }
 const FX = {
   blood: () => { tone(880, 880, 0, .09); tone(880, 880, .38, .09); tone(820, 820, .76, 1.1, 'sine', .08); },   // heart monitor goes flat
-  bank: () => { noise(.5, .12, 300, 120, .5); tone(120, 60, .5, .16, 'square', .1); },                         // stamp
+  otp: () => { noise(.5, .12, 300, 120, .5); tone(120, 60, .5, .16, 'square', .1); },                         // stamp
   mood: () => noise(0, .7, 3000, 6000, .12),                                                                    // steam
   off: () => { noise(0, .06, 2500, 1500, .3); tone(300, 40, .03, .7, 'sawtooth', .07); },                       // power cut
   throw: () => { noise(0, .55, 400, 2600, .25); noise(.56, .16, 260, 90, .9); tone(130, 50, .56, .18, 'sine', .3); },   // slipper

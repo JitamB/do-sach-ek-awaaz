@@ -2,8 +2,8 @@
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const LINES = {
-  blood: { voice: 'ritu_en_medical', wrong: '<angry>Wrong blood! The patient died, because of you.', cant: '<angry>You took too long! The patient died, because of you.', right: '<happy>O negative! You just saved a life.' },
-  bank: { voice: 'rohan_en_recovery', wrong: '<angry>You have money? No! You owe us twelve hundred rupees!', cant: "<angry>You don't know? You owe us twelve hundred rupees!", right: '<happy>Correct! I wish every customer was like you.' },
+  blood: { voice: 'ritu_en_medical', wrong: '<angry>Wrong blood! The patient died, because of you.', cant: 'You were right to ask! We need O negative.', right: '<happy>O negative! You just saved a life.' },
+  otp: { voice: 'rohan_en_recovery', wrong: '<angry>You shared it? Now your account is empty!', cant: 'You were right to stop. Never share your OTP!', right: '<happy>Correct! Your money is safe.' },
   pay: { voice: 'ashwin_en_sports', wrong: '<angry>I said do not pay online! Now sit in the dark.', cant: '<angry>Still thinking? Too late! Now sit in the dark.', right: '<happy>Well done! Your lights stay on.' },
   milk: { voice: 'roopa_hi_conversational', wrong: '<angry>सिर्फ़ एक लीटर? मैंने डेढ़ लीटर बोला था! कान कहाँ हैं तुम्हारे?', cant: '<angry>दूध कहाँ है? इतना भी समझ नहीं आया?', right: '<happy>पूरा डेढ़ लीटर! शाबाश, मेरे बच्चे!' },
   mood: { voice: 'shubh_hi_stories_mixed', wrong: '<angry>Hello? I am angry! Very, very angry!', cant: "<angry>You can't even tell? I am furious!", right: '<happy>Yes! You know me so well.' },
@@ -11,7 +11,7 @@ const LINES = {
 // The narrator, simran_en_narration
 const NARRATOR = { wrong: "It's not your fault.", right: 'Lucky guess!',
   'blood-why': 'The message said O negative. The voice skipped the minus sign.', 'blood-fix': 'So we write it as a word. Negative. Now listen.',
-  'bank-why': 'There was a minus sign before the money. The voice skipped it.', 'bank-fix': 'So we write it as a word. Minus. Now listen.',
+  'otp-why': "The message said don't, but the apostrophe was missing. So the voice said do.", 'otp-fix': 'So we put the apostrophe back. Now listen.',
   'pay-why': "Do not was typed in fancy letters. The voice can't read them.", 'pay-fix': 'So we write it in plain letters. Now listen.',
   'milk-why': 'Mom wrote one and a half. The voice skipped the half.', 'milk-fix': 'So we write it as a word. Now listen.',
   'mood-why': 'There was an angry emoji. The voice skipped it.', 'mood-fix': 'So we let the voice act angry. Now listen.',

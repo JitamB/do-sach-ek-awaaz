@@ -7,7 +7,7 @@ const src = process.argv[2];
 // a and b sound the same; `fixed` is exactly what the fix writes for a. Wavs marked with a file were heard and approved in the quiz.
 const R = {
   blood: { lang: 'en', a: ['Patient needs O- blood.', 'blood-a'], b: ['Patient needs O blood.', 'blood-b'], fixed: 'blood-fixed' },
-  bank: { lang: 'en', a: ['Your account balance is -₹1,200.', '0_0_0'], b: ['Your account balance is ₹1,200.', '0_1_0'], fixed: '5_0_0' },
+  otp: { lang: 'en', a: ['Dont share your OTP.', 'otp-a'], b: ['Do share your OTP.', 'otp-b'], fixed: 'otp-fixed' },
   tablet: { lang: 'en', a: ['Take 1½ tablet at night.', '4_0_0'], b: ['Take 1 tablet at night.', '4_1_1'] },
   pay: { lang: 'en', a: ['𝓓𝓸 𝓷𝓸𝓽 pay online.', 'pay-a'], b: ['Pay online.', 'pay-b'], fixed: 'pay-fixed' },
   // Acted with <angry> and [LAUGH]

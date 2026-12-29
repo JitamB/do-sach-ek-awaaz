@@ -5,6 +5,7 @@ import clips from '../web/rounds.js';
 import lines from '../web/lines.js';
 import people from '../web/people.js';
 import wall from '../web/wall.js';
+import bugs from '../web/bugs-data.js';
 import { TESTS } from '../web/results.js';
 // The words on screen must be the words that were recorded.
 test('every game message matches its recording', () => {
@@ -22,11 +23,21 @@ test('every round has a person with three recorded reactions, and a narrator', (
   for (const k of ['wrong', 'right', ...ids.flatMap(id => [`${id}-why`, `${id}-fix`]), ...['typed', 'good', 'fix', 'mood', 'unsure', 'missed'].map(k => `try-${k}`)]) assert.ok(fs.existsSync(new URL(`../web/${lines.narrator[k].clip}`, import.meta.url)));
   for (const id of ids) { assert.match(people[id](), /class="head"/); for (const k of ['wrong', 'cant', 'right']) { assert.ok(lines[id][k].text); assert.ok(lines[id][k].loud.length > 20); assert.ok(fs.existsSync(new URL(`../web/${lines[id][k].clip}`, import.meta.url))); } }
 });
+test('every round says what the voice said, and it is not what was typed', () => {
+  const rounds = fs.readFileSync(new URL('../web/game.js', import.meta.url), 'utf8').match(/text: \[.*?\], heard: '[^']+'/g);
+  assert.equal(rounds.length, 5);
+  for (const r of rounds) { const [, lost, heard] = r.match(/text: \['[^']*', '([^']+)'.*heard: '([^']+)'/); assert.ok(!heard.split(/[ .]/).includes(lost), r); }
+});
 test('the last page shows the measured numbers', () => {
   const load = f => JSON.parse(fs.readFileSync(new URL(`../eval/${f}`, import.meta.url)));
-  for (const [i, set] of [[0, 'heldout-1'], [1, 'heldout-2']]) assert.equal(load(`${set}/cases.json`).filter(x => x.kind === 'risky').length, TESTS[i][4]);
+  for (const [i, set] of [[0, 'heldout-1'], [1, 'heldout-2'], [3, 'heldout-3']]) assert.equal(load(`${set}/cases.json`).filter(x => x.kind === 'risky').length, TESTS[i][4]);
   const report = fs.readFileSync(new URL('../docs/REPORT.md', import.meta.url), 'utf8');
-  for (const row of ['| No fix | 14 / 18 |', '| **Code + Prism** | **44 / 45** |', '| No fix | 7 / 6 |', '| Code + Prism | 38 / 40 |', '| Tricky messages (40) | 7 | 10 | 32 |']) assert.ok(report.includes(row), row);
-  assert.deepEqual(TESTS.map(t => t.slice(2)), [[18, 45, 48], [6, 40, 48], [7, 32, 40]]);
+  for (const row of ['| No fix | 14 / 18 |', '| **Code + Prism** | **44 / 45** |', '| No fix | 7 / 6 |', '| Code + Prism | 38 / 40 |', '| Tricky messages (40) | 7 | 10 | 32 |', '| Fresh exam (32 risky, 28 ordinary) | 5 / 6 | **28 / 29** |']) assert.ok(report.includes(row), row);
+  assert.deepEqual(TESTS.map(t => t.slice(2)), [[18, 45, 48], [6, 40, 48], [7, 32, 40], [6, 29, 32]]);
   for (const w of wall) assert.ok(fs.existsSync(new URL(`../web/${w.clip}`, import.meta.url)));
+});
+test('every bug card has its clips, a request ID, and a fix the code really makes', async () => {
+  const { repair, rules } = await import('../src/repair.js');
+  for (const b of bugs) { for (const c of [b.clip, b.fixedClip]) assert.ok(fs.existsSync(new URL(`../web/${c}`, import.meta.url)), c);
+    assert.match(b.request, /^\d{8}_[0-9a-f-]{36}$/); assert.ok(b.wrong[0] > 0); assert.equal((await repair(b.show.replace(/[{}]/g, ''), rules)).text, b.fixed); }
 });

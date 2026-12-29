@@ -6,3 +6,6 @@
 .own .new { width: auto; } .many .pair { margin: 0 .06em; } .new.small { font-size: .55em; }
 .after { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; } .after[hidden] { display: none; } .hear { min-height: 58px; padding: 16px 22px 9px; border-radius: 99px; font-weight: 700; font-size: 20px; box-shadow: inset 0 0 0 3px currentColor; } .hear::before { content: ""; display: inline-block; margin-right: 9px; border-left: 12px solid; border-block: 8px solid transparent; }
 .next { display: flex; flex-direction: column; align-items: center; gap: 8px; } .todo .own-link { margin-top: 28px; }
+/* Keep the hat off the last line on shorter phones */
+@media (max-width: 700px) and (max-height: 830px) { .try ~ .peek { transform: translate(-50%, 74%); } }
+@media (max-width: 700px) and (max-height: 740px) { .try ~ .peek { display: none; } }
