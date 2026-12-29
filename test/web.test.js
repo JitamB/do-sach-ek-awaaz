@@ -34,7 +34,7 @@ test('the last page shows the measured numbers', () => {
   for (const row of ['| No fix | 14 / 18 |', '| **Code + Prism** | **44 / 45** |', '| No fix | 7 / 6 |', '| Code + Prism | 38 / 40 |', '| Tricky messages (40) | 7 | 10 | 32 |', '| Fresh exam (32 risky, 28 ordinary) | 5 / 6 | **28 / 29** |', '| Trick exam (24 risky, 20 ordinary) | 5 / 5 | **18 / 19** |']) assert.ok(report.includes(row), row);
   assert.deepEqual(TESTS.map(t => t.slice(2)), [[18, 45, 48], [6, 40, 48], [7, 32, 40], [6, 29, 32], [5, 19, 24]]);
   const study = fs.readFileSync(new URL('../docs/CAPITALS.md', import.meta.url), 'utf8');
-  for (const row of ['| small letters | 48 of 48 |', '| **ALL CAPITALS** | **10 of 48** |', '| Our code, which puts ordinary words back in normal letters | **48 of 48** |', '| Bulbul v4 Flash, ALL CAPITALS | 45 of 48 |']) assert.ok(study.includes(row), row);
+  for (const row of ['| small letters | 48 of 48 |', '| **ALL CAPITALS** | **10 of 48** |', '| My code, which puts ordinary words back in normal letters | **48 of 48** |', '| Bulbul v4 Flash, ALL CAPITALS | 45 of 48 |']) assert.ok(study.includes(row), row);
   assert.deepEqual(CAPS.map(c => c[1]), [48, 10, 48]);
 });
 test('the last page works however much you skipped, and all its clips exist', () => {

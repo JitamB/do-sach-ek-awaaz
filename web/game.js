@@ -14,7 +14,7 @@ const bag = sign => art(60, `<path d="M8 12h44v46q0 12-12 12H20q-12 0-12-12z"/><
 
 // `with` is the written message. `without` is the one that sounds the same. `at` is where the true answer sits: first or second.
 // `other` is a second symbol that swaps in, for a round where neither message is without one.
-// `heard` is what the recording says. `extra` holds more wrong answers. `calm` means the sender thanks you for saying "Can't tell". `why` is what the voice did, `fix` is what we changed.
+// `heard` is what the recording says. `extra` holds more wrong answers. `calm` means the sender thanks you for saying "Can't tell". `why` is what the voice did, `fix` is what I changed.
 const ROUNDS = [
   { id: 'otp', from: 'From your bank.', ask: 'What do you do?', at: 0, calm: true, why: 'the voice turned “Dont” into “Do”.', fix: 'The fix: put the apostrophe back.', text: ['', 'Dont', ' share your OTP.'], heard: 'Do share your OTP.', fixed: ['', 'Don\'t', ' share your OTP.'],
     with: ['Never share it', otp('••••')], without: ['Share it', otp('4721')] },

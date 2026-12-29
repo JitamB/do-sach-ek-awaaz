@@ -11,7 +11,7 @@ test('one person stops at their own limit without using up the rest', async () =
   assert.equal(await limit('a'), undefined); assert.equal(await limit('a'), undefined); for (let i = 0; i < 9; i++) assert.match(await limit('a'), /your 2 tries/);
   assert.equal(await limit('b'), undefined); assert.equal(await limit('c'), undefined); assert.match(await limit('d'), /used up/);
 });
-test('the counts survive a restart of our code', async () => {
+test('the counts survive a restart of the code', async () => {
   setup({ ...DB, TRIES_PER_PERSON: '1' }, store()); assert.equal(await (await fresh()).limit('a'), undefined); assert.match(await (await fresh()).limit('a'), /your 1 tries/);
 });
 test('a prefix in front of the database names is fine, and the read-only key is never used', async () => {
@@ -25,7 +25,7 @@ test('if the counter is missing or broken online, nobody gets through', async ()
   setup(DB, async () => new Response('no', { status: 500 })); await assert.rejects((await fresh()).limit('a'), /500/);
 });
 test('on your own computer it counts in memory', async () => { setup({ TRIES_PER_PERSON: '1' }, real); const { limit } = await fresh(); assert.equal(await limit('a'), undefined); assert.match(await limit('a'), /tries/); });
-test('another website cannot spend our tries', async () => {
+test('another website cannot spend the tries', async () => {
   setup({ ...DB }, async () => { throw new Error('should not be reached'); }); const { default: api } = await import('../api/try.js');
   const r = await api.fetch(new Request('https://x/api/try', { method: 'POST', body: '{"text":"hi"}', headers: { 'sec-fetch-site': 'cross-site' } })); assert.equal(r.status, 403);
 });

@@ -1,7 +1,7 @@
 // Which of the known bugs does a voice still have? One command, under a minute, about ₹3:
 //   npm run check-voice -- --model bulbul:v4-flash
 // Options: --speaker name, --takes 3, --cases file.json. Clips, request IDs and a report go to check-results/.
-// Each message is spoken as typed and in a safe spelling. If the safe spelling fails too, we can't blame the typing, so the verdict is "can't tell".
+// Each message is spoken as typed and in a safe spelling. If the safe spelling fails too, I can't blame the typing, so the verdict is "can't tell".
 import fs from 'node:fs';
 import { speakWithId, hear } from '../src/sarvam.js';
 export const right = (c, heard) => new RegExp(c.right, 'i').test(heard.replace(/[’`]/g, "'"));

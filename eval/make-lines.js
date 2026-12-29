@@ -10,13 +10,13 @@ const LINES = {
 };
 // The narrator, simran_en_narration
 const NARRATOR = { wrong: "It's not your fault.", right: 'Lucky guess!',
-  'blood-why': 'The message said O negative. The voice skipped the minus sign.', 'blood-fix': 'So we write it as a word. Negative. Now listen.',
-  'otp-why': "The message said don't, but the apostrophe was missing. So the voice said do.", 'otp-fix': 'So we put the apostrophe back. Now listen.',
-  'pay-why': "Do not was typed in fancy letters. The voice can't read them.", 'pay-fix': 'So we write it in plain letters. Now listen.',
-  'milk-why': 'Mom wrote one and a half. The voice skipped the half.', 'milk-fix': 'So we write it as a word. Now listen.',
-  'mood-why': 'There was an angry emoji. The voice skipped it.', 'mood-fix': 'So we let the voice act angry. Now listen.',
-  'try-typed': 'First, exactly as you typed it.', 'try-good': 'Good! Nothing was lost.', 'try-fix': 'That went wrong. So we fix it like this. Now listen.', 'try-mood': 'The feeling was lost. So we let the voice act it. Now listen.',
-  'try-unsure': 'I am not sure what this means. So I would ask you first.', 'try-missed': 'Hmm. This one got past our fix. We need to teach it.' };
+  'blood-why': 'The message said O negative. The voice skipped the minus sign.', 'blood-fix': 'So I write it as a word. Negative. Now listen.',
+  'otp-why': "The message said don't, but the apostrophe was missing. So the voice said do.", 'otp-fix': 'So I put the apostrophe back. Now listen.',
+  'pay-why': "Do not was typed in fancy letters. The voice can't read them.", 'pay-fix': 'So I write it in plain letters. Now listen.',
+  'milk-why': 'Mom wrote one and a half. The voice skipped the half.', 'milk-fix': 'So I write it as a word. Now listen.',
+  'mood-why': 'There was an angry emoji. The voice skipped it.', 'mood-fix': 'So I let the voice act angry. Now listen.',
+  'try-typed': 'First, exactly as you typed it.', 'try-good': 'Good! Nothing was lost.', 'try-fix': 'That went wrong. So I fix it like this. Now listen.', 'try-mood': 'The feeling was lost. So I let the voice act it. Now listen.',
+  'try-unsure': 'I am not sure what this means. So I would ask you first.', 'try-missed': 'Hmm. This one got past my fix. I need to teach it.' };
 const ENGLISH = { wrong: 'Only one litre? I said one and a half! Where are your ears?', cant: 'Where is the milk? You didn’t get even this much?', right: 'The full one and a half litres! Well done, my child!' };
 // 20 loudness values a second, for the mouth
 function loud(wav) { const s = new Int16Array(wav.buffer.slice(wav.byteOffset + 44, wav.byteOffset + 44 + ((wav.length - 44) & ~1))), k = Math.round(wav.readUInt32LE(24) / 20), v = [];
