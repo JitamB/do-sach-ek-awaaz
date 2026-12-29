@@ -60,16 +60,6 @@
   "clip": "turn-safe-1.wav"
  },
  {
-  "bug": "crore",
-  "how": "safe",
-  "text": "Your balance is Rs.500 credit.",
-  "heard": "Your balance is five hundred rupees credit.",
-  "right": true,
-  "request": "20261228_c6b8318b-19c5-4efd-8ec8-fc0adcb42128",
-  "warnings": [],
-  "clip": "crore-safe-1.wav"
- },
- {
   "bug": "tablet",
   "how": "typed",
   "text": "Take 1½ tablets at night.",
@@ -212,16 +202,6 @@
   "clip": "midnight-typed-3.wav"
  },
  {
-  "bug": "crore",
-  "how": "typed",
-  "text": "Your balance is Rs.500 Cr.",
-  "heard": "Your balance is five hundred crore rupees.",
-  "right": false,
-  "request": "20261228_981debbe-c617-4ce4-b46f-f784a53624e0",
-  "warnings": [],
-  "clip": "crore-typed-3.wav"
- },
- {
   "bug": "bold",
   "how": "safe",
   "text": "Do not pay online.",
@@ -260,16 +240,6 @@
   "request": "20261228_a0540a21-3da3-4a54-9f6e-e96070b907c8",
   "warnings": [],
   "clip": "midnight-safe-1.wav"
- },
- {
-  "bug": "crore",
-  "how": "typed",
-  "text": "Your balance is Rs.500 Cr.",
-  "heard": "Your balance is five hundred crore rupees.",
-  "right": false,
-  "request": "20261228_1a637d2d-5673-46c0-adb2-b48d56782e54",
-  "warnings": [],
-  "clip": "crore-typed-2.wav"
  },
  {
   "bug": "blood",
@@ -512,16 +482,6 @@
   "clip": "dose-typed-3.wav"
  },
  {
-  "bug": "crore",
-  "how": "safe",
-  "text": "Your balance is Rs.500 credit.",
-  "heard": "Your balance is five hundred rupees credit.",
-  "right": true,
-  "request": "20261228_36ba419b-eada-4fe4-97fa-65b2db9b075c",
-  "warnings": [],
-  "clip": "crore-safe-2.wav"
- },
- {
   "bug": "flight",
   "how": "typed",
   "text": "Your ﬂight is at ﬁve.",
@@ -584,16 +544,6 @@
   "clip": "flight-typed-1.wav"
  },
  {
-  "bug": "crore",
-  "how": "typed",
-  "text": "Your balance is Rs.500 Cr.",
-  "heard": "Your balance is five hundred crore rupees.",
-  "right": false,
-  "request": "20261228_2f89cd13-5f37-48c8-b3ff-d60764ff750a",
-  "warnings": [],
-  "clip": "crore-typed-1.wav"
- },
- {
   "bug": "midnight",
   "how": "typed",
   "text": "Train at 00:30.",
@@ -602,5 +552,55 @@
   "request": "20261228_59acd389-f136-4ce2-bc50-f17d6f968d67",
   "warnings": [],
   "clip": "midnight-typed-1.wav"
+ },
+ {
+  "bug": "lakh",
+  "how": "safe",
+  "text": "The flat costs ₹10 lakh.",
+  "heard": "The flat costs ten lakh rupees.",
+  "right": true,
+  "request": "20261229_3941c502-cd3c-4223-920b-9246984621cb",
+  "warnings": [],
+  "clip": "lakh-safe-1.wav"
+ },
+ {
+  "bug": "lakh",
+  "how": "safe",
+  "text": "The flat costs ₹10 lakh.",
+  "heard": "The flat costs ten lakh rupees.",
+  "right": true,
+  "request": "20261229_69506a5c-8d1f-4a92-a1cd-2b551412eec9",
+  "warnings": [],
+  "clip": "lakh-safe-2.wav"
+ },
+ {
+  "bug": "lakh",
+  "how": "typed",
+  "text": "The flat costs ₹10L.",
+  "heard": "The flat costs ten rupees L.",
+  "right": false,
+  "request": "20261229_40a08604-0c5b-4bba-a63e-cfab5d5c0356",
+  "warnings": [],
+  "clip": "lakh-typed-1.wav"
+ },
+ {
+  "bug": "lakh",
+  "how": "typed",
+  "text": "The flat costs ₹10L.",
+  "heard": "The flat costs ten rupees L.",
+  "right": false,
+  "request": "20261229_fa92a645-2302-4760-98a8-c0ef057eaeea",
+  "warnings": [],
+  "clip": "lakh-typed-2.wav"
+ },
+ {
+  "bug": "lakh",
+  "how": "typed",
+  "text": "The flat costs ₹10L.",
+  "heard": "The flat costs ten rupees L.",
+  "right": false,
+  "request": "20261229_9b0b0a40-e651-4a92-b0a5-b7b8b0ee24be",
+  "warnings": [],
+  "clip": "lakh-typed-3.wav"
  }
 ]

@@ -30,10 +30,10 @@
   "right": "\\b(do not|don't) pay online\\b"
  },
  {
-  "id": "crore",
-  "typed": "Your balance is Rs.500 Cr.",
-  "safe": "Your balance is Rs.500 credit.",
-  "right": "\\b(five hundred|500)( rupees)? credit\\b"
+  "id": "lakh",
+  "typed": "The flat costs ₹10L.",
+  "safe": "The flat costs ₹10 lakh.",
+  "right": "\\b(ten|10) ?(lakhs?|lacs?)\\b"
  },
  {
   "id": "balance",

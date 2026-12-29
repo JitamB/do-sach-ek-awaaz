@@ -117,11 +117,11 @@ export default [
   "request": "20261228_620be49b-8287-4cc9-8508-3c83d42a8abf"
  },
  {
-  "id": "crore",
-  "show": "Your balance is Rs.500 {Cr.}",
-  "heard": "Your balance is five hundred crore rupees",
-  "harm": "Banks write Cr. for credit. Here 500 rupees becomes 5 billion.",
-  "fixed": "Your balance is Rs.500 credit.",
+  "id": "lakh",
+  "show": "The flat costs ₹10{L}.",
+  "heard": "The flat costs ten rupees L",
+  "harm": "Ten lakh rupees sounds like ten.",
+  "fixed": "The flat costs ₹10 lakh.",
   "wrong": [
    6,
    6
@@ -131,13 +131,13 @@ export default [
    4
   ],
   "fixedRight": [
-   3,
-   3
+   2,
+   2
   ],
   "warned": 0,
-  "clip": "clips/bug-crore.mp3",
-  "fixedClip": "clips/bug-crore-fixed.mp3",
-  "request": "20261228_1eaeaa83-631c-46fc-8216-d7c30a68d16c"
+  "clip": "clips/bug-lakh.mp3",
+  "fixedClip": "clips/bug-lakh-fixed.mp3",
+  "request": "20261229_40a08604-0c5b-4bba-a63e-cfab5d5c0356"
  },
  {
   "id": "balance",
