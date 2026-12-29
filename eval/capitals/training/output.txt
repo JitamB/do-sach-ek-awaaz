@@ -1,0 +1,36 @@
+{'TAUGHT': 20, 'UNSEEN': 20, 'FINE': 60, 'TEACH': 300, 'SHORT': 12, 'rows': 960, 'shares': 3}
+TAUGHT ['michael', 'series', 'seconds', 'losing', 'movie', 'yeah', 'whether', 'unit', 'currently', 'described', 'theory', 'economy', 'however', 'safety', 'target', 'size', 'awesome', 'feature', 'issues', 'leaving']
+UNSEEN ['design', 'highest', 'age', 'easily', 'color', 'lose', 'google', 'region', 'areas', 'africa', 'act', 'rather', 'october', 'website', 'status', 'award', 'july', 'media', 'asked', 'title']
+shares a piece ['easily', 'july', 'asked']
+
+Percent right: target word | whole sentence
+TAUGHT CAPS  new     NONE  26.7 |  24.2    SMALL  32.2 |  29.7    FEW  88.9 |  87.8    WIDE  85.8 |  84.4   
+TAUGHT CAPS  taught  NONE  15.0 |  15.0    SMALL  24.7 |  23.6    FEW  91.7 |  88.1    WIDE  93.3 |  91.1   
+TAUGHT small new     NONE  95.0 |  95.0    SMALL  95.0 |  93.3    FEW  95.0 |  95.0    WIDE  92.5 |  91.7   
+TAUGHT small taught  NONE  97.5 |  95.0    SMALL  96.7 |  93.3    FEW  94.2 |  92.5    WIDE  94.2 |  90.8   
+UNSEEN CAPS  new     NONE  31.7 |  31.7    SMALL  32.8 |  31.4    FEW  43.6 |  42.8    WIDE  51.1 |  50.0   
+UNSEEN CAPS  taught  NONE  13.3 |  12.5    SMALL  17.5 |  16.7    FEW  36.4 |  35.6    WIDE  47.2 |  45.3   
+UNSEEN small new     NONE 100.0 | 100.0    SMALL  99.2 |  98.3    FEW 100.0 | 100.0    WIDE 100.0 |  98.3   
+UNSEEN small taught  NONE 100.0 |  97.5    SMALL  99.2 |  97.5    FEW  98.3 |  97.5    WIDE  97.5 |  95.0   
+FINE   CAPS  new     NONE  98.3 |  98.3    SMALL  95.0 |  94.4    FEW  94.7 |  94.4    WIDE  97.8 |  97.2   
+FINE   CAPS  taught  NONE  99.2 |  95.0    SMALL  97.5 |  95.0    FEW  96.4 |  92.8    WIDE  96.7 |  92.2   
+FINE   small new     NONE 100.0 | 100.0    SMALL  97.5 |  97.2    FEW  97.5 |  96.9    WIDE  98.6 |  97.5   
+FINE   small taught  NONE 100.0 |  99.2    SMALL  99.4 |  96.9    FEW  97.5 |  95.3    WIDE  98.3 |  94.4   
+SHORT  CAPS  new     NONE  91.7 |  91.7    SMALL  94.4 |  88.9    FEW  91.7 |  91.7    WIDE  91.7 |  90.3   
+1. MAIN unseen, FEW - SMALL: +10.8 points, 20 words, p=0.00605
+2. unseen, WIDE - SMALL: +18.3 points, 20 words, p=0.0064
+3. taught, FEW - SMALL: +56.7 points, 20 words, p=0.0001
+4. harm SMALL TAUGHT small +0.0 points, 20 words, p=1
+4. harm SMALL UNSEEN small -0.8 points, 20 words, p=1
+4. harm SMALL FINE small -2.5 points, 60 words, p=0.123
+4. harm SMALL FINE CAPS -3.3 points, 60 words, p=0.079
+4. harm FEW TAUGHT small +0.0 points, 20 words, p=1
+4. harm FEW UNSEEN small +0.0 points, 20 words, p=1
+4. harm FEW FINE small -2.5 points, 60 words, p=0.122
+4. harm FEW FINE CAPS -3.6 points, 60 words, p=0.0377
+4. harm WIDE TAUGHT small -2.5 points, 20 words, p=0.503
+4. harm WIDE UNSEEN small +0.0 points, 20 words, p=1
+4. harm WIDE FINE small -1.4 points, 60 words, p=0.125
+4. harm WIDE FINE CAPS -0.6 points, 60 words, p=0.927
+5. FEW shares a piece: +3.7 points, 3 words, p=1 | shares none: +12.1 points, 17 words, p=0.00425
+5. WIDE shares a piece: -1.9 points, 3 words, p=1 | shares none: +21.9 points, 17 words, p=0.002

@@ -1,0 +1,82 @@
+[
+{
+"bad": "photo",
+"good": "blood"
+},
+{
+"bad": "between",
+"good": "message"
+},
+{
+"bad": "table",
+"good": "order"
+},
+{
+"bad": "tiger",
+"good": "purse"
+},
+{
+"bad": "snack",
+"good": "sunny"
+},
+{
+"bad": "heavy",
+"good": "radio"
+},
+{
+"bad": "clean",
+"good": "empty"
+},
+{
+"bad": "email",
+"good": "never"
+},
+{
+"bad": "door",
+"good": "park"
+},
+{
+"bad": "juice",
+"good": "apple"
+},
+{
+"bad": "heart",
+"good": "third"
+},
+{
+"bad": "screen",
+"good": "simple"
+},
+{
+"bad": "exam",
+"good": "pull"
+},
+{
+"bad": "hockey",
+"good": "jacket"
+},
+{
+"bad": "spoon",
+"good": "syrup"
+},
+{
+"bad": "folder",
+"good": "signal"
+},
+{
+"bad": "service",
+"good": "project"
+},
+{
+"bad": "above",
+"good": "store"
+},
+{
+"bad": "bus",
+"good": "dog"
+},
+{
+"bad": "dress",
+"good": "brain"
+}
+]
