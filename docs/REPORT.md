@@ -7,14 +7,14 @@ Report for the Beta Testers track, 27 to 29 December 2026.
 - **"Dont share your OTP." is spoken as "Do share your OTP"** by Sarvam's latest TTS model, in 7 of 8 recordings with one speaker. Bulbul v4 Flash got it right 5 times out of 5. In a larger test on six other messages, it failed only when "Dont" was the very first word.
 - Sarvam's latest TTS model often skips or misreads small symbols, and gives no warning. "Your account balance is -₹1,200" is spoken as "Your account balance is one thousand two hundred rupees".
 - So two messages with opposite meanings can come out as the same words. A person listening cannot know that anything is missing.
-- Bulbul v4 Flash, the released voice, drops symbols too. We recorded 25 of the 40 sentences in our list on it, once each, and all 25 went wrong in the same way.
-- Writing the lost part as words before the voice reads it solves most of this. We tested it on three sets of messages the fix had never seen. Correct risky messages went from 18 to 45 of 48, from 6 to 40 of 48, and from 7 to 32 of 40. Two later exams went from 6 to 29 of 32, and from 5 to 19 of 24 in one written to break our newest rules.
-- Capital letters break the new voice: the same 24 notices went from 48 of 48 right in small letters to 10 of 48 in capitals. Our fix brings back all 48. Training a small open model on 20 such words also improved 20 others it was not trained on. See [the capital letters study](CAPITALS.md).
-- The new voice can act. Our fix can turn a dropped emoji into the right emotion. On 24 new messages, Sarvam Prism picked the sender's mood 21 times. A plain emoji list managed 12.
+- Bulbul v4 Flash, the released voice, drops symbols too. I recorded 25 of the 40 sentences in my list on it, once each, and all 25 went wrong in the same way.
+- Writing the lost part as words before the voice reads it solves most of this. I tested it on three sets of messages the fix had never seen. Correct risky messages went from 18 to 45 of 48, from 6 to 40 of 48, and from 7 to 32 of 40. Two later exams went from 6 to 29 of 32, and from 5 to 19 of 24 in one written to break my newest rules.
+- Capital letters break the new voice: the same 24 notices went from 48 of 48 right in small letters to 10 of 48 in capitals. My fix brings back all 48. Training a small open model on 20 such words also improved 20 others it was not trained on. See [the capital letters study](CAPITALS.md).
+- The new voice can act. My fix can turn a dropped emoji into the right emotion. On 24 new messages, Sarvam Prism picked the sender's mood 21 times. A plain emoji list managed 12.
 
 ## 1. What breaks
 
-Every row was recorded three times or more with Sarvam's latest TTS model and written down word for word by Saaras v4. The symbol was lost or misread every time. For 28 of the 40 sentences we also recorded a version with the symbol written in words, and in all but one the meaning clearly came through. (For "micrograms", Saaras wrote "Micramed".) Long sentences are shortened in these tables.
+Every row was recorded three times or more with Sarvam's latest TTS model and written down word for word by Saaras v4. The symbol was lost or misread every time. For 28 of the 40 sentences I also recorded a version with the symbol written in words, and in all but one the meaning clearly came through. (For "micrograms", Saaras wrote "Micramed".) Long sentences are shortened in these tables.
 
 **The meaning changes, and the listener hears nothing odd**
 
@@ -52,13 +52,13 @@ Every row was recorded three times or more with Sarvam's latest TTS model and wr
 
 **What works well:** -20°C, an eye power of -2.5, ≥, ≤, ≠, ±, lakh amounts and drug names.
 
-**The minus sign depends on where it sits.** The voice says "minus" in -20°C and in ₹-1,200, but not in -₹1,200. Our guess, which we cannot check from outside, is that a minus directly before a digit is handled and a minus before ₹ is not. (₹-1,200 has its own problem: the word "rupees" disappears.)
+**The minus sign depends on where it sits.** The voice says "minus" in -20°C and in ₹-1,200, but not in -₹1,200. My guess, which I cannot check from outside, is that a minus directly before a digit is handled and a minus before ₹ is not. (₹-1,200 has its own problem: the word "rupees" disappears.)
 
 Every sentence and every transcript is in [`data/findings.json`](../data/findings.json). Other hackathon entrants have also reported skipped fractions and emoji, and Kathputli and vaani-bench also report the lost minus signs.
 
 ### More ways to lose the meaning
 
-We then looked beyond dashes and fractions, at about 350 other messages. These are the finds that held up, each recorded at least three times. They come from everyday typing: styled text, emoji, capital letters and short forms. Section 5 shows how our fix does on them.
+I then looked beyond dashes and fractions, at about 350 other messages. These are the finds that held up, each recorded at least three times. They come from everyday typing: styled text, emoji, capital letters and short forms. Section 5 shows how my fix does on them.
 
 | Written | Spoken | What is lost |
 |---|---|---|
@@ -73,9 +73,9 @@ We then looked beyond dashes and fractions, at about 350 other messages. These a
 | The pipe is 5" wide. | The pipe is five wide | inches (5', in feet, sounds the same) |
 | The flat costs ₹10L. | The flat costs ten rupees L | lakh |
 
-**Styled letters.** Some people paste 𝗯𝗼𝗹𝗱 letters from a text generator to make a word stand out. The voice skips the whole word, so the word that mattered most is the one that disappears. We tried nine letter styles, once each. Eight lost the words "Do not" and the ninth was garbled.
+**Styled letters.** Some people paste 𝗯𝗼𝗹𝗱 letters from a text generator to make a word stand out. The voice skips the whole word, so the word that mattered most is the one that disappears. I tried nine letter styles, once each. Eight lost the words "Do not" and the ninth was garbled.
 
-**Capital letters: the new voice does worse than Bulbul v4 Flash.** In a first test we recorded ten notices, such as "PAYMENT FAILED" and "YOUR ACCOUNT IS BLOCKED", three times on each voice, with the same speaker.
+**Capital letters: the new voice does worse than Bulbul v4 Flash.** In a first test I recorded ten notices, such as "PAYMENT FAILED" and "YOUR ACCOUNT IS BLOCKED", three times on each voice, with the same speaker.
 
 | Voice | Transcripts with every word right |
 |---|---|
@@ -84,13 +84,13 @@ We then looked beyond dashes and fractions, at about 350 other messages. These a
 
 The new voice often spells part of a word or says a different one: "PAYMENT FAILED" came out as "Payment was", "Payment U F allies" and "Payment for". Two of these notices written in ordinary letters came through correctly every time.
 
-We then studied this properly, and trained a small open model to see if a voice can learn it: **[the capital letters study](CAPITALS.md)**.
+I then studied this properly, and trained a small open model to see if a voice can learn it: **[the capital letters study](CAPITALS.md)**.
 
 The other finds above went wrong on Bulbul v4 Flash too, once each. All transcripts are in [`data/findings-2.json`](../data/findings-2.json). That file also has extra recordings of some notices, so its totals are higher than the 30 counted here.
 
 ### A wide hunt on 28 December
 
-We tried 292 more messages of the kinds people really paste: bank messages, prescriptions, text copied from a PDF, codes, dates and long notices. Suspects were repeated in new sentences, with a safe spelling as a control. These held up:
+I tried 292 more messages of the kinds people really paste: bank messages, prescriptions, text copied from a PDF, codes, dates and long notices. Suspects were repeated in new sentences, with a safe spelling as a control. These held up:
 
 | Written | Spoken | Bulbul v4 Flash |
 |---|---|---|
@@ -104,13 +104,13 @@ We tried 292 more messages of the kinds people really paste: bank messages, pres
 
 **What came through well:** "<90" and ">120", repeated digits in codes, lakh and crore commas, "can't" and "won't", quarter hours in Hindi and Bengali, and long notices of about 400 letters.
 
-**A Bengali word that changes.** In "আপনার ticket বাতিল হয়েছে" (your ticket is cancelled), Saaras heard বাতিল as "battle" in 3 of 3 recordings. It was fine with TICKET in capitals (3 of 3) and with the whole sentence in Bengali letters (1 of 1). A Bengali speaker on our team then heard all seven clips, shuffled and without labels, and picked out exactly the same three. They knew what we were looking for. An earlier Bengali listener had also marked the word as odd. This is one sentence and one voice, so we can't say how often it happens. The recordings are listed in [`indian-languages.jsonl`](../eval/capitals/indian-languages.jsonl).
+**A Bengali word that changes.** In "আপনার ticket বাতিল হয়েছে" (your ticket is cancelled), Saaras heard বাতিল as "battle" in 3 of 3 recordings. It was fine with TICKET in capitals (3 of 3) and with the whole sentence in Bengali letters (1 of 1). I'm Bengali, so I listened to all seven clips, shuffled and without labels, and picked out exactly the same three. I knew what to listen for. An earlier Bengali listener had also marked the word as odd. This is one sentence and one voice, so I can't say how often it happens. The recordings are listed in [`indian-languages.jsonl`](../eval/capitals/indian-languages.jsonl).
 
 Twelve of the clearest bugs can be played on the [bug page](https://do-sach.jitam.in/bugs.html), with the request ID of each clip.
 
 **"Dont" at the very start of a message**
 
-People often leave out the mark in "Don't". We recorded six new messages, such as "Dont use the lift.", on Sarvam's latest TTS model. We fixed the messages and the scoring before recording. After the first results we added the last three speakers to the bottom four rows.
+People often leave out the mark in "Don't". I recorded six new messages, such as "Dont use the lift.", on Sarvam's latest TTS model. I fixed the messages and the scoring before recording. After the first results I added the last three speakers to the bottom four rows.
 
 | Typed, for example | The "not" was lost |
 |---|---|
@@ -120,19 +120,19 @@ People often leave out the mark in "Don't". We recorded six new messages, such a
 | Please Dont use the lift. | 0 of 30 |
 | This is important. Dont use the lift. | 0 of 30 |
 
-Across these six messages and four speakers, it failed only when "Dont" was the first word. Some messages failed more than others: "Dont use", "Dont call" and "Dont sign" failed every time, and "Dont drink" never did. No recording came with a warning. We do not know the cause.
+Across these six messages and four speakers, it failed only when "Dont" was the first word. Some messages failed more than others: "Dont use", "Dont call" and "Dont sign" failed every time, and "Dont drink" never did. No recording came with a warning. I do not know the cause.
 
 **"Dont share your OTP."** was recorded separately, with one speaker: 7 of 8 said "Do share" (4 of 5 for the bug page, 3 of 3 in the voice check). Bulbul v4 Flash was right in all 5 (2 and 3).
 
-Saaras wrote these down. One of our team also played five clips that Saaras had marked wrong, three of this message and two of "Dont pay him", and heard "Do" in all five. They knew what the test was about. The 150 recordings in the table above are in [`eval/dont-first-word.json`](../eval/dont-first-word.json), with their request IDs.
+Saaras wrote these down. I also played five clips that Saaras had marked wrong, three of this message and two of "Dont pay him", and heard "Do" in all five. I knew what the test was about. The 150 recordings in the table above are in [`eval/dont-first-word.json`](../eval/dont-first-word.json), with their request IDs.
 
 ## 2. Did a person hear it too?
 
-One member of our team took a blind quiz: random order, no text shown. They heard the same words in all five risky pairs we played, and heard the difference in all three repaired pairs and in both control pairs that really were different. They were unsure about a control pair that was the same sentence recorded twice.
+I took a blind quiz: random order, no text shown. I heard the same words in all five risky pairs, and heard the difference in all three repaired pairs and in both control pairs that really were different. I was unsure about a control pair that was the same sentence recorded twice.
 
-They also caught something the software missed. "Take .5 ml" and "Take 5 ml" give the same words, but the first has a longer pause before the number. We measured it (420 to 580 ms against 60 to 380 ms, eight recordings each) and left that pair out of the game.
+I also caught something the software missed. "Take .5 ml" and "Take 5 ml" give the same words, but the first has a longer pause before the number. I measured it (420 to 580 ms against 60 to 380 ms, eight recordings each) and left that pair out of the game.
 
-That quiz only helped us choose messages for the game.
+That quiz only helped me choose messages for the game.
 
 **A second test, with two friends.** Each heard 12 messages with no text shown, and picked a meaning or "Can't tell". Ten messages came in two forms: as written, and with the lost part written in words. If one friend heard the broken form, the other heard the repaired form. Two plain messages were there as a check.
 
@@ -150,9 +150,9 @@ In the three wrong answers, the listener chose a meaning and did not notice a pr
 
 The one right answer was "Meet at 7.05 pm": "seven five p m" was still understood.
 
-This is a very small test: two people, and each form of each message was heard once. We wrote the repaired messages by hand, so it shows that writing things in words helps, not that our code can do it for these messages. The messages and the test are in [`listening-test/`](../listening-test/).
+This is a very small test: two people, and each form of each message was heard once. The repaired messages were written by hand, so it shows that writing things in words helps, not that my code can do it for these messages. The messages and the test are in [`listening-test/`](../listening-test/).
 
-**A third test, this time on repairs made by our code.** We took ten messages from the fresh exam (section 4) that software said the fix had repaired. Two friends heard them the same way: if one heard a message as typed, the other heard it after the fix. We locked the answer key before anyone listened.
+**A third test, this time on repairs made by my code.** I took ten messages from the fresh exam (section 4) that software said the fix had repaired. Two friends heard them the same way: if one heard a message as typed, the other heard it after the fix. I locked the answer key before anyone listened.
 
 | | Right | Wrong | Can't tell |
 |---|---|---|---|
@@ -165,7 +165,7 @@ This is a very small test: two people, and each form of each message was heard o
 
 This is still small: ten messages, chosen because the fix worked on them by software's count, and one listener for each version. It shows that people hear the repair too, not how often the fix works. The same test had five more messages, about capital letters. They are counted in [that study](CAPITALS.md). Every answer is in [`eval/heard-by-people.json`](../eval/heard-by-people.json).
 
-## 3. What we compared
+## 3. What I compared
 
 | Option | How it works |
 |---|---|
@@ -176,7 +176,7 @@ This is still small: ten messages, chosen because the fix worked on them by soft
 
 The fix, the rewrite prompt and the scoring rules were locked first. Then a different AI model (GPT) wrote 88 messages, half in Hindi: 48 with a risky symbol, 32 ordinary ones that need no change, and 8 that are unclear on purpose. Each version was spoken once and written down by Saaras.
 
-A script scored every transcript. Then Claude, the AI that wrote the fix, read the failures and corrected scoring slips. GPT checked those corrections, rejected two and added others, including one against our own method. Both scores are shown.
+A script scored every transcript. Then Claude, the AI that wrote the fix, read the failures and corrected scoring slips. GPT checked those corrections, rejected two and added others, including one against my own method. Both scores are shown.
 
 ## 4. Results
 
@@ -188,7 +188,7 @@ A script scored every transcript. Then Claude, the AI that wrote the fix, read t
 | 105B rewrite | 45 / 44 | 27 / 27 | 4 |
 | **Code + Prism** | **44 / 45** | **30 / 30** | **1** |
 
-**We chose code + Prism.** Our rule, set in advance, was to pick the option that fixes the most without breaking more ordinary messages. It ties with plain rules on risky messages and broke one ordinary message instead of three. That gap is too small to say Prism is better in general.
+**I chose code + Prism.** My rule, set in advance, was to pick the option that fixes the most without breaking more ordinary messages. It ties with plain rules on risky messages and broke one ordinary message instead of three. That gap is too small to say Prism is better in general.
 
 **Letting AI rewrite the whole message is riskier than it looks.** It turned "सास-बहू" into "सास माइनस बहू", read "!!!" as "तीन तीन तीन", and changed "₹18 per item" to "18 per item". Code + Prism is safer here, because it replaces only the part it is repairing. It can still pick the wrong meaning for that part.
 
@@ -196,7 +196,7 @@ A script scored every transcript. Then Claude, the AI that wrote the fix, read t
 
 **What code + Prism still got wrong**
 
-- "one O- unit": Prism leaned towards "negative" at 0.63, just under our limit of 0.65, so it reported "unsure" and left the symbol as it was.
+- "one O- unit": Prism leaned towards "negative" at 0.63, just under my limit of 0.65, so it reported "unsure" and left the symbol as it was.
 - "₹−65": it said "minus sixty five" but lost "rupees".
 - "≈": the code did not know this symbol.
 - "extension: 22-45": it became "22 to 45". This is the ordinary message it broke.
@@ -205,7 +205,7 @@ When Prism was needed, its answer took about 0.14 seconds (middle value of 43 me
 
 ## 5. Second test: everyday typing
 
-We taught the fix the finds from section 1, locked it, and set the rules again. Then GPT wrote 80 new messages: 48 risky and 32 ordinary, half in Hindi.
+I taught the fix the finds from section 1, locked it, and set the rules again. Then GPT wrote 80 new messages: 48 risky and 32 ordinary, half in Hindi.
 
 | Option | Risky messages read correctly (48) | Ordinary messages still fine (32) | Ordinary messages it broke |
 |---|---|---|---|
@@ -217,25 +217,25 @@ We taught the fix the finds from section 1, locked it, and set the rules again. 
 
 **Plain code was enough here, and AI added nothing.** Styled letters and crossed-out text have one clear reading, and so do most arrows. (A later exam had one that did not: "Wheelchair ramp ➡ beside the pharmacy".) Prism lost two messages by being unsure about "SAVE" and "HOLD" in capitals. So code now decides capitals of four letters or more by itself, and Prism is kept for what is really unclear.
 
-**The 105B rewrite was the riskiest again.** It changed a curtain's length from 7 feet to 5, and added the word "unsure" to a Diwali greeting. (Our prompt had mentioned 5' as an example, which may have caused the first one.)
+**The 105B rewrite was the riskiest again.** It changed a curtain's length from 7 feet to 5, and added the word "unsure" to a Diwali greeting. (My prompt had mentioned 5' as an example, which may have caused the first one.)
 
-**An independent check.** GPT also wrote and ran its own 80 messages on the same locked code, without us.
+**An independent check.** GPT also wrote and ran its own 80 messages on the same locked code, without me.
 
-| | No fix | Our earlier fix | New fix |
+| | No fix | My earlier fix | New fix |
 |---|---|---|---|
 | Tricky messages (40) | 7 | 10 | 32 |
 | Ordinary messages (40) | 39 | 40 | 40 |
 
-GPT also found a bad bug: "Training takes 1000 hours" became "Training takes 10:00 am". We fixed that and the other misses from both tests. The numbers above are from before those repairs. The next two exams test later versions.
+GPT also found a bad bug: "Training takes 1000 hours" became "Training takes 10:00 am". I fixed that and the other misses from both tests. The numbers above are from before those repairs. The next two exams test later versions.
 
-**Two more exams, 28 December.** We locked the fix again and GPT wrote 60 new messages. Then we added rules for the finds of the wide hunt, locked that version, and GPT wrote 44 messages meant to trick those rules.
+**Two more exams, 28 December.** I locked the fix again and GPT wrote 60 new messages. Then I added rules for the finds of the wide hunt, locked that version, and GPT wrote 44 messages meant to trick those rules.
 
 | | Risky, before | Risky, after | Ordinary, before | Ordinary, after | Ordinary messages it broke |
 |---|---|---|---|---|---|
 | Fresh exam (32 risky, 28 ordinary) | 5 / 6 | **28 / 29** | 26 / 26 | 28 / 28 | 0 |
 | Trick exam (24 risky, 20 ordinary) | 5 / 5 | **18 / 19** | 17 / 17 | 14 / 14 | 3 |
 
-Each cell is script / after review. Across all the exams the fix broke 4 of 152 ordinary messages, counted over four locked versions of it: "extension: 22-45" in section 4, and three here. The three were "as is his wont", "the cant of the railway track" and a Hindi doctor's name after an amount. We have repaired them and four of the misses, and that last version has not been tested on new messages.
+Each cell is script / after review. Across all the exams the fix broke 4 of 152 ordinary messages, counted over four locked versions of it: "extension: 22-45" in section 4, and three here. The three were "as is his wont", "the cant of the railway track" and a Hindi doctor's name after an amount. I have repaired them and four of the misses, and that last version has not been tested on new messages.
 
 One pass in the trick exam is generous: Saaras wrote "before filling" for "before refilling", and the script accepts it. After these exams, a second reviewer found eight more messages that the new rules changed wrongly, such as "Send dont.pdf to me". Those are repaired too, and are now tests.
 
@@ -245,7 +245,7 @@ One pass in the trick exam is generous: Saaras wrote "before filling" for "befor
 
 The new voice follows stage directions such as `<angry>` or `[LAUGH]`.
 
-**Do the emotions sound different?** We recorded 320 clips: 4 neutral sentences, 2 speakers, 2 languages, 5 takes of each. A script then guessed the emotion from pitch, loudness, length and similar measurements. Pure guessing gets 5 of 40.
+**Do the emotions sound different?** I recorded 320 clips: 4 neutral sentences, 2 speakers, 2 languages, 5 takes of each. A script then guessed the emotion from pitch, loudness, length and similar measurements. Pure guessing gets 5 of 40.
 
 | Shout | Whisper | Angry | Sad | Fear | No tag | Happy | Confused |
 |---|---|---|---|---|---|---|---|
@@ -255,17 +255,17 @@ Happy and confused were hard to tell apart from the rest. The speaker mattered m
 
 **What works well**
 
-- **Acting kept the facts.** Numbers, times and "not" came through in all 84 acted clips we transcribed, and in the 12 plain ones we compared them with.
-- **We saw no emotion leaking.** After an angry quote closed with `</angry>`, the next sentence measured as calm again.
+- **Acting kept the facts.** Numbers, times and "not" came through in all 84 acted clips I transcribed, and in the 12 plain ones I compared them with.
+- **I saw no emotion leaking.** After an angry quote closed with `</angry>`, the next sentence measured as calm again.
 
 **What does not**
 
 - **Unknown tags are read aloud.** `<calm>` is spoken as "less than calm, greater than", with no warning.
 - **Real words in brackets disappear.** "Read the word [happy] aloud" became "Read the word aloud". This happened in 15 of 15 recordings of five sentences.
 
-**Giving the emoji its feeling back.** "कल मत आना 😂" and "कल मत आना 😡" mean different things, but the voice drops the emoji. From measurements, the emoji could be guessed 11 times in 30, about the same as chance. When the voice acted the mood, it was 25 in 30. One member of our team listened and said the moods sound right.
+**Giving the emoji its feeling back.** "कल मत आना 😂" and "कल मत आना 😡" mean different things, but the voice drops the emoji. From measurements, the emoji could be guessed 11 times in 30, about the same as chance. When the voice acted the mood, it was 25 in 30. I listened, and the moods sound right to me.
 
-Choosing the mood needs the words, not just the emoji. "मैं पास हो गया 😭" is happy. We tested this on 24 new messages by GPT:
+Choosing the mood needs the words, not just the emoji. "मैं पास हो गया 😭" is happy. I tested this on 24 new messages by GPT:
 
 | | Clear messages (12) | Tricky messages, where the emoji misleads (12) |
 |---|---|---|
@@ -274,19 +274,19 @@ Choosing the mood needs the words, not just the emoji. "मैं पास ह�
 
 The tricky ones were chosen to fool a list, so the gap would be smaller in everyday messages. When Prism is unsure, the fix keeps the plain voice. This feature is off unless you turn it on, because Bulbul v4 Flash reads the tags aloud.
 
-## 7. What we cannot claim
+## 7. What I cannot claim
 
 - **How often this happens in real life.** The messages were invented and chosen because they contain risky symbols.
-- **That people in general understand the repaired messages better.** Each of our two listening tests had only two listeners, on 20 messages in all. Software alone judged the comparison in section 4.
+- **That people in general understand the repaired messages better.** Each of my two listening tests had only two listeners, on 20 messages in all. Software alone judged the comparison in section 4.
 - **That it is safe for medical or bank messages.** It is not tested for that.
 - **That the fix works in every language.** It covers Hindi and English. In other scripts, such as Bengali and Tamil, it leaves the message as it is, although the voice loses symbols there too.
 - **That it reliably spots unclear messages.** It caught 3 of 8.
-- **That listeners recognise the moods.** Only one person has heard them, and they knew which mood to expect.
+- **That listeners recognise the moods.** Only I have heard them, and I knew which mood to expect.
 - **That each transcript is perfect.** Saaras makes mistakes too. For example, it once wrote "Micramed" for "micrograms". This matters most in sections 4 and 5, where each version was recorded only once.
 
-These comparisons do not include Sarvam's pronunciation dictionary. It gives each word one fixed reading, so we expect it to struggle with symbols like the dash, whose meaning changes with the sentence.
+These comparisons do not include Sarvam's pronunciation dictionary. It gives each word one fixed reading, so I expect it to struggle with symbols like the dash, whose meaning changes with the sentence.
 
-## 8. What we suggest to Sarvam
+## 8. What I suggest to Sarvam
 
 1. **Never skip a symbol silently.** If the voice drops a character that carries meaning, say so in the API response. This is the smallest change, and developers could act on it straight away.
 2. **Fix the certain ones first.** A minus before ₹, ½, ¼, ¾, 10⁶, m², µg, "Tue.", .25 and joined PDF letters have one clear reading in nearly every message.
@@ -298,4 +298,4 @@ These comparisons do not include Sarvam's pronunciation dictionary. It gives eac
 
 ## 9. Check it yourself
 
-See "Check our numbers" in the [README](../README.md). The scoring script lists every correction made by hand, with its reason.
+See "Check my numbers" in the [README](../README.md). The scoring script lists every correction made by hand, with its reason.
