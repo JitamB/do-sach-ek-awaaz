@@ -2,5 +2,8 @@
   "name": "do-sach-ek-awaaz",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test" }
+  "scripts": {
+    "test": "node --test",
+    "check-voice": "node --env-file=.env eval/check-voice.js"
+  }
 }

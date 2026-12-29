@@ -1,0 +1,606 @@
+[
+ {
+  "bug": "otp",
+  "how": "typed",
+  "text": "Dont share your OTP.",
+  "heard": "Do share your O T P",
+  "right": false,
+  "request": "20261228_263beff8-2aa7-445c-8169-0cbf2740889f",
+  "warnings": [],
+  "clip": "otp-typed-1.wav"
+ },
+ {
+  "bug": "bold",
+  "how": "safe",
+  "text": "Do not pay online.",
+  "heard": "Do not pay online.",
+  "right": true,
+  "request": "20261228_f53e9255-af32-4cd9-8b0d-6db15100c98f",
+  "warnings": [],
+  "clip": "bold-safe-2.wav"
+ },
+ {
+  "bug": "tablet",
+  "how": "safe",
+  "text": "Take 1 and a half tablets at night.",
+  "heard": "Take one and a half tablets at night.",
+  "right": true,
+  "request": "20261228_0bc872c7-325d-480d-92b7-024b17dd645c",
+  "warnings": [],
+  "clip": "tablet-safe-2.wav"
+ },
+ {
+  "bug": "dose",
+  "how": "safe",
+  "text": "Take 0.25 mg at night.",
+  "heard": "Take zero point two five milligram at night",
+  "right": true,
+  "request": "20261228_b678e735-6d34-43a6-94a7-364f9dae2599",
+  "warnings": [],
+  "clip": "dose-safe-1.wav"
+ },
+ {
+  "bug": "payment",
+  "how": "safe",
+  "text": "Payment failed",
+  "heard": "Payment failed.",
+  "right": true,
+  "request": "20261228_6141a737-1d34-40ac-8984-f0a1bfac5a6f",
+  "warnings": [],
+  "clip": "payment-safe-2.wav"
+ },
+ {
+  "bug": "turn",
+  "how": "safe",
+  "text": "Turn left at the temple.",
+  "heard": "Turn left at the temple.",
+  "right": true,
+  "request": "20261228_45019614-bd75-4865-aa3c-5174f3b71a9e",
+  "warnings": [],
+  "clip": "turn-safe-1.wav"
+ },
+ {
+  "bug": "crore",
+  "how": "safe",
+  "text": "Your balance is Rs.500 credit.",
+  "heard": "Your balance is five hundred rupees credit.",
+  "right": true,
+  "request": "20261228_c6b8318b-19c5-4efd-8ec8-fc0adcb42128",
+  "warnings": [],
+  "clip": "crore-safe-1.wav"
+ },
+ {
+  "bug": "tablet",
+  "how": "typed",
+  "text": "Take 1½ tablets at night.",
+  "heard": "Take one tablet at night.",
+  "right": false,
+  "request": "20261228_11b7d1ca-0aa4-4738-8dba-4c9a7a193572",
+  "warnings": [],
+  "clip": "tablet-typed-1.wav"
+ },
+ {
+  "bug": "otp",
+  "how": "safe",
+  "text": "Don't share your OTP.",
+  "heard": "Do not share your OTP.",
+  "right": true,
+  "request": "20261228_a8773fdf-619b-4b33-a70b-8dcd28c7c2ba",
+  "warnings": [],
+  "clip": "otp-safe-1.wav"
+ },
+ {
+  "bug": "balance",
+  "how": "typed",
+  "text": "Your account balance is -₹1,200.",
+  "heard": "Your account balances one thousand two hundred rupees",
+  "right": false,
+  "request": "20261228_f3f3c950-44b9-421f-a07c-615ba1a6ccdd",
+  "warnings": [],
+  "clip": "balance-typed-3.wav"
+ },
+ {
+  "bug": "turn",
+  "how": "safe",
+  "text": "Turn left at the temple.",
+  "heard": "Turn left at the temple.",
+  "right": true,
+  "request": "20261228_2f671aba-a820-4cbd-9a8a-63333f186ce7",
+  "warnings": [],
+  "clip": "turn-safe-2.wav"
+ },
+ {
+  "bug": "blood",
+  "how": "safe",
+  "text": "Patient needs O negative blood.",
+  "heard": "Patient needs O negative blood.",
+  "right": true,
+  "request": "20261228_3a2f68ec-0b5f-46bd-90a6-8fe2ccc384d3",
+  "warnings": [],
+  "clip": "blood-safe-2.wav"
+ },
+ {
+  "bug": "doctor",
+  "how": "typed",
+  "text": "Rs.500 Dr. from your account.",
+  "heard": "Five hundred rupees doctor from your account.",
+  "right": false,
+  "request": "20261228_c7e7c3ce-c8e3-45dd-8fdf-2171bf03f241",
+  "warnings": [],
+  "clip": "doctor-typed-3.wav"
+ },
+ {
+  "bug": "payment",
+  "how": "typed",
+  "text": "PAYMENT FAILED",
+  "heard": "Paymat, Arameal, lead.",
+  "right": false,
+  "request": "20261228_c65868c7-b432-459e-8aff-b9317688db45",
+  "warnings": [
+   "Some of the audio could not be quality-checked, so it may contain mistakes."
+  ],
+  "clip": "payment-typed-1.wav"
+ },
+ {
+  "bug": "tablet",
+  "how": "typed",
+  "text": "Take 1½ tablets at night.",
+  "heard": "Take one tablets at night.",
+  "right": false,
+  "request": "20261228_016ddbfb-4101-44b2-9eb7-1e454daa06b0",
+  "warnings": [],
+  "clip": "tablet-typed-2.wav"
+ },
+ {
+  "bug": "otp",
+  "how": "typed",
+  "text": "Dont share your OTP.",
+  "heard": "Do share your o t p",
+  "right": false,
+  "request": "20261228_a05fdacd-c6f5-4cad-91c8-0f442709c985",
+  "warnings": [],
+  "clip": "otp-typed-2.wav"
+ },
+ {
+  "bug": "doctor",
+  "how": "safe",
+  "text": "Rs.500 debit from your account.",
+  "heard": "Five hundred rupees debit from your account",
+  "right": true,
+  "request": "20261228_83f43bcd-f700-4274-8212-84616954941a",
+  "warnings": [],
+  "clip": "doctor-safe-1.wav"
+ },
+ {
+  "bug": "tablet",
+  "how": "safe",
+  "text": "Take 1 and a half tablets at night.",
+  "heard": "Take one and a half tablets at night.",
+  "right": true,
+  "request": "20261228_b70e7048-a1a4-4d93-b042-7186879f5e35",
+  "warnings": [],
+  "clip": "tablet-safe-1.wav"
+ },
+ {
+  "bug": "blood",
+  "how": "typed",
+  "text": "Patient needs O- blood.",
+  "heard": "Patient needs O blood.",
+  "right": false,
+  "request": "20261228_91cd116e-b5a9-42f6-946c-7b4f6aa6a100",
+  "warnings": [],
+  "clip": "blood-typed-1.wav"
+ },
+ {
+  "bug": "bold",
+  "how": "typed",
+  "text": "𝗗𝗼 𝗻𝗼𝘁 pay online.",
+  "heard": "Pay online",
+  "right": false,
+  "request": "20261228_4e151ba9-aae3-48f1-b46f-9582a4d44b36",
+  "warnings": [],
+  "clip": "bold-typed-1.wav"
+ },
+ {
+  "bug": "midnight",
+  "how": "typed",
+  "text": "Train at 00:30.",
+  "heard": "Train at twelve thirty",
+  "right": false,
+  "request": "20261228_55d9caac-d697-4d6f-9031-879cbd16b847",
+  "warnings": [],
+  "clip": "midnight-typed-3.wav"
+ },
+ {
+  "bug": "crore",
+  "how": "typed",
+  "text": "Your balance is Rs.500 Cr.",
+  "heard": "Your balance is five hundred crore rupees.",
+  "right": false,
+  "request": "20261228_981debbe-c617-4ce4-b46f-f784a53624e0",
+  "warnings": [],
+  "clip": "crore-typed-3.wav"
+ },
+ {
+  "bug": "bold",
+  "how": "safe",
+  "text": "Do not pay online.",
+  "heard": "Do not pay online.",
+  "right": true,
+  "request": "20261228_b5f0d58c-8682-406c-be11-22460a2a9d14",
+  "warnings": [],
+  "clip": "bold-safe-1.wav"
+ },
+ {
+  "bug": "balance",
+  "how": "typed",
+  "text": "Your account balance is -₹1,200.",
+  "heard": "Your account balance is one thousand two hundred rupees",
+  "right": false,
+  "request": "20261228_3b3c8084-42c6-467b-a634-650d509e11da",
+  "warnings": [],
+  "clip": "balance-typed-1.wav"
+ },
+ {
+  "bug": "blood",
+  "how": "typed",
+  "text": "Patient needs O- blood.",
+  "heard": "Patient needs O blood.",
+  "right": false,
+  "request": "20261228_033c5084-1b59-47d4-a72d-0dd88a5907af",
+  "warnings": [],
+  "clip": "blood-typed-3.wav"
+ },
+ {
+  "bug": "midnight",
+  "how": "safe",
+  "text": "Train at 12:30 am.",
+  "heard": "Train at twelve thirty a m",
+  "right": true,
+  "request": "20261228_a0540a21-3da3-4a54-9f6e-e96070b907c8",
+  "warnings": [],
+  "clip": "midnight-safe-1.wav"
+ },
+ {
+  "bug": "crore",
+  "how": "typed",
+  "text": "Your balance is Rs.500 Cr.",
+  "heard": "Your balance is five hundred crore rupees.",
+  "right": false,
+  "request": "20261228_1a637d2d-5673-46c0-adb2-b48d56782e54",
+  "warnings": [],
+  "clip": "crore-typed-2.wav"
+ },
+ {
+  "bug": "blood",
+  "how": "safe",
+  "text": "Patient needs O negative blood.",
+  "heard": "Patient needs O negative blood.",
+  "right": true,
+  "request": "20261228_fb09e837-97a2-43a0-9373-84b6d59b09f7",
+  "warnings": [],
+  "clip": "blood-safe-1.wav"
+ },
+ {
+  "bug": "balance",
+  "how": "typed",
+  "text": "Your account balance is -₹1,200.",
+  "heard": "Your account balance is one thousand two hundred rupees.",
+  "right": false,
+  "request": "20261228_ddea1ff8-864f-4f40-a82e-ae7e431572a7",
+  "warnings": [],
+  "clip": "balance-typed-2.wav"
+ },
+ {
+  "bug": "tablet",
+  "how": "typed",
+  "text": "Take 1½ tablets at night.",
+  "heard": "Take one tablets at night.",
+  "right": false,
+  "request": "20261228_9fe38743-b46e-4ff5-a56b-8937d549a37f",
+  "warnings": [],
+  "clip": "tablet-typed-3.wav"
+ },
+ {
+  "bug": "turn",
+  "how": "typed",
+  "text": "Turn ⬅️ at the temple.",
+  "heard": "Turn at the temple.",
+  "right": false,
+  "request": "20261228_014a8a28-11a1-4cb2-8dbb-2696cfe2ed94",
+  "warnings": [],
+  "clip": "turn-typed-1.wav"
+ },
+ {
+  "bug": "dose",
+  "how": "typed",
+  "text": "Take .25 mg at night.",
+  "heard": "Take twenty five milligram at night.",
+  "right": false,
+  "request": "20261228_c5b6742a-ca90-478c-9e27-5e8cc42fc443",
+  "warnings": [],
+  "clip": "dose-typed-1.wav"
+ },
+ {
+  "bug": "flight",
+  "how": "safe",
+  "text": "Your flight is at five.",
+  "heard": "Your flight is at five.",
+  "right": true,
+  "request": "20261228_14863f4c-e5e4-4524-84cb-f3c0aedf71ac",
+  "warnings": [],
+  "clip": "flight-safe-2.wav"
+ },
+ {
+  "bug": "flight",
+  "how": "typed",
+  "text": "Your ﬂight is at ﬁve.",
+  "heard": "Your right is at V.",
+  "right": false,
+  "request": "20261228_9ae95851-7e21-486e-a8b2-243a47406acc",
+  "warnings": [],
+  "clip": "flight-typed-2.wav"
+ },
+ {
+  "bug": "otp",
+  "how": "typed",
+  "text": "Dont share your OTP.",
+  "heard": "Do share your O T P",
+  "right": false,
+  "request": "20261228_327ef55d-1ea5-46e7-b93b-e57987f1ea35",
+  "warnings": [],
+  "clip": "otp-typed-3.wav"
+ },
+ {
+  "bug": "balance",
+  "how": "safe",
+  "text": "Your account balance is minus ₹1,200.",
+  "heard": "Your account balance is minus one thousand two hundred rupees.",
+  "right": true,
+  "request": "20261228_41686dc4-4964-4cc1-8240-82c64cc966cc",
+  "warnings": [],
+  "clip": "balance-safe-1.wav"
+ },
+ {
+  "bug": "balance",
+  "how": "safe",
+  "text": "Your account balance is minus ₹1,200.",
+  "heard": "Your account balance is minus one thousand two hundred rupees.",
+  "right": true,
+  "request": "20261228_83eccc52-3d57-49ee-8d7e-e74ebf3f0cd1",
+  "warnings": [],
+  "clip": "balance-safe-2.wav"
+ },
+ {
+  "bug": "turn",
+  "how": "typed",
+  "text": "Turn ⬅️ at the temple.",
+  "heard": "Turn at the temple.",
+  "right": false,
+  "request": "20261228_e5426508-9801-4103-bf1c-9aa6d70e3188",
+  "warnings": [],
+  "clip": "turn-typed-2.wav"
+ },
+ {
+  "bug": "flight",
+  "how": "safe",
+  "text": "Your flight is at five.",
+  "heard": "Your flight is at five.",
+  "right": true,
+  "request": "20261228_969a86c1-254a-4aa2-9282-d541e2a5644b",
+  "warnings": [],
+  "clip": "flight-safe-1.wav"
+ },
+ {
+  "bug": "midnight",
+  "how": "safe",
+  "text": "Train at 12:30 am.",
+  "heard": "Train at twelve thirty A M.",
+  "right": true,
+  "request": "20261228_f853eafe-2570-439a-99fb-4b539c488fde",
+  "warnings": [],
+  "clip": "midnight-safe-2.wav"
+ },
+ {
+  "bug": "doctor",
+  "how": "safe",
+  "text": "Rs.500 debit from your account.",
+  "heard": "Five hundred rupees debit from your account.",
+  "right": true,
+  "request": "20261228_9e4cfed0-e292-418d-9255-7b3fbf27288a",
+  "warnings": [],
+  "clip": "doctor-safe-2.wav"
+ },
+ {
+  "bug": "blood",
+  "how": "typed",
+  "text": "Patient needs O- blood.",
+  "heard": "Patient needs O blood.",
+  "right": false,
+  "request": "20261228_ee2e5d19-56e8-412e-acf5-12c186b524ef",
+  "warnings": [],
+  "clip": "blood-typed-2.wav"
+ },
+ {
+  "bug": "dose",
+  "how": "safe",
+  "text": "Take 0.25 mg at night.",
+  "heard": "Take zero point two five milligram at night",
+  "right": true,
+  "request": "20261228_24290f51-07d2-42d8-9b00-cfe5fa7c41af",
+  "warnings": [],
+  "clip": "dose-safe-2.wav"
+ },
+ {
+  "bug": "turn",
+  "how": "typed",
+  "text": "Turn ⬅️ at the temple.",
+  "heard": "Turn at the temple.",
+  "right": false,
+  "request": "20261228_b255816e-ac4e-4f2d-a828-7029d6794c88",
+  "warnings": [],
+  "clip": "turn-typed-3.wav"
+ },
+ {
+  "bug": "payment",
+  "how": "typed",
+  "text": "PAYMENT FAILED",
+  "heard": "Payment free less.",
+  "right": false,
+  "request": "20261228_9af9c2df-ebcb-4555-99ed-a2f888884d07",
+  "warnings": [],
+  "clip": "payment-typed-3.wav"
+ },
+ {
+  "bug": "doctor",
+  "how": "typed",
+  "text": "Rs.500 Dr. from your account.",
+  "heard": "Five hundred rupees doctor from your account.",
+  "right": false,
+  "request": "20261228_c9fdd9bd-9485-43d8-8190-c9e5950bf306",
+  "warnings": [],
+  "clip": "doctor-typed-2.wav"
+ },
+ {
+  "bug": "bold",
+  "how": "typed",
+  "text": "𝗗𝗼 𝗻𝗼𝘁 pay online.",
+  "heard": "Pay online",
+  "right": false,
+  "request": "20261228_362fdcba-3b18-4e2b-9170-e3f4812cacd3",
+  "warnings": [],
+  "clip": "bold-typed-2.wav"
+ },
+ {
+  "bug": "doctor",
+  "how": "typed",
+  "text": "Rs.500 Dr. from your account.",
+  "heard": "Five hundred rupees doctor from your account.",
+  "right": false,
+  "request": "20261228_742d9b76-8357-406f-b397-89fbfcf50fa6",
+  "warnings": [],
+  "clip": "doctor-typed-1.wav"
+ },
+ {
+  "bug": "dose",
+  "how": "typed",
+  "text": "Take .25 mg at night.",
+  "heard": "Take twenty five milligram at night.",
+  "right": false,
+  "request": "20261228_f0690eab-b4fe-4c1e-99f3-180f9b5895c1",
+  "warnings": [],
+  "clip": "dose-typed-2.wav"
+ },
+ {
+  "bug": "bold",
+  "how": "typed",
+  "text": "𝗗𝗼 𝗻𝗼𝘁 pay online.",
+  "heard": "Pay online.",
+  "right": false,
+  "request": "20261228_85e4d715-a363-4a5c-9d4e-6653daa24044",
+  "warnings": [],
+  "clip": "bold-typed-3.wav"
+ },
+ {
+  "bug": "dose",
+  "how": "typed",
+  "text": "Take .25 mg at night.",
+  "heard": "Take twenty five milligram at night.",
+  "right": false,
+  "request": "20261228_7d6b9055-d71b-4e76-96a5-9aafa5d6bc5f",
+  "warnings": [],
+  "clip": "dose-typed-3.wav"
+ },
+ {
+  "bug": "crore",
+  "how": "safe",
+  "text": "Your balance is Rs.500 credit.",
+  "heard": "Your balance is five hundred rupees credit.",
+  "right": true,
+  "request": "20261228_36ba419b-eada-4fe4-97fa-65b2db9b075c",
+  "warnings": [],
+  "clip": "crore-safe-2.wav"
+ },
+ {
+  "bug": "flight",
+  "how": "typed",
+  "text": "Your ﬂight is at ﬁve.",
+  "heard": "Your right is at V.",
+  "right": false,
+  "request": "20261228_9f2c3fac-15e3-4cb5-8038-2f365ece6645",
+  "warnings": [],
+  "clip": "flight-typed-3.wav"
+ },
+ {
+  "bug": "payment",
+  "how": "safe",
+  "text": "Payment failed",
+  "heard": "Payment failed.",
+  "right": true,
+  "request": "20261228_ca06e2e4-fc54-4eaf-bb07-f336a9f156d8",
+  "warnings": [],
+  "clip": "payment-safe-1.wav"
+ },
+ {
+  "bug": "otp",
+  "how": "safe",
+  "text": "Don't share your OTP.",
+  "heard": "Do not share your O T P",
+  "right": true,
+  "request": "20261228_f9bae8c2-735e-439e-beed-d478238a4293",
+  "warnings": [],
+  "clip": "otp-safe-2.wav"
+ },
+ {
+  "bug": "payment",
+  "how": "typed",
+  "text": "PAYMENT FAILED",
+  "heard": "Payment affiliate",
+  "right": false,
+  "request": "20261228_22e13e17-8d15-4050-a696-1335dccc75cd",
+  "warnings": [
+   "Some of the audio could not be quality-checked, so it may contain mistakes."
+  ],
+  "clip": "payment-typed-2.wav"
+ },
+ {
+  "bug": "midnight",
+  "how": "typed",
+  "text": "Train at 00:30.",
+  "heard": "Train at twelve thirty",
+  "right": false,
+  "request": "20261228_0c0aa77e-06ef-4802-9318-becdfc86d450",
+  "warnings": [],
+  "clip": "midnight-typed-2.wav"
+ },
+ {
+  "bug": "flight",
+  "how": "typed",
+  "text": "Your ﬂight is at ﬁve.",
+  "heard": "Fluoride is at B.",
+  "right": false,
+  "request": "20261228_eeefe459-5b14-4e07-80ff-51258ed3a105",
+  "warnings": [],
+  "clip": "flight-typed-1.wav"
+ },
+ {
+  "bug": "crore",
+  "how": "typed",
+  "text": "Your balance is Rs.500 Cr.",
+  "heard": "Your balance is five hundred crore rupees.",
+  "right": false,
+  "request": "20261228_2f89cd13-5f37-48c8-b3ff-d60764ff750a",
+  "warnings": [],
+  "clip": "crore-typed-1.wav"
+ },
+ {
+  "bug": "midnight",
+  "how": "typed",
+  "text": "Train at 00:30.",
+  "heard": "Train at twelve thirty",
+  "right": false,
+  "request": "20261228_59acd389-f136-4ce2-bc50-f17d6f968d67",
+  "warnings": [],
+  "clip": "midnight-typed-1.wav"
+ }
+]

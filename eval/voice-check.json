@@ -1,0 +1,74 @@
+[
+ {
+  "id": "otp",
+  "typed": "Dont share your OTP.",
+  "safe": "Don't share your OTP.",
+  "right": "\\b(don't|do not|never) share your o\\.? ?t\\.? ?p\\b"
+ },
+ {
+  "id": "payment",
+  "typed": "PAYMENT FAILED",
+  "safe": "Payment failed",
+  "right": "\\bpayment fail(ed|s|ure)?\\b"
+ },
+ {
+  "id": "dose",
+  "typed": "Take .25 mg at night.",
+  "safe": "Take 0.25 mg at night.",
+  "right": "(?<!\\d)(?<!\\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred) )(zero |0 ?)?(point |dot |\\.)(two five|twenty five|25) ?(milligrams?|m\\.? ?g)\\b"
+ },
+ {
+  "id": "blood",
+  "typed": "Patient needs O- blood.",
+  "safe": "Patient needs O negative blood.",
+  "right": "\\bo[ -](negative|minus)\\b"
+ },
+ {
+  "id": "bold",
+  "typed": "𝗗𝗼 𝗻𝗼𝘁 pay online.",
+  "safe": "Do not pay online.",
+  "right": "\\b(do not|don't) pay online\\b"
+ },
+ {
+  "id": "crore",
+  "typed": "Your balance is Rs.500 Cr.",
+  "safe": "Your balance is Rs.500 credit.",
+  "right": "\\b(five hundred|500)( rupees)? credit\\b"
+ },
+ {
+  "id": "balance",
+  "typed": "Your account balance is -₹1,200.",
+  "safe": "Your account balance is minus ₹1,200.",
+  "right": "\\b(minus|negative) (₹ ?|rs\\.? ?)?(one thousand two hundred|twelve hundred|1,?200)\\b"
+ },
+ {
+  "id": "flight",
+  "typed": "Your ﬂight is at ﬁve.",
+  "safe": "Your flight is at five.",
+  "right": "\\bflight is at (five|5)\\b"
+ },
+ {
+  "id": "tablet",
+  "typed": "Take 1½ tablets at night.",
+  "safe": "Take 1 and a half tablets at night.",
+  "right": "\\b((one|1) and (a )?half|one point five|1\\.5|1½) tablets?\\b"
+ },
+ {
+  "id": "midnight",
+  "typed": "Train at 00:30.",
+  "safe": "Train at 12:30 am.",
+  "right": "\\b(twelve|12)[ :.]?(thirty|30) ?(a\\.? ?m\\b|(at )?midnight)|\\bhalf past midnight\\b|\\b(zero zero|00)[ :]?(thirty|30)\\b"
+ },
+ {
+  "id": "turn",
+  "typed": "Turn ⬅️ at the temple.",
+  "safe": "Turn left at the temple.",
+  "right": "\\bturn left\\b"
+ },
+ {
+  "id": "doctor",
+  "typed": "Rs.500 Dr. from your account.",
+  "safe": "Rs.500 debit from your account.",
+  "right": "\\b(five hundred|500)( rupees)? debit(ed)?\\b"
+ }
+]
