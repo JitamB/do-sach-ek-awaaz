@@ -2,7 +2,6 @@ import clips from './rounds.js';
 import lines from './lines.js';
 import people from './people.js';
 import { sound, wake } from './sounds.js';
-import wall from './wall.js';
 import { results } from './results.js';
 import { trying, API } from './try.js';
 
@@ -35,7 +34,7 @@ const say = t => { const n = $('#note'); if (n) n.textContent = t; };
 
 const player = new Audio();   // one element, unlocked by the first tap, so the automatic part also plays on phones
 const log = [], chose = [];   // right, wrong or cant, and the answer itself, for the last page
-let stop = () => {}, timers = [];
+let stop = () => {}, timers = [], left = 0;   // `left` counts the times you jumped away, so nothing old carries on
 const later = (f, ms) => timers.push(setTimeout(f, ms));
 function play(clip, el, onTime = () => {}) {
   stop();
@@ -60,25 +59,29 @@ const chip = m => `<span class="sym${emo(m)}">${m === '-' ? '−' : m}</span>`;
 function show(html, cls, round) {
   stop(); timers.forEach(clearTimeout); timers = []; document.body.className = cls;
   count.textContent = round == null ? '' : `${round + 1} of ${ROUNDS.length}`;
-  steps.innerHTML = round == null ? '' : ROUNDS.map((_, i) => `<li class="${i < round ? 'done' : i === round ? 'now' : ''}"${i === round ? ' aria-current="step"' : ''} aria-label="Message ${i + 1}"></li>`).join('');
+  steps.innerHTML = round == null && cls !== 'done' ? '' : ROUNDS.map((_, i) => `<li><button class="${i === round ? 'now' : log[i] ? 'done' : ''}"${i === round ? ' aria-current="step"' : ''} aria-label="Go to message ${i + 1}"></button></li>`).join('');
+  [...steps.querySelectorAll('button')].forEach((b, i) => b.onclick = () => { left++; listen(i); });
   stage.innerHTML = html; scrollTo(0, 0); stage.focus({ preventScroll: true });
 }
+// Two ways out, on every question: past this one, or straight to the last page
+const SKIPS = '<button class="skip all" id="all">Skip all</button><button class="skip" id="pass">Skip question</button>';
+const skips = n => { $('#all').onclick = () => { left++; end(); }; const p = $('#pass'); if (p) p.onclick = () => { left++; n === ROUNDS.length - 1 ? end() : listen(n + 1); }; };
 const cap = t => t[0].toUpperCase() + t.slice(1);
 const side = i => i ? 'two' : 'one';
 
 function listen(n) {
   const r = ROUNDS[n], c = clips[r.id];
-  show(`<div class="mid"><h1>${n ? r.from : 'Listen. Then decide.'}</h1>${n ? '' : '<p class="about">Beta testing Sarvam’s latest voice.<br>Real AI voice. Made-up messages.</p>'}${ring(c.a)}<p id="note" role="status">${n ? 'Tap to listen.' : `${r.from} Tap to listen.`}</p>${n ? '' : '<a class="link" href="bugs.html">Short on time? Play 12 bugs</a>'}</div><div class="peek">${people[r.id]()}</div>`, 'listening', n);
+  show(`<div class="mid"><h1>${n ? r.from : 'Listen. Then decide.'}</h1>${n ? '' : '<p class="about">Beta testing Sarvam’s latest voice.<br>Real AI voice. Made-up messages.</p>'}${ring(c.a)}<p id="note" role="status">${n ? 'Tap to listen.' : `${r.from} Tap to listen.`}</p>${n ? '' : '<a class="link" href="bugs.html">Short on time? Play 12 bugs</a>'}</div><div class="peek">${people[r.id]()}</div>${SKIPS}`, 'listening', n); skips(n);
   $('#ring').onclick = async () => { say(''); if (await play(c.a, $('#ring'))) choose(n); };
 }
 
 function choose(n) {
   const r = ROUNDS[n], c = clips[r.id], opts = [r.with, ...(r.extra || []), r.without]; if (r.at) opts.reverse();
   show(`<div class="halves${r.extra ? ' four' : ''}">${opts.map(([t, pic], i) => `<button class="half" data-i="${i}">${pic}<span>${t}</span></button>`).join('')}</div>
-    <div class="seam"><h2>${r.ask}</h2><div><button class="link" id="again">Hear it again</button><button class="link" id="cant">Can’t tell</button></div></div>`, 'choosing' + (r.extra ? ' top' : ''), n);
-  let done = false;
+    <div class="seam"><h2>${r.ask}</h2><div><button class="link" id="again">Hear it again</button><button class="link" id="cant">Can’t tell</button></div></div>${SKIPS}`, 'choosing' + (r.extra ? ' top' : ''), n);
+  skips(n); let done = false;
   const pick = i => { if (done) return; done = true; stop(); chose[n] = i < 0 ? '' : opts[i][0];
-    $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove(); document.body.classList.add(side(r.at));
+    $$('.half').forEach((h, k) => h.classList.add(opts[k] === r.with ? 'win' : 'gone')); $('.seam').remove(); $$('.skip').forEach(b => b.remove()); document.body.classList.add(side(r.at));
     wake(); later(() => react(n, i < 0 ? 'cant' : opts[i] === r.with ? 'right' : 'wrong'), 460); };
   $$('.half').forEach(h => h.onclick = () => pick(+h.dataset.i)); $('#cant').onclick = () => pick(-1); $('#again').onclick = e => play(c.a, e.target);
 }
@@ -96,7 +99,7 @@ function react(n, kind) {
   const r = ROUNDS[n], line = lines[r.id][kind], good = kind === 'right', calm = r.calm && kind === 'cant', words = line.text.split(' ');
   show(`<div class="act ${r.id}" id="act" data-phase="talk"><div class="scene" aria-hidden="true">${SCENE[r.id]?.(kind) || ''}${good ? confetti() : ''}</div>
     <div class="bubble" role="status" aria-label="${line.text}"><p aria-hidden="true">${words.map(w => `<span>${w}</span>`).join(' ')}</p>${line.english ? `<p class="fine">${line.english}</p>` : ''}</div>
-    <div class="story" id="story"></div><div class="who" id="who">${people[r.id]()}</div><button class="skip" id="skip">Skip</button></div>`, side(r.at), n);
+    <div class="story" id="story"></div><div class="who" id="who">${people[r.id]()}</div><button class="skip all" id="all">Skip all</button><button class="skip" id="skip">Skip</button></div>`, side(r.at), n); skips(n);
   const act = $('#act'), who = $('.person'), spans = $$('.bubble span'); let over = false;
   who.classList.add(good || calm ? 'happy' : 'angry'); if (!calm) sound(good ? 'win' : r.id);
   const next = () => { if (over) return; over = true; timers.forEach(clearTimeout); stop(); who.classList.remove('talking'); act.classList.remove('dark', 'throw'); explain(n, good); };
@@ -112,7 +115,7 @@ function react(n, kind) {
 // The narrator sets the pace: why it went wrong, then the cross-out and the new word, then the repaired voice. Skip jumps one step.
 const CROSS = '<svg class="cross" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M97 8C70 34 34 62 3 92"/></svg>';
 function explain(n, good) {
-  const r = ROUNDS[n], c = clips[r.id], told = lines.narrator, last = n === ROUNDS.length - 1, act = $('#act'), who = $('.person'); let on = true, step = 0;
+  const r = ROUNDS[n], c = clips[r.id], here = left, told = lines.narrator, last = n === ROUNDS.length - 1, act = $('#act'), who = $('.person'); let on = true, step = 0;
   act.dataset.phase = 'explain'; if (!good) { who.classList.remove('angry', 'happy'); who.classList.add('sorry'); }
   const old = r.other ? m => `<button class="sym emo" id="sym" disabled aria-label="Switch the mood">${m}</button>` : m => chip(m).replace('</span>', CROSS + '</span>');
   $('#story').innerHTML = `<p class="means" id="means" role="status">${good ? 'Lucky guess!' : 'It’s not your fault.'} ${cap(r.why)}</p><p class="spoke">Voice said “${r.heard}”</p><p class="msg" id="msg">${message(r.text, m => `<span class="pair">${old(m)}<span class="new"><b>${r.acts ? r.acts[0] : r.fixed[1].replace("'", '’')}</b></span></span>`)}</p>${ring(c.a, 'small')}<p id="note" role="status"></p><button class="go" id="go">${last ? 'Finish' : 'Next message'}</button>`;
@@ -122,8 +125,8 @@ function explain(n, good) {
   const tell = async (names, least) => { const read = new Promise(z => later(z, least)); for (const k of names) if (!await play(told[k], act)) break; await read; };
   // The friend says the repaired line in person, so their mouth moves too.
   const speak = () => { const f = on ? c.fixed : c.fixedb; if (!r.other) return play(f, $('#ring')); mood(on ? 'angry' : 'happy'); who.classList.add('talking'); play(f, $('#ring'), (t, all) => who.style.setProperty('--m', f.peaks[Math.floor(t / all * f.peaks.length)] ?? 0)).then(() => who.classList.remove('talking')); };
-  const why = async () => { await tell([good ? 'right' : 'wrong', `${r.id}-why`], 2600); if (step === 0) mend(); };
-  const mend = async () => { step = 1; stop(); $('#means').textContent = r.fix; act.classList.add('mend'); sound('write'); await tell([`${r.id}-fix`], 1800); if (step === 1) listenAgain(); };
+  const why = async () => { await tell([good ? 'right' : 'wrong', `${r.id}-why`], 2600); if (step === 0 && here === left) mend(); };
+  const mend = async () => { step = 1; stop(); $('#means').textContent = r.fix; act.classList.add('mend'); sound('write'); await tell([`${r.id}-fix`], 1800); if (step === 1 && here === left) listenAgain(); };
   const listenAgain = () => { step = 2; stop(); if (document.activeElement === $('#skip')) $('#go').focus(); $('#skip').remove(); if (!r.other) mood('happy');
     $('#ring svg').innerHTML = rays(c.fixed.peaks); $('#ring').disabled = false; $('#ring').onclick = speak; speak();
     if (!r.other) return;
@@ -133,9 +136,8 @@ function explain(n, good) {
 }
 
 function end() {
-  show(results(ROUNDS, ROUNDS.map((_, i) => log[i] || 'cant'), chose), 'done', null); $('#go').onclick = () => { log.length = chose.length = 0; listen(0); }; $$('.own-link').forEach(b => { b.hidden = !API; b.onclick = () => tryOwn(); });
-  $$('.bubbles button').forEach(b => b.onclick = () => play(wall[b.dataset.i], b));
-  const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('seen')), { threshold: .35 }); $$('.test').forEach(t => seen.observe(t));
+  show(results(ROUNDS, log, chose), 'done', null); $('#go').onclick = () => { log.length = chose.length = 0; listen(0); }; $$('.own-link').forEach(b => { b.hidden = !API; b.onclick = () => tryOwn(); });
+  $$('[data-clip]').forEach(b => b.onclick = () => b.classList.contains('on') ? stop() : play({ clip: b.dataset.clip }, b));
 }
 const tryOwn = trying({ show, play, rays, cross: CROSS, confetti });
 const start = () => API && location.hash === '#try' ? tryOwn() : listen(0);
