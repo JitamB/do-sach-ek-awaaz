@@ -8,7 +8,7 @@
 
 You type **"Dont share your OTP."** Sarvam's latest AI voice says **"Do share your OTP."**<br>One missing apostrophe, and no warning.<br>**This is a game that lets you feel it, and a fix that catches most of it.**
 
-### [▶ Play the game](https://do-sach.jitam.in) &nbsp;&nbsp;·&nbsp;&nbsp; [✍️ Try your own message](https://do-sach.jitam.in/#try) &nbsp;&nbsp;·&nbsp;&nbsp; [🐞 Hear the bugs](https://do-sach.jitam.in/bugs.html) &nbsp;&nbsp;·&nbsp;&nbsp; [🎬 Watch the film](https://do-sach.jitam.in/film.mp4) &nbsp;&nbsp;·&nbsp;&nbsp; [📄 Read the findings](docs/REPORT.md)
+### [▶ Play the game](https://do-sach.jitam.in) &nbsp;&nbsp;·&nbsp;&nbsp; [🐞 Hear the bugs](https://do-sach.jitam.in/bugs.html) &nbsp;&nbsp;·&nbsp;&nbsp; [🎬 Watch the film](https://do-sach.jitam.in/film.mp4) &nbsp;&nbsp;·&nbsp;&nbsp; [📄 Read the findings](docs/REPORT.md)
 
 Made for the Beta Testers track of Sarvam's Year-End Hackathon<br>
 by **Jitam Barman**: [Email](mailto:barmanjitam@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/jitam-barman) &nbsp;·&nbsp; [Portfolio](https://jitam.in)
@@ -17,7 +17,7 @@ by **Jitam Barman**: [Email](mailto:barmanjitam@gmail.com) &nbsp;·&nbsp; [Linke
 
 ---
 
-## My biggest find: "Dont" becomes "Do"
+## "Dont" becomes "Do"
 
 | "Dont share your OTP." | Said "Do share your OTP" |
 |:---|:---:|
@@ -174,10 +174,6 @@ These scores come from Saaras's transcripts, scored by a script and then reviewe
 | **Bulbul v4 Flash** | The released voice I compared with, and the backup |
 | **Sarvam 105B** | The rewrite option I tested, and decided not to use |
 
-### Others who found some of these
-
-The lost minus signs are not only my find: [Kathputli](https://github.com/brightyorcerf/sarvam-hackathon) and [vaani-bench](https://github.com/ATREAY/vaani-bench) report them too, and vaani-bench also reports the fractions.
-
 ---
 
 <details open>
@@ -263,7 +259,5 @@ r.unsure  // symbols it would not guess, for a person to check
 </details>
 
 ---
-
-I used Claude and GPT to help build and check this.
 
 © 2026 Jitam Barman
